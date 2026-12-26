@@ -70,7 +70,7 @@ Things to know before you rely on it:
 - Verses are numbered as the Septuagint numbers them. The Psalms follow the Greek count, and
   Nehemiah is chapters 11–23 of `15-Ezra`.
 - A psalm's title that the source sets before verse 1 is a heading in `LXX.json` and has no tags;
-  one he numbers as a verse is tagged like any other.
+  one it numbers as a verse is tagged like any other.
 - A key beginning `H` is a Hebrew Strong's number on a proper name, and has no parse.
 - The books outside the Hebrew canon (Tobit, Maccabees and the rest) are not included.
 - [docs/GAPS.md](docs/GAPS.md) lists what is missing and what is least reliable.

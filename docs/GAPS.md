@@ -14,7 +14,7 @@ is in [`data/untagged.tsv`](../data/untagged.tsv) with its reason.
   verses they follow.
 
 - **87 psalm titles** (306 words), which the source sets before verse 1. They are headings in
-  `LXX.json`, not part of a verse, and only verses are tagged. Titles he numbers as verses are.
+  `LXX.json`, not part of a verse, and only verses are tagged. Titles it numbers as verses are.
 
 ## Untagged words: 3,149 of 479,261 (0.66%)
 
