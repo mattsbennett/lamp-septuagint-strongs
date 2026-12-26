@@ -5029,7 +5029,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 1010002	Gen.10.2	7	41	44	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 1010002	Gen.10.2	8	45	50	Ἰωύαν	H3120	Ἰωυάν		0.8406	hebrew-verse	8.71633	d	name-like: no candidate	ἰωύαν	0					1010002#6 H3120G יָוָ֣ן Javan	8.72	N-?SM-P	tahot			transliterates
 1010002	Gen.10.2	9	52	55	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
-1010002	Gen.10.2	10	56	61	Ἐλισὰ	H473	Ἐλισά		0.9895	hebrew-nearby	9.90254	d	name-like: no candidate	ἐλισά	0					1010004#3 H0473G אֱלִישָׁ֣ה Elishah	9.90	N-?SM-P	tahot			transliterates
+1010002	Gen.10.2	10	56	61	Ἐλισὰ	H473	Ἐλισά		0.9855	hebrew-nearby	9.90254	d	name-like: no candidate	ἐλισά	0					1010004#3 H0473G אֱלִישָׁ֣ה Elishah	9.90	N-?SM-P	tahot			transliterates
 1010002	Gen.10.2	11	63	66	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 1010002	Gen.10.2	12	67	72	Θοβὲλ	H8422	Θοβέλ		0.9950	hebrew-verse	13.9773	d	name-like: no candidate	θοβέλ	0					1010002#7 H8422G תֻבָ֑ל Tubal	13.98	N-?SM-P	tahot			transliterates
 1010002	Gen.10.2	13	74	77	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
@@ -5213,7 +5213,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 1010015	Gen.10.15	6	41	46	αὐτοῦ	G846	αὐτός	P-GSM	0.7245	model	20.44	c	several words	αὐτοῦ	5	G846|αὐτός|P-GSM|nt-form|1456 ; G846|αὐτός|P-GSN|nt-form|52 ; G847|αὐτοῦ|ADV|nt-form|5 ; G1438|ἑαυτοῦ|F-3GSM|nt-form|1 ; G1438|ἑαυτοῦ|F-3GSN|nt-form+paradigm|0	G846|αὐτός|P-GSN|nt-form|52									
 1010015	Gen.10.15	7	48	51	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 1010015	Gen.10.15	8	52	55	τὸν	G3588	ὁ	T-ASM	0.9899	model	124	b	several parses	τόν	2	G3588|ὁ|T-ASM|nt-form|1638 ; G3588|ὁ|T-DSF|nt-form|1	G3588|ὁ|T-DSF|nt-form|1									
-1010015	Gen.10.15	9	56	64	Χετταῖον	H2850	Χετταῖος		0.9395	hebrew-consistency	0	d	name-like: no candidate	χετταῖον	0					2023023#8 H2850 חִתִּ֔י Hittite	10.19	N-ASM-PG	tahot			transliterates
+1010015	Gen.10.15	9	56	64	Χετταῖον	H2850	Χετταῖος		0.9355	hebrew-consistency	0	d	name-like: no candidate	χετταῖον	0					2023023#8 H2850 חִתִּ֔י Hittite	10.19	N-ASM-PG	tahot			transliterates
 1010016	Gen.10.16	0	0	3	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 1010016	Gen.10.16	1	4	7	τὸν	G3588	ὁ	T-ASM	0.9835	model	91.91	b	several parses	τόν	2	G3588|ὁ|T-ASM|nt-form|1638 ; G3588|ὁ|T-DSF|nt-form|1	G3588|ὁ|T-DSF|nt-form|1									
 1010016	Gen.10.16	2	8	18	Ἰεβουσαῖον	H2983	Ἰεβουσαῖος		0.9950	hebrew-verse	14.682	d	name-like: no candidate	ἰεβουσαῖον	0					1010016#2 H2983G יְבוּסִי֙ Jebusite	14.68	N-ASM-LG	tahot			transliterates
@@ -5330,7 +5330,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 1010023	Gen.10.23	6	29	32	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 1010023	Gen.10.23	7	33	38	Γατὲρ	H1666	Γατέρ		0.9950	hebrew-verse	12.8559	d	name-like: no candidate	γατέρ	0					1010023#5 H1666 גֶ֥תֶר Gether	12.86	N-?SM-P	tahot			transliterates
 1010023	Gen.10.23	8	40	43	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
-1010023	Gen.10.23	9	44	49	Μοσόχ	H4902	Μοσόχ		0.9395	hebrew-consistency	0	d	name-like: no candidate	μοσόχ	0					1010002#8 H4902G מֶ֖שֶׁךְ Meshech	11.06	N-?SM-P	tahot			transliterates
+1010023	Gen.10.23	9	44	49	Μοσόχ	H4902	Μοσόχ		0.9355	hebrew-consistency	0	d	name-like: no candidate	μοσόχ	0					1010002#8 H4902G מֶ֖שֶׁךְ Meshech	11.06	N-?SM-P	tahot			transliterates
 1010024	Gen.10.24	0	0	3	Καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 1010024	Gen.10.24	1	4	11	Ἀρφαξὰδ	G742	Ἀρφαξάδ		0.9965	unique	inf	a	one reading	ἀρφαξάδ	1	G742|Ἀρφαξάδ||nt-form|1										
 1010024	Gen.10.24	2	12	20	ἐγέννησε	G1080	γεννάω	V-AAI-3S	0.9965	unique	inf	a	one reading	ἐγέννησε	1	G1080|γεννάω|V-AAI-3S|nt-form:movable-nu|42										
@@ -6302,12 +6302,12 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 1012011	Gen.12.11	1	8	10	δὲ	G1161	δέ	CONJ	0.9965	unique	inf	a	one reading	δέ	1	G1161|δέ|CONJ|nt-form|2920										
 1012011	Gen.12.11	2	11	16	ἡνίκα	G2259	ἡνίκα	CONJ	0.9965	unique	inf	a	one reading	ἡνίκα	1	G2259|ἡνίκα|CONJ|nt-form|2										
 1012011	Gen.12.11	3	17	24	ἤγγισεν	G1448	ἐγγίζω	V-AAI-3S	0.9965	unique	inf	a	one reading	ἤγγισεν	1	G1448|ἐγγίζω|V-AAI-3S|nt-form|7										
-1012011	Gen.12.11	4	25	30	Ἅβραμ	H87	Ἅβραμ		0.9895	hebrew-nearby	12.4648	d	name-like: no candidate	ἅβραμ	0					1012010#5 H0087 אַבְרָ֤ם Abram	12.46	N-?SM-P	tahot			transliterates
+1012011	Gen.12.11	4	25	30	Ἅβραμ	H87	Ἅβραμ		0.9855	hebrew-nearby	12.4648	d	name-like: no candidate	ἅβραμ	0					1012010#5 H0087 אַבְרָ֤ם Abram	12.46	N-?SM-P	tahot			transliterates
 1012011	Gen.12.11	5	31	40	εἰσελθεῖν	G1525	εἰσέρχομαι	V-2AAN	0.9965	unique	inf	a	one reading	εἰσελθεῖν	1	G1525|εἰσέρχομαι|V-2AAN|nt-form|36										
 1012011	Gen.12.11	6	41	44	εἰς	G1519	εἰς	PREP	0.9965	unique	inf	a	one reading	εἰσ	1	G1519|εἰς|PREP|nt-form|1802										
 1012011	Gen.12.11	7	45	53	Αἴγυπτον	G125	Αἴγυπτος	N-ASF-L	0.9965	unique	inf	a	one reading	αἴγυπτον	1	G125|Αἴγυπτος|N-ASF-L|nt-form|12										
 1012011	Gen.12.11	8	55	60	εἶπεν	G2036	ἔπω, ἐρῶ, εἶπον	V-2AAI-3S	0.9965	unique	inf	a	one reading	εἶπεν	1	G2036|ἔπω, ἐρῶ, εἶπον|V-2AAI-3S|nt-form|626										
-1012011	Gen.12.11	9	61	66	Ἅβραμ	H87	Ἅβραμ		0.9895	hebrew-nearby	12.4648	d	name-like: no candidate	ἅβραμ	0					1012010#5 H0087 אַבְרָ֤ם Abram	12.46	N-?SM-P	tahot			transliterates
+1012011	Gen.12.11	9	61	66	Ἅβραμ	H87	Ἅβραμ		0.9855	hebrew-nearby	12.4648	d	name-like: no candidate	ἅβραμ	0					1012010#5 H0087 אַבְרָ֤ם Abram	12.46	N-?SM-P	tahot			transliterates
 1012011	Gen.12.11	10	67	71	Σάρα	H8297	Σάρα		0.8406	hebrew-verse	8.113	d	name-like: no candidate	σάρα	0					1012011#8 H8297 שָׂרַ֣י Sarai	8.11	N-NSF-P	tahot			transliterates
 1012011	Gen.12.11	11	72	74	τῇ	G3588	ὁ	T-DSF	0.9965	unique	inf	a	one reading	τῇ	1	G3588|ὁ|T-DSF|nt-form|904										
 1012011	Gen.12.11	12	75	82	γυναικὶ	G1135	γυνή	N-DSF	0.9965	unique	inf	a	one reading	γυναικί	1	G1135|γυνή|N-DSF|nt-form|16										
@@ -6479,7 +6479,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 1012020	Gen.12.20	2	15	20	Φαραὼ	G5328	Φαραώ		0.9965	unique	inf	a	one reading	φαραώ	1	G5328|Φαραώ||nt-form|5										
 1012020	Gen.12.20	3	21	28	ἀνδράσι	G435	ἀνήρ	N-DPM	0.9965	unique	inf	a	one reading	ἀνδράσι	1	G435|ἀνήρ|N-DPM|nt-form:movable-nu|7										
 1012020	Gen.12.20	4	29	33	περὶ	G4012	περί	PREP	0.9965	unique	inf	a	one reading	περί	1	G4012|περί|PREP|nt-form|336										
-1012020	Gen.12.20	5	34	39	Ἅβραμ	H87	Ἅβραμ		0.9895	hebrew-nearby	11.4648	d	name-like: no candidate	ἅβραμ	0					1012018#3 H0087 אַבְרָ֔ם Abram	11.46	N-?SM-P	tahot			transliterates
+1012020	Gen.12.20	5	34	39	Ἅβραμ	H87	Ἅβραμ		0.9855	hebrew-nearby	11.4648	d	name-like: no candidate	ἅβραμ	0					1012018#3 H0087 אַבְרָ֔ם Abram	11.46	N-?SM-P	tahot			transliterates
 1012020	Gen.12.20	6	40	52	συμπροπέμψαι	G9280	συμπροπέμπω	V-AAN	0.9441	model	49.24	b	several parses	συμπροπέμψαι	2	G9280|συμπροπέμπω|V-AAN|analyser|1 ; G9280|συμπροπέμπω|V-AAO-3S|analyser|1	G9280|συμπροπέμπω|V-AAO-3S|analyser|1									
 1012020	Gen.12.20	7	53	58	αὐτὸν	G846	αὐτός	P-ASM	0.9965	unique	inf	a	one reading	αὐτόν	1	G846|αὐτός|P-ASM|nt-form|1006										
 1012020	Gen.12.20	8	60	63	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
@@ -7335,7 +7335,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 1014020	Gen.14.20	13	78	81	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 1014020	Gen.14.20	14	82	88	ἔδωκεν	G1325	δίδωμι	V-AAI-3S	0.9965	unique	inf	a	one reading	ἔδωκεν	1	G1325|δίδωμι|V-AAI-3S|nt-form|64										
 1014020	Gen.14.20	15	89	93	αὐτῷ	G846	αὐτός	P-DSM	0.9513	model	34.55	b	several parses	αὐτῷ	2	G846|αὐτός|P-DSM|nt-form|875 ; G846|αὐτός|P-DSN|nt-form|22	G846|αὐτός|P-DSN|nt-form|22									
-1014020	Gen.14.20	16	94	99	Ἅβραμ	H87	Ἅβραμ		0.9895	hebrew-nearby	12.4648	d	name-like: no candidate	ἅβραμ	0					1014019#4 H0087 אַבְרָם֙ Abram	12.46	N-?SM-P	tahot			transliterates
+1014020	Gen.14.20	16	94	99	Ἅβραμ	H87	Ἅβραμ		0.9855	hebrew-nearby	12.4648	d	name-like: no candidate	ἅβραμ	0					1014019#4 H0087 אַבְרָם֙ Abram	12.46	N-?SM-P	tahot			transliterates
 1014020	Gen.14.20	17	100	107	δεκάτην	G1182	δέκατος	A-ASF	0.9965	unique	inf	a	one reading	δεκάτην	1	G1182|δέκατος|A-ASF|nt-form|2										
 1014020	Gen.14.20	18	108	111	ἀπὸ	G575	ἀπό	PREP	0.9965	unique	inf	a	one reading	ἀπό	1	G575|ἀπό|PREP|nt-form|507										
 1014020	Gen.14.20	19	112	118	πάντων	G3956	πᾶς	A-GPN	0.7052	model	0.372	b	several parses	πάντων	2	G3956|πᾶς|A-GPM|nt-form|90 ; G3956|πᾶς|A-GPN|nt-form|48	G3956|πᾶς|A-GPM|nt-form|90									
@@ -7527,7 +7527,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 1015005	Gen.15.5	26	159	162	σου	G4771	σύ	P-2GS	0.9965	unique	inf	a	one reading	σου	1	G4771|σύ|P-2GS|nt-form|443										
 1015006	Gen.15.6	0	0	3	Καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 1015006	Gen.15.6	1	4	14	ἐπίστευσεν	G4100	πιστεύω	V-AAI-3S	0.9965	unique	inf	a	one reading	ἐπίστευσεν	1	G4100|πιστεύω|V-AAI-3S|nt-form|14										
-1015006	Gen.15.6	2	15	20	Ἅβραμ	H87	Ἅβραμ		0.9895	hebrew-nearby	10.1043	d	name-like: no candidate	ἅβραμ	0		H5680			1014012#8 H0087 אַבְרָ֖ם Abram	13.46	N-?SM-P	tahot			transliterates
+1015006	Gen.15.6	2	15	20	Ἅβραμ	H87	Ἅβραμ		0.9855	hebrew-nearby	10.1043	d	name-like: no candidate	ἅβραμ	0		H5680			1014012#8 H0087 אַבְרָ֖ם Abram	13.46	N-?SM-P	tahot			transliterates
 1015006	Gen.15.6	3	21	23	τῷ	G3588	ὁ	T-DSM	0.9835	model	82.15	b	several parses	τῷ	2	G3588|ὁ|T-DSM|nt-form|863 ; G3588|ὁ|T-DSN|nt-form|424	G3588|ὁ|T-DSN|nt-form|424									
 1015006	Gen.15.6	4	24	27	Θεῷ	G2316	θεός	N-DSM-T	0.9965	unique	inf	a	one reading	θεῷ	1	G2316|θεός|N-DSM-T|nt-form|159		G2316|θεός|N-DSM|nt-form|1|capitalised mid-sentence: a name or title								
 1015006	Gen.15.6	5	29	32	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
@@ -14262,7 +14262,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 1025020	Gen.25.20	12	74	79	Σύρου							d	name-like: only common readings	σύρου	0			G4951|σύρω|V-PPM-2S|analyser|1|capitalised mid-sentence: a name or title ; G4951|σύρω|V-PMM-2S|analyser|0.5|capitalised mid-sentence: a name or title						no matching Hebrew name; the form matched several Hebrew numbers		
 1025020	Gen.25.20	13	80	82	ἐκ	G1537	ἐκ	PREP	0.9965	unique	inf	a	one reading	ἐκ	1	G1537|ἐκ|PREP|nt-form|697										
 1025020	Gen.25.20	14	83	86	τῆς	G3588	ὁ	T-GSF	0.9965	unique	inf	a	one reading	τῆσ	1	G3588|ὁ|T-GSF|nt-form|1350										
-1025020	Gen.25.20	15	87	99	Μεσοποταμίας	G3318	Μεσοποταμία	N-GSF-L	0.9895	hebrew-nearby	20	d	name-like: no candidate	μεσοποταμίασ	0					1024010#15 H0763G אֲרַ֥ם נַֽהֲרַ֖יִם Mesopotamia	20.00	N-GSF-L	tbesg			transliterates
+1025020	Gen.25.20	15	87	99	Μεσοποταμίας	G3318	Μεσοποταμία	N-GSF-L	0.9855	hebrew-nearby	20	d	name-like: no candidate	μεσοποταμίασ	0					1024010#15 H0763G אֲרַ֥ם נַֽהֲרַ֖יִם Mesopotamia	20.00	N-GSF-L	tbesg			transliterates
 1025020	Gen.25.20	16	100	106	Συρίας	G4947	Συρία	N-GSF-L	0.8944	model	27.9	b	several parses	συρίασ	2	G4947|Συρία|N-GSF-L|nt-form|2 ; G4947|Συρία|N-APF-L|nt-form+paradigm|0	G4947|Συρία|N-APF-L|nt-form+paradigm|0									
 1025020	Gen.25.20	17	108	115	ἀδελφὴν	G79	ἀδελφή	N-ASF	0.9965	unique	inf	a	one reading	ἀδελφήν	1	G79|ἀδελφή|N-ASF|nt-form|5										
 1025020	Gen.25.20	18	116	121	Λάβαν	H3837	Λάβαν		0.9950	hebrew-verse	12.577	d	name-like: no candidate	λάβαν	0					1025020#15 H3837A לָבָ֥ן Laban	12.58	N-?SM-P	tahot			transliterates
@@ -14276,7 +14276,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 1025021	Gen.25.21	2	10	15	Ἰσαὰκ	G2464	Ἰσαάκ		0.9965	unique	inf	a	one reading	ἰσαάκ	1	G2464|Ἰσαάκ||nt-form|20										
 1025021	Gen.25.21	3	16	22	Κυρίου	G2962	κύριος	N-GSM-T	0.9965	unique	inf	a	one reading	κυρίου	1	G2962|κύριος|N-GSM-T|nt-form|250		G2962|κύριος|N-GSM|nt-form|7|capitalised mid-sentence: a name or title								
 1025021	Gen.25.21	4	23	27	περὶ	G4012	περί	PREP	0.9965	unique	inf	a	one reading	περί	1	G4012|περί|PREP|nt-form|336										
-1025021	Gen.25.21	5	28	36	Ῥεβέκκας	G4479	Ῥεβέκκα	N-GSF-P	0.9895	hebrew-nearby	18.3178	d	name-like: no candidate	ρεβέκκασ	0		H7344			1024061#13 H7259 רִבְקָ֖ה Rebekah	20.00	N-GSF-P	tbesg			transliterates
+1025021	Gen.25.21	5	28	36	Ῥεβέκκας	G4479	Ῥεβέκκα	N-GSF-P	0.9855	hebrew-nearby	18.3178	d	name-like: no candidate	ρεβέκκασ	0		H7344			1024061#13 H7259 רִבְקָ֖ה Rebekah	20.00	N-GSF-P	tbesg			transliterates
 1025021	Gen.25.21	6	37	40	τῆς	G3588	ὁ	T-GSF	0.9965	unique	inf	a	one reading	τῆσ	1	G3588|ὁ|T-GSF|nt-form|1350										
 1025021	Gen.25.21	7	41	49	γυναικὸς	G1135	γυνή	N-GSF	0.9965	unique	inf	a	one reading	γυναικόσ	1	G1135|γυνή|N-GSF|nt-form|23										
 1025021	Gen.25.21	8	50	55	αὐτοῦ	G846	αὐτός	P-GSM	0.9420	model	30.34	c	several words	αὐτοῦ	5	G846|αὐτός|P-GSM|nt-form|1456 ; G846|αὐτός|P-GSN|nt-form|52 ; G847|αὐτοῦ|ADV|nt-form|5 ; G1438|ἑαυτοῦ|F-3GSM|nt-form|1 ; G1438|ἑαυτοῦ|F-3GSN|nt-form+paradigm|0	G846|αὐτός|P-GSN|nt-form|52									
@@ -14726,7 +14726,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 1026008	Gen.26.8	6	43	51	Ἀβιμέλεχ	H40	Ἀβιμέλεχ		0.9950	hebrew-verse	22.0012	d	name-like: no candidate	ἀβιμέλεχ	0					1026008#8 H0040G אֲבִימֶ֙לֶךְ֙ Abimelech	22.00	N-?SM-P	tahot			transliterates
 1026008	Gen.26.8	7	52	53	ὁ	G3588	ὁ	T-NSM	0.9982	model	193.5	b	several parses	ὁ	2	G3588|ὁ|T-NSM|nt-form|3129 ; G3588|ὁ|T-VSM|nt-form|43	G3588|ὁ|T-VSM|nt-form|43									
 1026008	Gen.26.8	8	54	62	βασιλεὺς	G935	βασιλεύς	N-NSM	0.9965	unique	inf	a	one reading	βασιλεύσ	1	G935|βασιλεύς|N-NSM|nt-form|21		G935|βασιλεύς|N-NSM-T|nt-form|27|lower case: not a title ; G935|βασιλεύς|N-VSM-T|nt-form|1|lower case: not a title								
-1026008	Gen.26.8	9	63	70	Γεράρων	H1642	Γέραρα		0.9895	hebrew-nearby	12.6142	d	name-like: no candidate	γεράρων	0					1026006#3 H1642 גְרָֽר Gerar	12.61	N-GPN-L	tahot			transliterates
+1026008	Gen.26.8	9	63	70	Γεράρων	H1642	Γέραρα		0.9855	hebrew-nearby	12.6142	d	name-like: no candidate	γεράρων	0					1026006#3 H1642 גְרָֽר Gerar	12.61	N-GPN-L	tahot			transliterates
 1026008	Gen.26.8	10	71	74	διὰ	G1223	διά	PREP	0.9965	unique	inf	a	one reading	διά	1	G1223|διά|PREP|nt-form|535										
 1026008	Gen.26.8	11	75	78	τῆς	G3588	ὁ	T-GSF	0.9965	unique	inf	a	one reading	τῆσ	1	G3588|ὁ|T-GSF|nt-form|1350										
 1026008	Gen.26.8	12	79	86	θυρίδος	G2376	θυρίς	N-GSF	0.9965	unique	inf	a	one reading	θυρίδοσ	1	G2376|θυρίς|N-GSF|nt-form|2										
@@ -14962,7 +14962,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 1026019	Gen.26.19	5	27	29	ἐν	G1722	ἐν	PREP	0.9965	unique	inf	a	one reading	ἐν	1	G1722|ἐν|PREP|nt-form|2829										
 1026019	Gen.26.19	6	30	32	τῇ	G3588	ὁ	T-DSF	0.9965	unique	inf	a	one reading	τῇ	1	G3588|ὁ|T-DSF|nt-form|904										
 1026019	Gen.26.19	7	33	40	φάραγγι	G5327	φάραγξ	N-DSF	0.9744	unique	inf	a	one reading	φάραγγι	1	G5327|φάραγξ|N-DSF|analyser|1										
-1026019	Gen.26.19	8	41	48	Γεράρων	H1642	Γέραρα		0.9895	hebrew-nearby	13.6142	d	name-like: no candidate	γεράρων	0					1026020#3 H1642 גְרָ֗ר Gerar	13.61	N-GPN-L	tahot			transliterates
+1026019	Gen.26.19	8	41	48	Γεράρων	H1642	Γέραρα		0.9855	hebrew-nearby	13.6142	d	name-like: no candidate	γεράρων	0					1026020#3 H1642 גְרָ֗ר Gerar	13.61	N-GPN-L	tahot			transliterates
 1026019	Gen.26.19	9	50	53	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 1026019	Gen.26.19	10	54	59	εὗρον	G2147	εὑρίσκω	V-2AAI-3P	0.9513	model	40.57	b	several parses	εὗρον	2	G2147|εὑρίσκω|V-2AAI-3P|nt-form|25 ; G2147|εὑρίσκω|V-2AAI-1S|nt-form|9	G2147|εὑρίσκω|V-2AAI-1S|nt-form|9									
 1026019	Gen.26.19	11	60	64	ἐκεῖ	G1563	ἐκεῖ	ADV	0.9965	unique	inf	a	one reading	ἐκεῖ	1	G1563|ἐκεῖ|ADV|nt-form|100										
@@ -15109,7 +15109,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 1026025	Gen.26.25	22	138	140	ἐν	G1722	ἐν	PREP	0.9965	unique	inf	a	one reading	ἐν	1	G1722|ἐν|PREP|nt-form|2829										
 1026025	Gen.26.25	23	141	143	τῇ	G3588	ὁ	T-DSF	0.9965	unique	inf	a	one reading	τῇ	1	G3588|ὁ|T-DSF|nt-form|904										
 1026025	Gen.26.25	24	144	151	φάραγγι	G5327	φάραγξ	N-DSF	0.9744	unique	inf	a	one reading	φάραγγι	1	G5327|φάραγξ|N-DSF|analyser|1										
-1026025	Gen.26.25	25	152	159	Γεράρων	H1642	Γέραρα		0.9895	hebrew-nearby	13.6142	d	name-like: no candidate	γεράρων	0					1026026#4 H1642 גְּרָ֑ר Gerar	13.61	N-GPN-L	tahot			transliterates
+1026025	Gen.26.25	25	152	159	Γεράρων	H1642	Γέραρα		0.9855	hebrew-nearby	13.6142	d	name-like: no candidate	γεράρων	0					1026026#4 H1642 גְּרָ֑ר Gerar	13.61	N-GPN-L	tahot			transliterates
 1026026	Gen.26.26	0	0	3	Καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 1026026	Gen.26.26	1	4	12	Ἀβιμέλεχ	H40	Ἀβιμέλεχ		0.9950	hebrew-verse	22.0012	d	name-like: no candidate	ἀβιμέλεχ	0					1026026#1 H0040G אֲבִימֶ֕לֶךְ Abimelech	22.00	N-?SM-P	tahot			transliterates
 1026026	Gen.26.26	2	13	21	ἐπορεύθη	G4198	πορεύω	V-AOI-3S	0.9965	unique	inf	a	one reading	ἐπορεύθη	1	G4198|πορεύω|V-AOI-3S|nt-form|12										
@@ -16876,15 +16876,15 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 1029001	Gen.29.1	7	41	44	γῆν	G1093	γῆ	N-ASF	0.9965	unique	inf	a	one reading	γῆν	1	G1093|γῆ|N-ASF|nt-form|79										
 1029001	Gen.29.1	8	45	53	ἀνατολῶν	G395	ἀνατολή	N-GPF	0.9965	unique	inf	a	one reading	ἀνατολῶν	1	G395|ἀνατολή|N-GPF|nt-form|4										
 1029001	Gen.29.1	9	55	59	πρὸς	G4314	πρός	PREP	0.9965	unique	inf	a	one reading	πρόσ	1	G4314|πρός|PREP|nt-form|734										
-1029001	Gen.29.1	10	60	65	Λάβαν	H3837	Λάβαν		0.9895	hebrew-nearby	8.84115	d	name-like: no candidate	λάβαν	0		H3878			1028002#14 H3837A לָבָ֖ן Laban	12.58	N-?SM-P	tahot			transliterates
+1029001	Gen.29.1	10	60	65	Λάβαν	H3837	Λάβαν		0.9855	hebrew-nearby	8.84115	d	name-like: no candidate	λάβαν	0		H3878			1028002#14 H3837A לָבָ֖ן Laban	12.58	N-?SM-P	tahot			transliterates
 1029001	Gen.29.1	11	66	69	τὸν	G3588	ὁ	T-ASM	0.9940	model	160.7	b	several parses	τόν	2	G3588|ὁ|T-ASM|nt-form|1638 ; G3588|ὁ|T-DSF|nt-form|1	G3588|ὁ|T-DSF|nt-form|1									
 1029001	Gen.29.1	12	70	74	υἱὸν	G5207	υἱός	N-ASM	0.9965	unique	inf	a	one reading	υἱόν	1	G5207|υἱός|N-ASM|nt-form|65		G5207|υἱός|N-ASM-T|nt-form|21|lower case: not a title								
 1029001	Gen.29.1	13	75	82	Βαθουὴλ							d	name-like: no candidate	βαθουήλ	0									no Hebrew name in the verse; the form matched several Hebrew numbers		
 1029001	Gen.29.1	14	83	86	τοῦ	G3588	ὁ	T-GSM	0.9420	model	33.62	c	several words	τοῦ	4	G3588|ὁ|T-GSM|nt-form|2028 ; G3588|ὁ|T-GSN|nt-form|622 ; G846|αὐτός|P-GSN|nt-form|1 ; G846|αὐτός|P-GSM|nt-form+paradigm|0	G3588|ὁ|T-GSN|nt-form|622									
-1029001	Gen.29.1	15	87	92	Σύρου	G4948	Σύρος	N-GSM-L	0.9895	hebrew-nearby	17.6814	d	name-like: only common readings	σύρου	0		H836	G4951|σύρω|V-PPM-2S|analyser|1|capitalised mid-sentence: a name or title ; G4951|σύρω|V-PMM-2S|analyser|0.5|capitalised mid-sentence: a name or title		1028002#4 H0758L אֲרָ֔ם -aram	20.00	N-GSM-L	tbesg			transliterates
+1029001	Gen.29.1	15	87	92	Σύρου	G4948	Σύρος	N-GSM-L	0.9855	hebrew-nearby	17.6814	d	name-like: only common readings	σύρου	0		H836	G4951|σύρω|V-PPM-2S|analyser|1|capitalised mid-sentence: a name or title ; G4951|σύρω|V-PMM-2S|analyser|0.5|capitalised mid-sentence: a name or title		1028002#4 H0758L אֲרָ֔ם -aram	20.00	N-GSM-L	tbesg			transliterates
 1029001	Gen.29.1	16	94	101	ἀδελφὸν	G80	ἀδελφός	N-ASM	0.9965	unique	inf	a	one reading	ἀδελφόν	1	G80|ἀδελφός|N-ASM|nt-form|42										
 1029001	Gen.29.1	17	102	104	δὲ	G1161	δέ	CONJ	0.9965	unique	inf	a	one reading	δέ	1	G1161|δέ|CONJ|nt-form|2920										
-1029001	Gen.29.1	18	105	113	Ῥεβέκκας	G4479	Ῥεβέκκα	N-GSF-P	0.9895	hebrew-nearby	16.4837	d	name-like: no candidate	ρεβέκκασ	0		H7205			1028005#14 H7259 רִבְקָ֔ה Rebekah	20.00	N-GSF-P	tbesg			transliterates
+1029001	Gen.29.1	18	105	113	Ῥεβέκκας	G4479	Ῥεβέκκα	N-GSF-P	0.9855	hebrew-nearby	16.4837	d	name-like: no candidate	ρεβέκκασ	0		H7205			1028005#14 H7259 רִבְקָ֔ה Rebekah	20.00	N-GSF-P	tbesg			transliterates
 1029001	Gen.29.1	19	115	121	μητρὸς	G3384	μήτηρ	N-GSF	0.9965	unique	inf	a	one reading	μητρόσ	1	G3384|μήτηρ|N-GSF|nt-form|12										
 1029001	Gen.29.1	20	122	127	Ἰακὼβ	G2384	Ἰακώβ		0.9965	unique	inf	a	one reading	ἰακώβ	1	G2384|Ἰακώβ||nt-form|27										
 1029001	Gen.29.1	21	128	131	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
@@ -17447,7 +17447,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 1029028	Gen.29.28	9	57	60	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 1029028	Gen.29.28	10	61	67	ἔδωκεν	G1325	δίδωμι	V-AAI-3S	0.9965	unique	inf	a	one reading	ἔδωκεν	1	G1325|δίδωμι|V-AAI-3S|nt-form|64										
 1029028	Gen.29.28	11	68	72	αὐτῷ	G846	αὐτός	P-DSM	0.9513	model	35.16	b	several parses	αὐτῷ	2	G846|αὐτός|P-DSM|nt-form|875 ; G846|αὐτός|P-DSN|nt-form|22	G846|αὐτός|P-DSN|nt-form|22									
-1029028	Gen.29.28	12	73	78	Λάβαν	H3837	Λάβαν		0.9895	hebrew-nearby	10.7199	d	name-like: no candidate	λάβαν	0		H3812			1029029#2 H3837A לָבָן֙ Laban	11.58	N-?SM-P	tahot			transliterates
+1029028	Gen.29.28	12	73	78	Λάβαν	H3837	Λάβαν		0.9855	hebrew-nearby	10.7199	d	name-like: no candidate	λάβαν	0		H3812			1029029#2 H3837A לָבָן֙ Laban	11.58	N-?SM-P	tahot			transliterates
 1029028	Gen.29.28	13	79	84	Ῥαχὴλ	G4478	Ῥαχήλ		0.9965	unique	inf	a	one reading	ραχήλ	1	G4478|Ῥαχήλ||nt-form|1										
 1029028	Gen.29.28	14	85	88	τὴν	G3588	ὁ	T-ASF	0.9965	unique	inf	a	one reading	τήν	1	G3588|ὁ|T-ASF|nt-form|1579										
 1029028	Gen.29.28	15	89	97	θυγατέρα	G2364	θυγάτηρ	N-ASF	0.9965	unique	inf	a	one reading	θυγατέρα	1	G2364|θυγάτηρ|N-ASF|nt-form|4										
@@ -17871,7 +17871,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 1030014	Gen.30.14	36	200	203	σου	G4771	σύ	P-2GS	0.9965	unique	inf	a	one reading	σου	1	G4771|σύ|P-2GS|nt-form|443										
 1030015	Gen.30.15	0	0	4	Εἶπε	G2036	ἔπω, ἐρῶ, εἶπον	V-2AAI-3S	0.7052	model	2.235	b	several parses	εἶπε	2	G2036|ἔπω, ἐρῶ, εἶπον|V-2AAI-3S|nt-form|2 ; G2036|ἔπω, ἐρῶ, εἶπον|V-2AAM-2S|nt-form|1	G2036|ἔπω, ἐρῶ, εἶπον|V-2AAM-2S|nt-form|1									
 1030015	Gen.30.15	1	5	7	δὲ	G1161	δέ	CONJ	0.9965	unique	inf	a	one reading	δέ	1	G1161|δέ|CONJ|nt-form|2920										
-1030015	Gen.30.15	2	8	12	Λεία	H3812	Λεία		0.9395	hebrew-consistency	0	d	name-like: only common readings	λεία	0			G3006|λεῖος|A-NSF|analyser|1|capitalised mid-sentence: a name or title ; G3006|λεῖος|A-VSF|analyser|1|capitalised mid-sentence: a name or title ; G3006|λεῖος|A-DSF|analyser|0.8|capitalised mid-sentence: a name or title		1029016#6 H3812 לֵאָ֔ה Leah	6.60	N-NSF-P	tahot			transliterates
+1030015	Gen.30.15	2	8	12	Λεία	H3812	Λεία		0.9355	hebrew-consistency	0	d	name-like: only common readings	λεία	0			G3006|λεῖος|A-NSF|analyser|1|capitalised mid-sentence: a name or title ; G3006|λεῖος|A-VSF|analyser|1|capitalised mid-sentence: a name or title ; G3006|λεῖος|A-DSF|analyser|0.8|capitalised mid-sentence: a name or title		1029016#6 H3812 לֵאָ֔ה Leah	6.60	N-NSF-P	tahot			transliterates
 1030015	Gen.30.15	3	14	17	οὐχ	G3756	οὐ	PRT-N	0.9965	unique	inf	a	one reading	οὐχ	1	G3756|οὐ|PRT-N|nt-form|108										
 1030015	Gen.30.15	4	18	24	ἱκανόν	G2425	ἱκανός	A-ASM	0.6386	model	15.72	b	several parses	ἱκανόν	4	G2425|ἱκανός|A-ASM|nt-form|5 ; G2425|ἱκανός|A-ASN|nt-form|3 ; G2425|ἱκανός|A-NSN|nt-form|2 ; G2425|ἱκανός|A-VSN|nt-form+paradigm|0	G2425|ἱκανός|A-ASN|nt-form|3									
 1030015	Gen.30.15	5	25	28	σοι	G4771	σύ	P-2DS	0.9965	unique	inf	a	one reading	σοι	1	G4771|σύ|P-2DS|nt-form|168										
@@ -18193,7 +18193,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 1030031	Gen.30.31	0	0	3	Καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 1030031	Gen.30.31	1	4	9	εἶπεν	G2036	ἔπω, ἐρῶ, εἶπον	V-2AAI-3S	0.9965	unique	inf	a	one reading	εἶπεν	1	G2036|ἔπω, ἐρῶ, εἶπον|V-2AAI-3S|nt-form|626										
 1030031	Gen.30.31	2	10	14	αὐτῷ	G846	αὐτός	P-DSM	0.9513	model	38.42	b	several parses	αὐτῷ	2	G846|αὐτός|P-DSM|nt-form|875 ; G846|αὐτός|P-DSN|nt-form|22	G846|αὐτός|P-DSN|nt-form|22									
-1030031	Gen.30.31	3	15	20	Λάβαν	H3837	Λάβαν		0.9895	hebrew-nearby	8.84115	d	name-like: no candidate	λάβαν	0		H3878			1029005#5 H3837A לָבָ֣ן Laban	12.58	N-?SM-P	tahot			transliterates
+1030031	Gen.30.31	3	15	20	Λάβαν	H3837	Λάβαν		0.9855	hebrew-nearby	8.84115	d	name-like: no candidate	λάβαν	0		H3878			1029005#5 H3837A לָבָ֣ן Laban	12.58	N-?SM-P	tahot			transliterates
 1030031	Gen.30.31	4	22	24	τί	G5101	τίς	I-NSN	0.7245	model	2.016	c	several words	τί	4	G5101|τίς|I-ASN|nt-form|269 ; G5101|τίς|I-NSN|nt-form|80 ; G5100|τις|X-NSN|nt-form|4 ; G5100|τις|X-ASN|nt-form|1	G5101|τίς|I-ASN|nt-form|269									
 1030031	Gen.30.31	5	25	28	σοι	G4771	σύ	P-2DS	0.9965	unique	inf	a	one reading	σοι	1	G4771|σύ|P-2DS|nt-form|168										
 1030031	Gen.30.31	6	29	33	δώσω	G1325	δίδωμι	V-FAI-1S	0.9965	unique	inf	a	one reading	δώσω	1	G1325|δίδωμι|V-FAI-1S|nt-form|24										
@@ -18975,7 +18975,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 1031020	Gen.31.20	2	10	15	Ἰακὼβ	G2384	Ἰακώβ		0.9965	unique	inf	a	one reading	ἰακώβ	1	G2384|Ἰακώβ||nt-form|27										
 1031020	Gen.31.20	3	16	21	Λάβαν	H3837	Λάβαν		0.9950	hebrew-verse	12.577	d	name-like: no candidate	λάβαν	0					1031020#5 H3837A לָבָ֖ן Laban	12.58	N-?SM-P	tahot			transliterates
 1031020	Gen.31.20	4	22	25	τὸν	G3588	ὁ	T-ASM	0.9835	model	90.09	b	several parses	τόν	2	G3588|ὁ|T-ASM|nt-form|1638 ; G3588|ὁ|T-DSF|nt-form|1	G3588|ὁ|T-DSF|nt-form|1									
-1031020	Gen.31.20	5	26	31	Σύρον	G4948	Σύρος	N-ASM-L	0.9895	hebrew-nearby	18	d	name-like: only common readings	σύρον	0			G4951|σύρω|V-PAP-ASN|analyser|1|capitalised mid-sentence: a name or title ; G4951|σύρω|V-PAP-NSN|analyser|1|capitalised mid-sentence: a name or title		1031018#15 H0758L אֲרָ֑ם -aram	18.00	N-ASM-L	tbesg			transliterates
+1031020	Gen.31.20	5	26	31	Σύρον	G4948	Σύρος	N-ASM-L	0.9855	hebrew-nearby	18	d	name-like: only common readings	σύρον	0			G4951|σύρω|V-PAP-ASN|analyser|1|capitalised mid-sentence: a name or title ; G4951|σύρω|V-PAP-NSN|analyser|1|capitalised mid-sentence: a name or title		1031018#15 H0758L אֲרָ֑ם -aram	18.00	N-ASM-L	tbesg			transliterates
 1031020	Gen.31.20	6	33	36	τοῦ	G3588	ὁ	T-GSN	0.9420	model	30.47	c	several words	τοῦ	4	G3588|ὁ|T-GSM|nt-form|2028 ; G3588|ὁ|T-GSN|nt-form|622 ; G846|αὐτός|P-GSN|nt-form|1 ; G846|αὐτός|P-GSM|nt-form+paradigm|0	G3588|ὁ|T-GSM|nt-form|2028									
 1031020	Gen.31.20	7	37	39	μὴ	G3361	μή	PRT-N	0.9965	unique	inf	a	one reading	μή	1	G3361|μή|PRT-N|nt-form|1060										
 1031020	Gen.31.20	8	40	50	ἀναγγεῖλαι	G312	ἀναγγέλλω	V-AAN	0.9965	unique	inf	a	one reading	ἀναγγεῖλαι	1	G312|ἀναγγέλλω|V-AAN|nt-form|2										
@@ -19003,7 +19003,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 1031022	Gen.31.22	1	9	11	δὲ	G1161	δέ	CONJ	0.9965	unique	inf	a	one reading	δέ	1	G1161|δέ|CONJ|nt-form|2920										
 1031022	Gen.31.22	2	12	17	Λάβαν	H3837	Λάβαν		0.9950	hebrew-verse	12.577	d	name-like: no candidate	λάβαν	0					1031022#2 H3837A לָבָ֖ן Laban	12.58	N-?SM-P	tahot			transliterates
 1031022	Gen.31.22	3	18	20	τῷ	G3588	ὁ	T-DSM	0.9513	model	31.96	b	several parses	τῷ	2	G3588|ὁ|T-DSM|nt-form|863 ; G3588|ὁ|T-DSN|nt-form|424	G3588|ὁ|T-DSN|nt-form|424									
-1031022	Gen.31.22	4	21	25	Σύρῳ	G4948	Σύρος	N-DSM-L	0.9895	hebrew-nearby	18.0362	d	name-like: only common readings	σύρῳ	0		H836	G4951|σύρω|V-AAS-1S|analyser|1|capitalised mid-sentence: a name or title ; G4951|σύρω|V-PAI-1S|analyser|1|capitalised mid-sentence: a name or title ; G4951|σύρω|V-PAS-1S|analyser|1|capitalised mid-sentence: a name or title		1031018#15 H0758L אֲרָ֑ם -aram	20.00	N-DSM-L	tbesg			transliterates
+1031022	Gen.31.22	4	21	25	Σύρῳ	G4948	Σύρος	N-DSM-L	0.9855	hebrew-nearby	18.0362	d	name-like: only common readings	σύρῳ	0		H836	G4951|σύρω|V-AAS-1S|analyser|1|capitalised mid-sentence: a name or title ; G4951|σύρω|V-PAI-1S|analyser|1|capitalised mid-sentence: a name or title ; G4951|σύρω|V-PAS-1S|analyser|1|capitalised mid-sentence: a name or title		1031018#15 H0758L אֲרָ֑ם -aram	20.00	N-DSM-L	tbesg			transliterates
 1031022	Gen.31.22	5	26	28	τῇ	G3588	ὁ	T-DSF	0.9965	unique	inf	a	one reading	τῇ	1	G3588|ὁ|T-DSF|nt-form|904										
 1031022	Gen.31.22	6	29	34	ἡμέρᾳ	G2250	ἡμέρα	N-DSF	0.9965	unique	inf	a	one reading	ἡμέρᾳ	1	G2250|ἡμέρα|N-DSF|nt-form|85										
 1031022	Gen.31.22	7	35	37	τῇ	G3588	ὁ	T-DSF	0.9965	unique	inf	a	one reading	τῇ	1	G3588|ὁ|T-DSF|nt-form|904										
@@ -19038,7 +19038,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 1031024	Gen.31.24	4	15	19	πρὸς	G4314	πρός	PREP	0.9965	unique	inf	a	one reading	πρόσ	1	G4314|πρός|PREP|nt-form|734										
 1031024	Gen.31.24	5	20	25	Λάβαν	H3837	Λάβαν		0.9950	hebrew-verse	12.577	d	name-like: no candidate	λάβαν	0					1031024#4 H3837A לָבָ֥ן Laban	12.58	N-?SM-P	tahot			transliterates
 1031024	Gen.31.24	6	26	29	τὸν	G3588	ὁ	T-ASM	0.9835	model	86.54	b	several parses	τόν	2	G3588|ὁ|T-ASM|nt-form|1638 ; G3588|ὁ|T-DSF|nt-form|1	G3588|ὁ|T-DSF|nt-form|1									
-1031024	Gen.31.24	7	30	35	Σύρον	G4948	Σύρος	N-ASM-L	0.9895	hebrew-nearby	17.4021	d	name-like: only common readings	σύρον	0		H836	G4951|σύρω|V-PAP-ASN|analyser|1|capitalised mid-sentence: a name or title ; G4951|σύρω|V-PAP-NSN|analyser|1|capitalised mid-sentence: a name or title		1031018#15 H0758L אֲרָ֑ם -aram	20.00	N-ASM-L	tbesg			transliterates
+1031024	Gen.31.24	7	30	35	Σύρον	G4948	Σύρος	N-ASM-L	0.9855	hebrew-nearby	17.4021	d	name-like: only common readings	σύρον	0		H836	G4951|σύρω|V-PAP-ASN|analyser|1|capitalised mid-sentence: a name or title ; G4951|σύρω|V-PAP-NSN|analyser|1|capitalised mid-sentence: a name or title		1031018#15 H0758L אֲרָ֑ם -aram	20.00	N-ASM-L	tbesg			transliterates
 1031024	Gen.31.24	8	36	40	καθʼ	G2596	κατά	PREP	0.9965	unique	inf	a	one reading	καθ’	1	G2596|κατά|PREP|nt-form|60										
 1031024	Gen.31.24	9	41	46	ὕπνον	G5258	ὕπνος	N-ASM	0.9744	unique	inf	a	one reading	ὕπνον	1	G5258|ὕπνος|N-ASM|analyser|1										
 1031024	Gen.31.24	10	47	50	τὴν	G3588	ὁ	T-ASF	0.9965	unique	inf	a	one reading	τήν	1	G3588|ὁ|T-ASF|nt-form|1579										
@@ -19723,7 +19723,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 1031050	Gen.31.50	24	146	149	σοῦ	G4771	σύ	P-2GS	0.9965	unique	inf	a	one reading	σοῦ	1	G4771|σύ|P-2GS|nt-form|60										
 1031050	Gen.31.50	25	151	154	Καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 1031050	Gen.31.50	26	155	159	εἶπε	G2036	ἔπω, ἐρῶ, εἶπον	V-2AAI-3S	0.9899	model	123.2	b	several parses	εἶπε	2	G2036|ἔπω, ἐρῶ, εἶπον|V-2AAI-3S|nt-form|2 ; G2036|ἔπω, ἐρῶ, εἶπον|V-2AAM-2S|nt-form|1	G2036|ἔπω, ἐρῶ, εἶπον|V-2AAM-2S|nt-form|1									
-1031050	Gen.31.50	27	160	165	Λάβαν	H3837	Λάβαν		0.9895	hebrew-nearby	11.577	d	name-like: no candidate	λάβαν	0					1031051#2 H3837A לָבָ֖ן Laban	11.58	N-?SM-P	tahot			transliterates
+1031050	Gen.31.50	27	160	165	Λάβαν	H3837	Λάβαν		0.9855	hebrew-nearby	11.577	d	name-like: no candidate	λάβαν	0					1031051#2 H3837A לָבָ֖ן Laban	11.58	N-?SM-P	tahot			transliterates
 1031050	Gen.31.50	28	166	168	τῷ	G3588	ὁ	T-DSM	0.9637	model	53.94	b	several parses	τῷ	2	G3588|ὁ|T-DSM|nt-form|863 ; G3588|ὁ|T-DSN|nt-form|424	G3588|ὁ|T-DSN|nt-form|424									
 1031050	Gen.31.50	29	169	174	Ἰακὼβ	G2384	Ἰακώβ		0.9965	unique	inf	a	one reading	ἰακώβ	1	G2384|Ἰακώβ||nt-form|27										
 1031050	Gen.31.50	30	176	180	ἰδοὺ	G2400	ἰδού	INJ	0.9965	unique	inf	a	one reading	ἰδού	1	G2400|ἰδού|INJ|nt-form|208										
@@ -20904,7 +20904,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 1033018	Gen.33.18	13	68	77	ἐπανῆλθεν	G1880	ἐπανέρχομαι	V-2AAI-3S	0.9744	unique	inf	a	one reading	ἐπανῆλθεν	1	G1880|ἐπανέρχομαι|V-2AAI-3S|analyser|0.3										
 1033018	Gen.33.18	14	78	80	ἐκ	G1537	ἐκ	PREP	0.9965	unique	inf	a	one reading	ἐκ	1	G1537|ἐκ|PREP|nt-form|697										
 1033018	Gen.33.18	15	81	84	τῆς	G3588	ὁ	T-GSF	0.9965	unique	inf	a	one reading	τῆσ	1	G3588|ὁ|T-GSF|nt-form|1350										
-1033018	Gen.33.18	16	85	97	Μεσοποταμίας	G3318	Μεσοποταμία	N-GSF-L	0.9395	hebrew-consistency	0	d	name-like: no candidate	μεσοποταμίασ	0					5023004#20 H0763G אֲרַ֥ם נַהֲרַ֖יִם Mesopotamia	20.00	N-GSF-L	tbesg			transliterates
+1033018	Gen.33.18	16	85	97	Μεσοποταμίας	G3318	Μεσοποταμία	N-GSF-L	0.9355	hebrew-consistency	0	d	name-like: no candidate	μεσοποταμίασ	0					5023004#20 H0763G אֲרַ֥ם נַהֲרַ֖יִם Mesopotamia	20.00	N-GSF-L	tbesg			transliterates
 1033018	Gen.33.18	17	98	104	Συρίας	G4947	Συρία	N-GSF-L	0.9780	model	61.56	b	several parses	συρίασ	2	G4947|Συρία|N-GSF-L|nt-form|2 ; G4947|Συρία|N-APF-L|nt-form+paradigm|0	G4947|Συρία|N-APF-L|nt-form+paradigm|0									
 1033018	Gen.33.18	18	106	109	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 1033018	Gen.33.18	19	110	120	παρενέλαβε							e	no candidate	παρενέλαβε	0											
@@ -21211,7 +21211,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 1034014	Gen.34.14	5	28	32	Λευὶ	G3017	Λευΐ		0.9965	unique	inf	a	one reading	λευί	1	G3017|Λευΐ||nt-form|5										
 1034014	Gen.34.14	6	33	35	οἱ	G3588	ὁ	T-NPM	0.9940	model	157.8	b	several parses	οἱ	2	G3588|ὁ|T-NPM|nt-form|1123 ; G3588|ὁ|T-VPM|nt-form|35	G3588|ὁ|T-VPM|nt-form|35									
 1034014	Gen.34.14	7	36	43	ἀδελφοὶ	G80	ἀδελφός	N-NPM	0.9835	model	92.21	b	several parses	ἀδελφοί	2	G80|ἀδελφός|N-VPM|nt-form|110 ; G80|ἀδελφός|N-NPM|nt-form|39	G80|ἀδελφός|N-VPM|nt-form|110									
-1034014	Gen.34.14	8	44	50	Δείνας	H1783	Δείνα		0.9395	hebrew-consistency	0	d	name-like: only common readings	δείνασ	0			G1170|δεῖνα|N-APM|analyser|0.3|capitalised mid-sentence: a name or title ; G6791|δεινός|A-APF|analyser|0.2812|capitalised mid-sentence: a name or title		1034003#3 H1783 דִינָ֖ה Dinah	7.68	N-GSF-P	tahot			transliterates
+1034014	Gen.34.14	8	44	50	Δείνας	H1783	Δείνα		0.9355	hebrew-consistency	0	d	name-like: only common readings	δείνασ	0			G1170|δεῖνα|N-APM|analyser|0.3|capitalised mid-sentence: a name or title ; G6791|δεινός|A-APF|analyser|0.2812|capitalised mid-sentence: a name or title		1034003#3 H1783 דִינָ֖ה Dinah	7.68	N-GSF-P	tahot			transliterates
 1034014	Gen.34.14	9	52	54	οὐ	G3756	οὐ	PRT-N	0.9965	unique	inf	a	one reading	οὐ	1	G3756|οὐ|PRT-N|nt-form|687										
 1034014	Gen.34.14	10	55	65	δυνησόμεθα	G1410	δύναμαι	V-FDI-1P	0.9965	unique	inf	a	one reading	δυνησόμεθα	1	G1410|δύναμαι|V-FDI-1P|nt-form|1										
 1034014	Gen.34.14	11	66	73	ποιῆσαι	G4160	ποιέω	V-AAN	0.9965	unique	inf	a	one reading	ποιῆσαι	1	G4160|ποιέω|V-AAN|nt-form|49										
@@ -21528,7 +21528,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 1034027	Gen.34.27	12	72	74	ἐν	G1722	ἐν	PREP	0.9965	unique	inf	a	one reading	ἐν	1	G1722|ἐν|PREP|nt-form|2829										
 1034027	Gen.34.27	13	75	76	ᾗ	G3739	ὅς, ἥ	R-DSF	0.9982	model	1068	b	several parses	ᾗ	2	G3739|ὅς, ἥ|R-DSF|nt-form|38 ; G3739|ὅς, ἥ|R-NSF|nt-form|1	G3739|ὅς, ἥ|R-NSF|nt-form|1									
 1034027	Gen.34.27	14	77	84	ἐμίαναν	G3392	μιαίνω	V-AAI-3P	0.9744	unique	inf	a	one reading	ἐμίαναν	1	G3392|μιαίνω|V-AAI-3P|analyser|1										
-1034027	Gen.34.27	15	85	91	Δείναν	H1783	Δείνα		0.9395	hebrew-consistency	0	d	name-like: no candidate	δείναν	0					1034005#6 H1783 דִּינָ֣ה Dinah	7.87	N-ASF-P	tahot			transliterates
+1034027	Gen.34.27	15	85	91	Δείναν	H1783	Δείνα		0.9355	hebrew-consistency	0	d	name-like: no candidate	δείναν	0					1034005#6 H1783 דִּינָ֣ה Dinah	7.87	N-ASF-P	tahot			transliterates
 1034027	Gen.34.27	16	92	95	τὴν	G3588	ὁ	T-ASF	0.9965	unique	inf	a	one reading	τήν	1	G3588|ὁ|T-ASF|nt-form|1579										
 1034027	Gen.34.27	17	96	103	ἀδελφὴν	G79	ἀδελφή	N-ASF	0.9965	unique	inf	a	one reading	ἀδελφήν	1	G79|ἀδελφή|N-ASF|nt-form|5										
 1034027	Gen.34.27	18	104	109	αὐτῶν	G846	αὐτός	P-GPM	0.8233	model	25.35	b	several parses	αὐτῶν	3	G846|αὐτός|P-GPM|nt-form|543 ; G846|αὐτός|P-GPN|nt-form|35 ; G846|αὐτός|P-GPF|nt-form|22	G846|αὐτός|P-GPF|nt-form|22									
@@ -21873,11 +21873,11 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 1035009	Gen.35.9	5	18	23	Ἰακὼβ	G2384	Ἰακώβ		0.9965	unique	inf	a	one reading	ἰακώβ	1	G2384|Ἰακώβ||nt-form|27										
 1035009	Gen.35.9	6	24	27	ἔτι	G2089	ἔτι	ADV	0.9965	unique	inf	a	one reading	ἔτι	1	G2089|ἔτι|ADV|nt-form|95										
 1035009	Gen.35.9	7	28	30	ἐν	G1722	ἐν	PREP	0.9965	unique	inf	a	one reading	ἐν	1	G1722|ἐν|PREP|nt-form|2829										
-1035009	Gen.35.9	8	31	36	Λουζᾷ	H3870	Λουζά		0.9395	hebrew-consistency	0	d	name-like: no candidate	λουζᾷ	0					1035006#3 H3870H ל֗וּזָ Luz	11.45	N-D??-L	tahot			transliterates
+1035009	Gen.35.9	8	31	36	Λουζᾷ	H3870	Λουζά		0.9355	hebrew-consistency	0	d	name-like: no candidate	λουζᾷ	0					1035006#3 H3870H ל֗וּזָ Luz	11.45	N-D??-L	tahot			transliterates
 1035009	Gen.35.9	9	38	41	ὅτε	G3753	ὅτε	PREP	0.7052	model	6.616	b	several parses	ὅτε	2	G3753|ὅτε|CONJ|nt-form|91 ; G3753|ὅτε|PREP|nt-form|15	G3753|ὅτε|CONJ|nt-form|91									
 1035009	Gen.35.9	10	42	52	παρεγένετο	G3854	παραγίνομαι	V-2ADI-3S	0.9965	unique	inf	a	one reading	παρεγένετο	1	G3854|παραγίνομαι|V-2ADI-3S|nt-form|5										
 1035009	Gen.35.9	11	53	55	ἐκ	G1537	ἐκ	PREP	0.9965	unique	inf	a	one reading	ἐκ	1	G1537|ἐκ|PREP|nt-form|697										
-1035009	Gen.35.9	12	56	68	Μεσοποταμίας	G3318	Μεσοποταμία		0.9395	hebrew-consistency	0	d	name-like: no candidate	μεσοποταμίασ	0					5023004#20 H0763G אֲרַ֥ם נַהֲרַ֖יִם Mesopotamia	20.00	N-G??-L	tbesg			transliterates
+1035009	Gen.35.9	12	56	68	Μεσοποταμίας	G3318	Μεσοποταμία		0.9355	hebrew-consistency	0	d	name-like: no candidate	μεσοποταμίασ	0					5023004#20 H0763G אֲרַ֥ם נַהֲרַ֖יִם Mesopotamia	20.00	N-G??-L	tbesg			transliterates
 1035009	Gen.35.9	13	69	72	τῆς	G3588	ὁ	T-GSF	0.9965	unique	inf	a	one reading	τῆσ	1	G3588|ὁ|T-GSF|nt-form|1350										
 1035009	Gen.35.9	14	73	79	Συρίας	G4947	Συρία	N-GSF-L	0.9940	model	144.6	b	several parses	συρίασ	2	G4947|Συρία|N-GSF-L|nt-form|2 ; G4947|Συρία|N-APF-L|nt-form+paradigm|0	G4947|Συρία|N-APF-L|nt-form+paradigm|0									
 1035009	Gen.35.9	15	81	84	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
@@ -22654,7 +22654,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 1036023	Gen.36.23	9	53	56	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 1036023	Gen.36.23	10	57	62	Σωφὰρ							d	name-like: only common readings	σωφάρ	0			G9392|σωφάρ||tbesg|1|capitalised mid-sentence: a name or title ; G9392|σωφάρ|N-ASN|analyser|1|capitalised mid-sentence: a name or title ; G9392|σωφάρ|N-NSN|analyser|1|capitalised mid-sentence: a name or title ; G9392|σωφάρ|N-VSN|analyser|1|capitalised mid-sentence: a name or title						no matching Hebrew name; a Hebrew name of the verse may be its counterpart		
 1036023	Gen.36.23	11	64	67	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
-1036023	Gen.36.23	12	68	72	Ὠμάρ	H201	Ὠμάρ		0.9895	hebrew-nearby	11.3713	d	name-like: no candidate	ὠμάρ	0		H836			1036011#5 H0201 אוֹמָ֔ר Omar	12.24	N-?SM-P	tahot			transliterates
+1036023	Gen.36.23	12	68	72	Ὠμάρ	H201	Ὠμάρ		0.9855	hebrew-nearby	11.3713	d	name-like: no candidate	ὠμάρ	0		H836			1036011#5 H0201 אוֹמָ֔ר Omar	12.24	N-?SM-P	tahot			transliterates
 1036024	Gen.36.24	0	0	3	Καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 1036024	Gen.36.24	1	4	9	οὗτοι	G3778	οὗτος	D-NPM	0.9965	unique	inf	a	one reading	οὗτοι	1	G3778|οὗτος|D-NPM|nt-form|75										
 1036024	Gen.36.24	2	10	14	υἱοὶ	G5207	υἱός	N-NPM	0.9835	model	74.71	b	several parses	υἱοί	2	G5207|υἱός|N-NPM|nt-form|32 ; G5207|υἱός|N-VPM|nt-form|1	G5207|υἱός|N-VPM|nt-form|1									
@@ -22743,7 +22743,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 1036030	Gen.36.30	12	81	86	αὐτῶν	G846	αὐτός	P-GPM	0.8233	model	31.17	b	several parses	αὐτῶν	3	G846|αὐτός|P-GPM|nt-form|543 ; G846|αὐτός|P-GPN|nt-form|35 ; G846|αὐτός|P-GPF|nt-form|22	G846|αὐτός|P-GPN|nt-form|35									
 1036030	Gen.36.30	13	87	89	ἐν	G1722	ἐν	PREP	0.9965	unique	inf	a	one reading	ἐν	1	G1722|ἐν|PREP|nt-form|2829										
 1036030	Gen.36.30	14	90	92	γῇ	G1093	γῆ	N-DSF	0.9965	unique	inf	a	one reading	γῇ	1	G1093|γῆ|N-DSF|nt-form|14										
-1036030	Gen.36.30	15	93	97	Ἐδώμ	H123	Ἐδώμ		0.9895	hebrew-nearby	12.1975	d	name-like: no candidate	ἐδώμ	0					1036031#6 H0123G אֱד֑וֹם Edom	12.20	N-?SM-P	tahot			transliterates
+1036030	Gen.36.30	15	93	97	Ἐδώμ	H123	Ἐδώμ		0.9855	hebrew-nearby	12.1975	d	name-like: no candidate	ἐδώμ	0					1036031#6 H0123G אֱד֑וֹם Edom	12.20	N-?SM-P	tahot			transliterates
 1036031	Gen.36.31	0	0	3	Καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 1036031	Gen.36.31	1	4	9	οὗτοι	G3778	οὗτος	D-NPM	0.9965	unique	inf	a	one reading	οὗτοι	1	G3778|οὗτος|D-NPM|nt-form|75										
 1036031	Gen.36.31	2	10	12	οἱ	G3588	ὁ	T-NPM	0.9982	model	196.1	b	several parses	οἱ	2	G3588|ὁ|T-NPM|nt-form|1123 ; G3588|ὁ|T-VPM|nt-form|35	G3588|ὁ|T-VPM|nt-form|35									
@@ -29957,7 +29957,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 1046020	Gen.46.20	27	169	170	ἡ	G3588	ὁ	T-NSF	0.9899	model	124.7	b	several parses	ἡ	2	G3588|ὁ|T-NSF|nt-form|1000 ; G3588|ὁ|T-VSF|nt-form|13	G3588|ὁ|T-VSF|nt-form|13									
 1046020	Gen.46.20	28	171	178	παλλακὴ	G8589	παλλακή	N-NSF	0.9854	model	144.9	b	several parses	παλλακή	2	G8589|παλλακή|N-NSF|analyser|1 ; G8589|παλλακή|N-VSF|analyser|1	G8589|παλλακή|N-VSF|analyser|1									
 1046020	Gen.46.20	29	179	180	ἡ	G3588	ὁ	T-NSF	0.9637	model	56.43	b	several parses	ἡ	2	G3588|ὁ|T-NSF|nt-form|1000 ; G3588|ὁ|T-VSF|nt-form|13	G3588|ὁ|T-VSF|nt-form|13									
-1046020	Gen.46.20	30	181	185	Σύρα	G4948	Σύρος	N-NPN-L	0.9895	hebrew-nearby	14.3717	d	name-like: no candidate	σύρα	0		H8294			1046015#8 H0758L אֲרָ֔ם -aram	20.00	N-NPN-L	tbesg			transliterates
+1046020	Gen.46.20	30	181	185	Σύρα	G4948	Σύρος	N-NPN-L	0.9855	hebrew-nearby	14.3717	d	name-like: no candidate	σύρα	0		H8294			1046015#8 H0758L אֲרָ֔ם -aram	20.00	N-NPN-L	tbesg			transliterates
 1046020	Gen.46.20	31	187	190	τὸν	G3588	ὁ	T-ASM	0.9513	model	36.72	b	several parses	τόν	2	G3588|ὁ|T-ASM|nt-form|1638 ; G3588|ὁ|T-DSF|nt-form|1	G3588|ὁ|T-DSF|nt-form|1									
 1046020	Gen.46.20	32	191	196	Μαχίρ							d	name-like: no candidate	μαχίρ	0									no matching Hebrew name; the form matched several Hebrew numbers		
 1046020	Gen.46.20	33	198	203	Μαχὶρ							d	name-like: no candidate	μαχίρ	0									no matching Hebrew name; the form matched several Hebrew numbers		
@@ -30109,7 +30109,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 1046028	Gen.46.28	12	80	85	πόλιν	G4172	πόλις	N-ASF	0.9965	unique	inf	a	one reading	πόλιν	1	G4172|πόλις|N-ASF|nt-form|63		G4172|πόλις||nt-form|1|lower case: not a name								
 1046028	Gen.46.28	13	87	90	εἰς	G1519	εἰς	PREP	0.9965	unique	inf	a	one reading	εἰσ	1	G1519|εἰς|PREP|nt-form|1802										
 1046028	Gen.46.28	14	91	94	γῆν	G1093	γῆ	N-ASF	0.9965	unique	inf	a	one reading	γῆν	1	G1093|γῆ|N-ASF|nt-form|79										
-1046028	Gen.46.28	15	95	102	Ῥαμεσσῆ	H7486	Ῥαμεσσῆ		0.9395	hebrew-consistency	0	d	name-like: no candidate	ραμεσσῆ	0					1047011#15 H7486G רַעְמְסֵ֑ס Rameses	9.27	N-???-L	tahot			transliterates
+1046028	Gen.46.28	15	95	102	Ῥαμεσσῆ	H7486	Ῥαμεσσῆ		0.9355	hebrew-consistency	0	d	name-like: no candidate	ραμεσσῆ	0					1047011#15 H7486G רַעְמְסֵ֑ס Rameses	9.27	N-???-L	tahot			transliterates
 1046029	Gen.46.29	0	0	6	Ζεύξας	G7599	ζεύγνυμι	V-AAP-NSM	0.9744	unique	inf	a	one reading	ζεύξασ	1	G7599|ζεύγνυμι|V-AAP-NSM|analyser|1										
 1046029	Gen.46.29	1	7	9	δὲ	G1161	δέ	CONJ	0.9965	unique	inf	a	one reading	δέ	1	G1161|δέ|CONJ|nt-form|2920										
 1046029	Gen.46.29	2	10	15	Ἰωσὴφ	G2501	Ἰωσήφ		0.9965	unique	inf	a	one reading	ἰωσήφ	1	G2501|Ἰωσήφ||nt-form|36										
@@ -31260,7 +31260,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 1048007	Gen.48.7	2	7	12	ἡνίκα	G2259	ἡνίκα	CONJ	0.9965	unique	inf	a	one reading	ἡνίκα	1	G2259|ἡνίκα|CONJ|nt-form|2										
 1048007	Gen.48.7	3	13	20	ἠρχόμην	G757	ἄρχω	V-IMI-1S	0.4742	model	5.855	c	several words	ἠρχόμην	5	G2064|ἔρχομαι|V-INI-1S|analyser|1 ; G757|ἄρχω|V-IMI-1S|analyser|0.8843 ; G756|ἄρχομαι|V-IMI-1S|analyser|0.6179 ; G757|ἄρχω|V-IPI-1S|analyser|0.1326 ; G756|ἄρχομαι|V-INI-1S|analyser|0.0927	G2064|ἔρχομαι|V-INI-1S|analyser|1									
 1048007	Gen.48.7	4	21	23	ἐκ	G1537	ἐκ	PREP	0.9965	unique	inf	a	one reading	ἐκ	1	G1537|ἐκ|PREP|nt-form|697										
-1048007	Gen.48.7	5	24	36	Μεσοποταμίας	G3318	Μεσοποταμία		0.9395	hebrew-consistency	0	d	name-like: no candidate	μεσοποταμίασ	0					5023004#20 H0763G אֲרַ֥ם נַהֲרַ֖יִם Mesopotamia	20.00	N-G??-L	tbesg			transliterates
+1048007	Gen.48.7	5	24	36	Μεσοποταμίας	G3318	Μεσοποταμία		0.9355	hebrew-consistency	0	d	name-like: no candidate	μεσοποταμίασ	0					5023004#20 H0763G אֲרַ֥ם נַהֲרַ֖יִם Mesopotamia	20.00	N-G??-L	tbesg			transliterates
 1048007	Gen.48.7	6	37	40	τῆς	G3588	ὁ	T-GSF	0.9965	unique	inf	a	one reading	τῆσ	1	G3588|ὁ|T-GSF|nt-form|1350										
 1048007	Gen.48.7	7	41	47	Συρίας	G4947	Συρία	N-GSF-L	0.9862	model	116.4	b	several parses	συρίασ	2	G4947|Συρία|N-GSF-L|nt-form|2 ; G4947|Συρία|N-APF-L|nt-form+paradigm|0	G4947|Συρία|N-APF-L|nt-form+paradigm|0									
 1048007	Gen.48.7	8	49	56	ἀπέθανε	G599	ἀποθνήσκω	V-2AAI-3S	0.9965	unique	inf	a	one reading	ἀπέθανε	1	G599|ἀποθνήσκω|V-2AAI-3S|nt-form:movable-nu|33										

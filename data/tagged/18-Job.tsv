@@ -9834,7 +9834,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 18032016	Job.32.16	7	43	54	ἀπεκρίθησαν	G611	ἀποκρίνω	V-ADI-3P	0.9965	unique	inf	a	one reading	ἀπεκρίθησαν	1	G611|ἀποκρίνω|V-ADI-3P|nt-form|19										
 18032017	Job.32.17	0	0	8	Ὑπολαβὼν	G5274	ὑπολαμβάνω	V-2AAP-NSM	0.9965	unique	inf	a	one reading	ὑπολαβών	1	G5274|ὑπολαμβάνω|V-2AAP-NSM|nt-form|1										
 18032017	Job.32.17	1	9	11	δὲ	G1161	δέ	CONJ	0.9965	unique	inf	a	one reading	δέ	1	G1161|δέ|CONJ|nt-form|2920										
-18032017	Job.32.17	2	12	18	Ἐλιοῦς	H453	Ἐλιούς		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἐλιοῦσ	0					18032002#3 H0453K אֱלִיה֣וּא Elihu	6.67	N-APM-P	tahot			transliterates
+18032017	Job.32.17	2	12	18	Ἐλιοῦς	H453	Ἐλιούς		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἐλιοῦσ	0					18032002#3 H0453K אֱלִיה֣וּא Elihu	6.67	N-APM-P	tahot			transliterates
 18032017	Job.32.17	3	20	25	λέγει	G3004	λέγω	V-PAI-3S	0.9965	unique	inf	a	one reading	λέγει	1	G3004|λέγω|V-PAI-3S|nt-form|342										
 18032018	Job.32.18	0	0	5	πάλιν	G3825	πάλιν	ADV	0.9965	unique	inf	a	one reading	πάλιν	1	G3825|πάλιν|ADV|nt-form|145										
 18032018	Job.32.18	1	6	12	λαλήσω	G2980	λαλέω	V-FAI-1S	0.8944	model	22.47	b	several parses	λαλήσω	2	G2980|λαλέω|V-FAI-1S|nt-form|3 ; G2980|λαλέω|V-AAS-1S|nt-form|2	G2980|λαλέω|V-AAS-1S|nt-form|2									
@@ -13462,7 +13462,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 18042017	Job.42.17	52	328	333	αὐτὸς	G846	αὐτός	P-NSM	0.9965	unique	inf	a	one reading	αὐτόσ	1	G846|αὐτός|P-NSM|nt-form|178										
 18042017	Job.42.17	53	334	340	πατρὸς	G3962	πατήρ	N-GSM	0.9965	unique	inf	a	one reading	πατρόσ	1	G3962|πατήρ|N-GSM|nt-form|23		G3962|πατήρ|N-GSM-T|nt-form|81|lower case: not a title								
 18042017	Job.42.17	54	341	344	μὲν	G3303	μέν	PRT	0.9965	unique	inf	a	one reading	μέν	1	G3303|μέν|PRT|nt-form|196										
-18042017	Job.42.17	55	345	349	Ζαρὲ	G2196	Ζαρά		0.9395	hebrew-consistency	0	d	name-like: no candidate	ζαρέ	0					1036013#5 H2226G זֶ֖רַח Zerah	20.00	N-?SM-P	tbesg			transliterates
+18042017	Job.42.17	55	345	349	Ζαρὲ	G2196	Ζαρά		0.9355	hebrew-consistency	0	d	name-like: no candidate	ζαρέ	0					1036013#5 H2226G זֶ֖רַח Zerah	20.00	N-?SM-P	tbesg			transliterates
 18042017	Job.42.17	56	350	352	ἐκ	G1537	ἐκ	PREP	0.9965	unique	inf	a	one reading	ἐκ	1	G1537|ἐκ|PREP|nt-form|697										
 18042017	Job.42.17	57	353	356	τῶν	G3588	ὁ	T-GPM	0.7607	model	20.97	b	several parses	τῶν	3	G3588|ὁ|T-GPM|nt-form|848 ; G3588|ὁ|T-GPN|nt-form|264 ; G3588|ὁ|T-GPF|nt-form|147	G3588|ὁ|T-GPN|nt-form|264									
 18042017	Job.42.17	58	357	361	Ἡσαῦ	G2269	Ἠσαῦ		0.9965	unique	inf	a	one reading	ἡσαῦ	1	G2269|Ἠσαῦ||nt-form:name-breathing|3										
@@ -13484,7 +13484,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 18042017	Job.42.17	74	452	454	οἱ	G3588	ὁ	T-NPM	0.9940	model	154	b	several parses	οἱ	2	G3588|ὁ|T-NPM|nt-form|1123 ; G3588|ὁ|T-VPM|nt-form|35	G3588|ὁ|T-VPM|nt-form|35									
 18042017	Job.42.17	75	455	468	βασιλεύσαντες	G936	βασιλεύω	V-AAP-NPM	0.9744	unique	inf	a	one reading	βασιλεύσαντεσ	1	G936|βασιλεύω|V-AAP-NPM|analyser|1										
 18042017	Job.42.17	76	469	471	ἐν	G1722	ἐν	PREP	0.9965	unique	inf	a	one reading	ἐν	1	G1722|ἐν|PREP|nt-form|2829										
-18042017	Job.42.17	77	472	476	Ἐδὼμ	H123	Ἐδώμ		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἐδώμ	0					1025030#18 H0123H אֱדֽוֹם Edom	13.20	N-DSM-P	tahot			transliterates
+18042017	Job.42.17	77	472	476	Ἐδὼμ	H123	Ἐδώμ		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἐδώμ	0					1025030#18 H0123H אֱדֽוֹם Edom	13.20	N-DSM-P	tahot			transliterates
 18042017	Job.42.17	78	478	480	ἧς	G3739	ὅς, ἥ	R-GSF	0.9965	unique	inf	a	one reading	ἧσ	1	G3739|ὅς, ἥ|R-GSF|nt-form|49										
 18042017	Job.42.17	79	481	484	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 18042017	Job.42.17	80	485	490	αὐτὸς	G846	αὐτός	P-NSM	0.9965	unique	inf	a	one reading	αὐτόσ	1	G846|αὐτός|P-NSM|nt-form|178										
@@ -13500,7 +13500,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 18042017	Job.42.17	90	538	540	τῇ	G3588	ὁ	T-DSF	0.9965	unique	inf	a	one reading	τῇ	1	G3588|ὁ|T-DSF|nt-form|904										
 18042017	Job.42.17	91	541	546	πόλει	G4172	πόλις	N-DSF	0.9965	unique	inf	a	one reading	πόλει	1	G4172|πόλις|N-DSF|nt-form|22										
 18042017	Job.42.17	92	547	552	αὐτοῦ	G846	αὐτός	P-GSM	0.9420	model	28.02	c	several words	αὐτοῦ	5	G846|αὐτός|P-GSM|nt-form|1456 ; G846|αὐτός|P-GSN|nt-form|52 ; G847|αὐτοῦ|ADV|nt-form|5 ; G1438|ἑαυτοῦ|F-3GSM|nt-form|1 ; G1438|ἑαυτοῦ|F-3GSN|nt-form+paradigm|0	G846|αὐτός|P-GSN|nt-form|52									
-18042017	Job.42.17	93	553	560	Δενναβά	H1838	Δενναβά		0.9395	hebrew-consistency	0	d	name-like: no candidate	δενναβά	0					1036032#8 H1838 דִּנְהָֽבָה Dinhabah	15.00	N-???-L	tahot			transliterates
+18042017	Job.42.17	93	553	560	Δενναβά	H1838	Δενναβά		0.9355	hebrew-consistency	0	d	name-like: no candidate	δενναβά	0					1036032#8 H1838 דִּנְהָֽבָה Dinhabah	15.00	N-???-L	tahot			transliterates
 18042017	Job.42.17	94	562	566	μετὰ	G3326	μετά	PREP	0.9965	unique	inf	a	one reading	μετά	1	G3326|μετά|PREP|nt-form|301										
 18042017	Job.42.17	95	567	569	δὲ	G1161	δέ	CONJ	0.9965	unique	inf	a	one reading	δέ	1	G1161|δέ|CONJ|nt-form|2920										
 18042017	Job.42.17	96	570	575	Βαλὰκ	G904	Βαλάκ		0.9965	unique	inf	a	one reading	βαλάκ	1	G904|Βαλάκ||nt-form|1										
@@ -13531,7 +13531,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 18042017	Job.42.17	121	716	718	ἐν	G1722	ἐν	PREP	0.9965	unique	inf	a	one reading	ἐν	1	G1722|ἐν|PREP|nt-form|2829										
 18042017	Job.42.17	122	719	721	τῷ	G3588	ὁ	T-DSN	0.9835	model	75.25	b	several parses	τῷ	2	G3588|ὁ|T-DSM|nt-form|863 ; G3588|ὁ|T-DSN|nt-form|424	G3588|ὁ|T-DSM|nt-form|863									
 18042017	Job.42.17	123	722	727	πεδίῳ	G8676	πεδίον	N-DSN	0.9744	unique	inf	a	one reading	πεδίῳ	1	G8676|πεδίον|N-DSN|analyser|1										
-18042017	Job.42.17	124	728	732	Μωὰβ	H4124	Μωάβ		0.9395	hebrew-consistency	0	d	name-like: no candidate	μωάβ	0					1019037#6 H4124H מוֹאָ֑ב Moab	12.86	N-?SM-P	tahot			transliterates
+18042017	Job.42.17	124	728	732	Μωὰβ	H4124	Μωάβ		0.9355	hebrew-consistency	0	d	name-like: no candidate	μωάβ	0					1019037#6 H4124H מוֹאָ֑ב Moab	12.86	N-?SM-P	tahot			transliterates
 18042017	Job.42.17	125	734	737	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 18042017	Job.42.17	126	738	743	ὄνομα	G3686	ὄνομα	N-ASN	0.5960	model	0.4123	b	several parses	ὄνομα	3	G3686|ὄνομα|N-ASN|nt-form|69 ; G3686|ὄνομα|N-NSN|nt-form|37 ; G3686|ὄνομα|N-VSN|nt-form+paradigm|0	G3686|ὄνομα|N-NSN|nt-form|37									
 18042017	Job.42.17	127	744	746	τῇ	G3588	ὁ	T-DSF	0.9965	unique	inf	a	one reading	τῇ	1	G3588|ὁ|T-DSF|nt-form|904										
@@ -13544,17 +13544,17 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 18042017	Job.42.17	134	782	786	πρὸς	G4314	πρός	PREP	0.9965	unique	inf	a	one reading	πρόσ	1	G4314|πρός|PREP|nt-form|734										
 18042017	Job.42.17	135	787	792	αὐτὸν	G846	αὐτός	P-ASM	0.9965	unique	inf	a	one reading	αὐτόν	1	G846|αὐτός|P-ASM|nt-form|1006										
 18042017	Job.42.17	136	793	798	φίλοι	G5384	φίλος	A-NPM	0.9835	model	84.05	b	several parses	φίλοι	2	G5384|φίλος|A-NPM|nt-form|4 ; G5384|φίλος|A-VPM|nt-form+paradigm|0	G5384|φίλος|A-VPM|nt-form+paradigm|0									
-18042017	Job.42.17	137	800	806	Ἐλιφὰς	H464	Ἑλιφάς		0.9895	hebrew-nearby	12.8121	d	name-like: no candidate	ἐλιφάσ	0					18042007#13 H0464H אֱלִיפַ֣ז Eliphaz	12.81	N-?SM-P	tahot			transliterates
+18042017	Job.42.17	137	800	806	Ἐλιφὰς	H464	Ἑλιφάς		0.9855	hebrew-nearby	12.8121	d	name-like: no candidate	ἐλιφάσ	0					18042007#13 H0464H אֱלִיפַ֣ז Eliphaz	12.81	N-?SM-P	tahot			transliterates
 18042017	Job.42.17	138	807	810	τῶν	G3588	ὁ	T-GPM	0.8233	model	31.56	b	several parses	τῶν	3	G3588|ὁ|T-GPM|nt-form|848 ; G3588|ὁ|T-GPN|nt-form|264 ; G3588|ὁ|T-GPF|nt-form|147	G3588|ὁ|T-GPN|nt-form|264									
 18042017	Job.42.17	139	811	815	Ἡσαῦ	G2269	Ἠσαῦ		0.9965	unique	inf	a	one reading	ἡσαῦ	1	G2269|Ἠσαῦ||nt-form:name-breathing|3										
 18042017	Job.42.17	140	816	820	υἱῶν	G5207	υἱός	N-GPM	0.9965	unique	inf	a	one reading	υἱῶν	1	G5207|υἱός|N-GPM|nt-form|17										
 18042017	Job.42.17	141	821	829	Θαιμανῶν							d	name-like: no candidate	θαιμανῶν	0									no Hebrew name in the verse; the form matched several Hebrew numbers		
 18042017	Job.42.17	142	830	838	βασιλεὺς	G935	βασιλεύς	N-NSM	0.9965	unique	inf	a	one reading	βασιλεύσ	1	G935|βασιλεύς|N-NSM|nt-form|21		G935|βασιλεύς|N-NSM-T|nt-form|27|lower case: not a title ; G935|βασιλεύς|N-VSM-T|nt-form|1|lower case: not a title								
-18042017	Job.42.17	143	840	846	Βαλδὰδ	H1085	Βαλδάδ		0.9895	hebrew-nearby	13.012	d	name-like: no candidate	βαλδάδ	0					18042009#4 H1085 בִלְדַּ֣ד Bildad	16.13	N-?SM-P	tahot			transliterates
+18042017	Job.42.17	143	840	846	Βαλδὰδ	H1085	Βαλδάδ		0.9855	hebrew-nearby	13.012	d	name-like: no candidate	βαλδάδ	0					18042009#4 H1085 בִלְדַּ֣ד Bildad	16.13	N-?SM-P	tahot			transliterates
 18042017	Job.42.17	144	847	848	ὁ	G3588	ὁ	T-NSM	0.9835	model	85.48	b	several parses	ὁ	2	G3588|ὁ|T-NSM|nt-form|3129 ; G3588|ὁ|T-VSM|nt-form|43	G3588|ὁ|T-VSM|nt-form|43									
 18042017	Job.42.17	145	849	857	Σαυχαίων							d	name-like: no candidate	σαυχαίων	0									no Hebrew name in the verse		
 18042017	Job.42.17	146	858	866	τύραννος							u	lower case: only name readings	τύραννοσ	0			G5181|Τύραννος||tbesg|1|lower case: not a name								
-18042017	Job.42.17	147	868	873	Σωφὰρ	H6691	Σωφάρ		0.9895	hebrew-nearby	16.3327	d	name-like: only common readings	σωφάρ	0			G9392|σωφάρ||tbesg|1|capitalised mid-sentence: a name or title ; G9392|σωφάρ|N-ASN|analyser|1|capitalised mid-sentence: a name or title ; G9392|σωφάρ|N-NSN|analyser|1|capitalised mid-sentence: a name or title ; G9392|σωφάρ|N-VSN|analyser|1|capitalised mid-sentence: a name or title		18042009#6 H6691 צֹפַר֙ Zophar	16.33	N-?SM-P	tahot			transliterates
+18042017	Job.42.17	147	868	873	Σωφὰρ	H6691	Σωφάρ		0.9855	hebrew-nearby	16.3327	d	name-like: only common readings	σωφάρ	0			G9392|σωφάρ||tbesg|1|capitalised mid-sentence: a name or title ; G9392|σωφάρ|N-ASN|analyser|1|capitalised mid-sentence: a name or title ; G9392|σωφάρ|N-NSN|analyser|1|capitalised mid-sentence: a name or title ; G9392|σωφάρ|N-VSN|analyser|1|capitalised mid-sentence: a name or title		18042009#6 H6691 צֹפַר֙ Zophar	16.33	N-?SM-P	tahot			transliterates
 18042017	Job.42.17	148	874	875	ὁ	G3588	ὁ	T-NSM	0.9835	model	85.48	b	several parses	ὁ	2	G3588|ὁ|T-NSM|nt-form|3129 ; G3588|ὁ|T-VSM|nt-form|43	G3588|ὁ|T-VSM|nt-form|43									
 18042017	Job.42.17	149	876	883	Μιναίων							d	name-like: no candidate	μιναίων	0									no Hebrew name in the verse		
 18042017	Job.42.17	150	884	892	βασιλεύς	G935	βασιλεύς	N-NSM	0.9965	unique	inf	a	one reading	βασιλεύσ	1	G935|βασιλεύς|N-NSM|nt-form|21		G935|βασιλεύς|N-NSM-T|nt-form|27|lower case: not a title ; G935|βασιλεύς|N-VSM-T|nt-form|1|lower case: not a title								

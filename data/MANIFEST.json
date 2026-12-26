@@ -1,8 +1,8 @@
 {
  "inputs": {
   "data/source/LXX.json": {
-   "bytes": 9415908,
-   "sha256": "31e0a963c39a1742026ea054b50b0396e68a97c5d1a3a444c228f88b051ea74f"
+   "bytes": 9435047,
+   "sha256": "23d9d6d0f2c8b61a1f7b6099c24c4494ee60c421f48a533111f5e2f06b589ab9"
   },
   "data/source/versemap_lxx_to_english.json": {
    "bytes": 488886,
@@ -11,16 +11,16 @@
  },
  "outputs": {
   "data/report.json": {
-   "bytes": 82659,
-   "sha256": "ce60183b19723443836c7bcb924d9d61599111ad9aed5db12fd4e3d4c6442d01"
+   "bytes": 82543,
+   "sha256": "52793afcf9652625e798ebd4c6d0b36dc7d91eff2e89658d8b08dcc3d946c7f6"
   },
   "data/tagged/01-Gen.tsv": {
    "bytes": 6127644,
-   "sha256": "6b4b089641f32e5534478c05df168d575801ce18e15daa6aaa713b7a086b0dfa"
+   "sha256": "6e0838ebd9c5e6ca508b58ead974f539fd6573b22f5bc42c3f93d4b03fee8c3c"
   },
   "data/tagged/02-Exod.tsv": {
    "bytes": 4759540,
-   "sha256": "c5d05032e5cac755b743e3d94fa18027cb7a917f607716a11fa6687d53ff10ff"
+   "sha256": "32bf58db3a0b079eaf4410ef2fa342115d3a02975805fe11b5d2673c6f7f7236"
   },
   "data/tagged/03-Lev.tsv": {
    "bytes": 3703197,
@@ -28,63 +28,63 @@
   },
   "data/tagged/04-Num.tsv": {
    "bytes": 4761629,
-   "sha256": "cdca1cc1d7bbf9fdd540224b879d6940a98407bf83b6bfbbd2fc5106d1c14596"
+   "sha256": "1c693c91a36f5b8e7d92a70d7a975586583981245bd54ee26356a37422c835ac"
   },
   "data/tagged/05-Deut.tsv": {
    "bytes": 4317657,
-   "sha256": "29e4b06807cb13b2148861abe9a2963fdd808afe20b4d302c2c7664fdc01fe6d"
+   "sha256": "5b4ac8e7ee111dfa848a9e46a1882e7117728062ea4bec4b50cd36bf7e831aa2"
   },
   "data/tagged/06-Josh.tsv": {
    "bytes": 2780957,
-   "sha256": "37c4efd79ccd55fea5f70501a63500186468abc2ec54322279f0c9af7600875b"
+   "sha256": "561f36eb90304d964c5c822dbd4bdbbeaa0010e183544c6a12377a2f3a37e3b5"
   },
   "data/tagged/07-Judg.tsv": {
-   "bytes": 2887435,
-   "sha256": "c0b38b068e802337d4e12d6a57d66b8478777251ae161be6eaab4743a1c078c9"
+   "bytes": 2887434,
+   "sha256": "e77d0b64434d72d8cc492fb802aecdc1ddf2f54d17db74e7571ffa32bad0f9d0"
   },
   "data/tagged/08-Ruth.tsv": {
    "bytes": 382266,
-   "sha256": "531c6443c7388358d02f6ab712df19210a30888eb99aec5875bf4359b2e270ec"
+   "sha256": "a732ae1b3e94be9f2ed82c683440f0eb5a9deb3bbf8ffbf3a40adb02b51eded5"
   },
   "data/tagged/09-1Sam.tsv": {
    "bytes": 3761941,
-   "sha256": "997b4c4eb31a240598c3bacef0b270368d858c0528c55178f3ca6fa1213bcf21"
+   "sha256": "99bd488f41b31fe9d9096fcaf0ed6a95cc059e622100f6623aecdf685da3607b"
   },
   "data/tagged/10-2Sam.tsv": {
    "bytes": 3421368,
-   "sha256": "568a3450cc448eb35be1de3e9be8e1be9c4a6233d6f4f06ac88c163affc50eed"
+   "sha256": "b2ae2ce4f2fe5b6dfad24d4a828df4628999e282cb681fb443fe83d96186d42f"
   },
   "data/tagged/11-1Kgs.tsv": {
    "bytes": 4010115,
-   "sha256": "7ba0b149aaaf9e97568259813db01e2b45c86800d09a343c0a6a1ea19fffe692"
+   "sha256": "a01dd23b21a61e7e8cda90701a863f01f792c229e042d1f9d03b96192696e7c0"
   },
   "data/tagged/12-2Kgs.tsv": {
    "bytes": 3608848,
-   "sha256": "fad796af7fcb98092eb82238e5ba00f6d44c2c5f60334ae56b9f7c89099158f0"
+   "sha256": "4c5e00540f7d909cde5ffb765e94338c6a5ae27c7f3d75dd2f953004d34de5d9"
   },
   "data/tagged/13-1Chr.tsv": {
    "bytes": 3204887,
-   "sha256": "6e435ce6c552abf384e7f85d97dcd3534baafef53337a5ee57d0504be93920bf"
+   "sha256": "e353cbf66040e2c837e5453415cfc2ac40ae8e54b2783326c3016c0c4d478653"
   },
   "data/tagged/14-2Chr.tsv": {
    "bytes": 4106621,
-   "sha256": "7fd7992bf4d98b29df19ef9454927aa860520285c14a70f8cfc88e56953fad43"
+   "sha256": "9c54c481ed8cd4a44bdd1891c7fc9e010ff48db9cda785e2710f548e86cb54aa"
   },
   "data/tagged/15-Ezra.tsv": {
    "bytes": 2558770,
-   "sha256": "d2cab70106b6a479037ecb97839bf0837ea406ff0e6c124605954681cf66df9c"
+   "sha256": "b18c972becfb8deea7e3be0e6330468212dfd7886405c791d88e91bdd7d493b1"
   },
   "data/tagged/17-Esth.tsv": {
    "bytes": 1118898,
-   "sha256": "44607b18ecea7a49b170cabc05df9b24527779d489be50532c7fa7483e5d2cd0"
+   "sha256": "7b6ffad580093d2517519fb1097d9848802c1bb717db032d414b17670fb48758"
   },
   "data/tagged/18-Job.tsv": {
    "bytes": 2581782,
-   "sha256": "5c9b6b89f4d74cf6eb0daed6a81a32dd9e85f0cb8f19132c33822db38c6d9c83"
+   "sha256": "5449cac77bc79e7b15c77771509eab7d9a381675316cdb2f652713942d9f8c43"
   },
   "data/tagged/19-Ps.tsv": {
-   "bytes": 6647683,
-   "sha256": "69fbe93f4d1a6be3205bf06ff3bd56b0a28af600430bdb8e8a178a173de9664e"
+   "bytes": 6582708,
+   "sha256": "42af23804661d88cebe768ac4cec27f48fdefba62425acbe244634e93aebcf46"
   },
   "data/tagged/20-Prov.tsv": {
    "bytes": 2230345,
@@ -100,11 +100,11 @@
   },
   "data/tagged/23-Isa.tsv": {
    "bytes": 5165030,
-   "sha256": "f916b87a2a95a2f2b78445bb20ca89920197ad37386b463d8c1699e5574241b4"
+   "sha256": "cbb2f1d2713d0485fff294e98d9cf8a95259593ab943b7c90597416964f9da4d"
   },
   "data/tagged/24-Jer.tsv": {
    "bytes": 5461997,
-   "sha256": "aa2b2e871ff2e837cf42a2676bd5d6ab187d9e1771c824077d6cbad6cdca21d6"
+   "sha256": "b78d2ad174459b654c2210278916358f154ac1d778f764d84be8c1638ccfda9b"
   },
   "data/tagged/25-Lam.tsv": {
    "bytes": 477023,
@@ -112,15 +112,15 @@
   },
   "data/tagged/26-Ezek.tsv": {
    "bytes": 5605240,
-   "sha256": "da45fb7b44afeef31de0d95d83c75f05a6a36af935966e3559bcb9a08196f108"
+   "sha256": "9972ec6a5a849ba973c333c961e95fe07064cec97227cf9b2d92f53c99ca5e61"
   },
   "data/tagged/27-Dan.tsv": {
    "bytes": 2001471,
-   "sha256": "9a5bee46c2e669b04c8384d694cdaf8398395c62a5927fa376a0ca76269410fd"
+   "sha256": "cb3e2d4fb8b8c4adfd2ad16947e40c0756202c133245a1f7e16537be132fcff5"
   },
   "data/tagged/28-Hos.tsv": {
    "bytes": 749734,
-   "sha256": "58780cc814803e34f5fd99bc98c71a69850fc660813774f43b3524e7a717f62c"
+   "sha256": "86ae2272de32ba73520190a996dd910d73e1cc88fd533119349352b66cec3254"
   },
   "data/tagged/29-Joel.tsv": {
    "bytes": 305444,
@@ -128,7 +128,7 @@
   },
   "data/tagged/30-Amos.tsv": {
    "bytes": 619163,
-   "sha256": "f867068bebc5f3143b635599ea5cb79b408a1e4eefa4cc9fff7306f76a78ffdf"
+   "sha256": "c9df34077bd4e9ed00565c204550c0e00e424f2321ae43c5818d58b624193b9f"
   },
   "data/tagged/31-Obad.tsv": {
    "bytes": 88304,
@@ -140,7 +140,7 @@
   },
   "data/tagged/33-Mic.tsv": {
    "bytes": 446219,
-   "sha256": "110998d9b3fa8ce170f25999cd35d3950ec698a354bfc47bd96a5c641150bb23"
+   "sha256": "949ae4f628735ebc7f1a5973c1412dd485248824fb71ebe389834477ddd09082"
   },
   "data/tagged/34-Nah.tsv": {
    "bytes": 183431,
@@ -160,21 +160,21 @@
   },
   "data/tagged/38-Zech.tsv": {
    "bytes": 962254,
-   "sha256": "0128e2a4106a3679bd766a600a5a4803435afb45d5312e8af84bb111b6d9ea36"
+   "sha256": "ba709349a17f1521f34a122c1bb466acc3abf7caf2f2b3e8895e92a416f33cdf"
   },
   "data/tagged/39-Mal.tsv": {
    "bytes": 274571,
    "sha256": "796c5f42ca4ec48e3b1d4d0595b96325aee9169082c8e0d8580229be03681459"
   },
   "data/untagged.tsv": {
-   "bytes": 266055,
-   "sha256": "beb39027d7cd1548314c6eb9c326bb4cf31c40328e42820d5f3827da34ff8978"
+   "bytes": 265703,
+   "sha256": "920f4d84ecc3337116bc2869c49d644dbeb3b50b35588ae536b2db7d8cc4f588"
   },
   "outputs/LXX_tagged.json": {
-   "bytes": 185966189,
-   "sha256": "29325d2795b5f0d49aa619e850a7d9b0f9b4d9aecc29a190665e9a1ba4047f14"
+   "bytes": 185874727,
+   "sha256": "24ef9314266f9fb275e36d868267197830ccc00925968530dcdd6169d8b1755b"
   }
  },
- "tagged": 476414,
- "words": 479567
+ "tagged": 476112,
+ "words": 479261
 }

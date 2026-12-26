@@ -1295,7 +1295,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 28004017	Hos.4.17	4	30	35	ἑαυτῷ	G1438	ἑαυτοῦ	F-3DSM	0.9965	unique	inf	a	one reading	ἑαυτῷ	1	G1438|ἑαυτοῦ|F-3DSM|nt-form|29										
 28004017	Hos.4.17	5	36	44	σκάνδαλα	G4625	σκάνδαλον	N-APN	0.9234	model	130	b	several parses	σκάνδαλα	3	G4625|σκάνδαλον|N-APN|nt-form|4 ; G4625|σκάνδαλον|N-NPN|nt-form+paradigm|0 ; G4625|σκάνδαλον|N-VPN|nt-form+paradigm|0	G4625|σκάνδαλον|N-VPN|nt-form+paradigm|0									
 28004018	Hos.4.18	0	0	7	ἠρέτισε	G140	αἱρετίζω	V-AAI-3S	0.9744	unique	inf	a	one reading	ἠρέτισε	1	G140|αἱρετίζω|V-AAI-3S|analyser|0.2										
-28004018	Hos.4.18	1	8	18	Χαναναίους	H3669	Χαναναῖος		0.9395	hebrew-consistency	0	d	name-like: no candidate	χαναναίουσ	0					1015021#4 H3669A כְּנַעֲנִ֔י Canaanite	12.02	N-APM-LG	tahot			transliterates
+28004018	Hos.4.18	1	8	18	Χαναναίους	H3669	Χαναναῖος		0.9355	hebrew-consistency	0	d	name-like: no candidate	χαναναίουσ	0					1015021#4 H3669A כְּנַעֲנִ֔י Canaanite	12.02	N-APM-LG	tahot			transliterates
 28004018	Hos.4.18	2	20	31	πορνεύοντες	G4203	πορνεύω	V-PAP-NPM	0.9735	model	117.2	b	several parses	πορνεύοντεσ	2	G4203|πορνεύω|V-PAP-NPM|analyser|1 ; G4203|πορνεύω|V-PAP-VPM|analyser|1	G4203|πορνεύω|V-PAP-VPM|analyser|1									
 28004018	Hos.4.18	3	32	44	ἐξεπόρνευσαν	G1608	ἐκπορνεύω	V-AAI-3P	0.9744	unique	inf	a	one reading	ἐξεπόρνευσαν	1	G1608|ἐκπορνεύω|V-AAI-3P|analyser|1										
 28004018	Hos.4.18	4	46	54	ἠγάπησαν	G25	ἀγαπάω	V-AAI-3P	0.9965	unique	inf	a	one reading	ἠγάπησαν	1	G25|ἀγαπάω|V-AAI-3P|nt-form|3										
@@ -1723,7 +1723,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 28006007	Hos.6.7	7	48	52	ἐκεῖ	G1563	ἐκεῖ	ADV	0.9965	unique	inf	a	one reading	ἐκεῖ	1	G1563|ἐκεῖ|ADV|nt-form|100										
 28006007	Hos.6.7	8	53	64	κατεφρόνησέ	G2706	καταφρονέω	V-AAI-3S	0.9744	unique	inf	a	one reading	κατεφρόνησε	1	G2706|καταφρονέω|V-AAI-3S|analyser|1										
 28006007	Hos.6.7	9	65	68	μου	G3165	ἐγώ	P-1GS	0.9965	unique	inf	a	one reading	μου	1	G3165|ἐγώ|P-1GS|nt-form|591										
-28006007	Hos.6.7	10	69	75	Γαλαὰδ	H1568	Γαλαάδ		0.9895	hebrew-nearby	13.5663	d	name-like: no candidate	γαλαάδ	0					28006008#1 H1568G גִּלְעָ֕ד Gilead	13.57	N-???-L	tahot			transliterates
+28006007	Hos.6.7	10	69	75	Γαλαὰδ	H1568	Γαλαάδ		0.9855	hebrew-nearby	13.5663	d	name-like: no candidate	γαλαάδ	0					28006008#1 H1568G גִּלְעָ֕ד Gilead	13.57	N-???-L	tahot			transliterates
 28006007	Hos.6.7	11	76	81	πόλις	G4172	πόλις	N-NSF	0.9862	model	105.9	b	several parses	πόλισ	2	G4172|πόλις|N-NSF|nt-form|20 ; G4172|πόλις|N-VSF|nt-form|3	G4172|πόλις|N-VSF|nt-form|3									
 28006008	Hos.6.8	0	0	10	ἐργαζομένη	G2038	ἐργάζομαι	V-PNP-NSF	0.9441	model	44.45	b	several parses	ἐργαζομένη	2	G2038|ἐργάζομαι|V-PNP-NSF|analyser|1 ; G2038|ἐργάζομαι|V-PNP-DSF|analyser|0.8	G2038|ἐργάζομαι|V-PNP-DSF|analyser|0.8									
 28006008	Hos.6.8	1	11	17	μάταια	G3152	μάταιος	A-APN	0.8883	model	26.81	b	several parses	μάταια	3	G3152|μάταιος|A-APN|analyser|1 ; G3152|μάταιος|A-NPN|analyser|1 ; G3152|μάταιος|A-VPN|analyser|1	G3152|μάταιος|A-NPN|analyser|1									
@@ -2285,7 +2285,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 28008013	Hos.8.13	24	158	168	ἀπέστρεψαν	G654	ἀποστρέφω	V-AAI-3P	0.9208	model	27.27	b	several parses	ἀπέστρεψαν	2	G654|ἀποστρέφω|V-AAI-3P|analyser|1 ; G654|ἀποστρέφω|V-2AAI-3P|analyser|0.4921	G654|ἀποστρέφω|V-2AAI-3P|analyser|0.4921									
 28008013	Hos.8.13	25	170	173	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 28008013	Hos.8.13	26	174	176	ἐν	G1722	ἐν	PREP	0.9965	unique	inf	a	one reading	ἐν	1	G1722|ἐν|PREP|nt-form|2829										
-28008013	Hos.8.13	27	177	186	Ἀσσυρίοις	H804	Ἀσσύριος		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἀσσυρίοισ	0					23010005#2 H0804G אַשּׁ֖וּר Assyria	7.51	N-DPM-L	tahot			transliterates
+28008013	Hos.8.13	27	177	186	Ἀσσυρίοις	H804	Ἀσσύριος		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἀσσυρίοισ	0					23010005#2 H0804G אַשּׁ֖וּר Assyria	7.51	N-DPM-L	tahot			transliterates
 28008013	Hos.8.13	28	187	195	ἀκάθαρτα	G169	ἀκάθαρτος	A-APN	0.5960	model	4.913	b	several parses	ἀκάθαρτα	3	G169|ἀκάθαρτος|A-APN|nt-form|3 ; G169|ἀκάθαρτος|A-NPN|nt-form|3 ; G169|ἀκάθαρτος|A-VPN|nt-form+paradigm|0	G169|ἀκάθαρτος|A-NPN|nt-form|3									
 28008013	Hos.8.13	29	196	204	φάγονται	G5315	φαγεῖν	V-FMI-3P	0.9965	unique	inf	a	one reading	φάγονται	1	G5315|φαγεῖν|V-FMI-3P|nt-form|1										
 28008014	Hos.8.14	0	0	3	Καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
@@ -3577,7 +3577,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 28013007	Hos.13.7	8	46	50	κατὰ	G2596	κατά	PREP	0.9965	unique	inf	a	one reading	κατά	1	G2596|κατά|PREP|nt-form|338										
 28013007	Hos.13.7	9	51	54	τὴν	G3588	ὁ	T-ASF	0.9965	unique	inf	a	one reading	τήν	1	G3588|ὁ|T-ASF|nt-form|1579										
 28013007	Hos.13.7	10	55	59	ὁδὸν	G3598	ὁδός	N-ASF	0.9965	unique	inf	a	one reading	ὁδόν	1	G3598|ὁδός|N-ASF|nt-form|52										
-28013007	Hos.13.7	11	60	68	Ἀσσυρίων	H804	Ἀσσύριος		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἀσσυρίων	0					1002014#8 H0804G אַשּׁ֑וּר Assyria	7.50	N-GPM-L	tahot			transliterates
+28013007	Hos.13.7	11	60	68	Ἀσσυρίων	H804	Ἀσσύριος		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἀσσυρίων	0					1002014#8 H0804G אַשּׁ֑וּר Assyria	7.50	N-GPM-L	tahot			transliterates
 28013008	Hos.13.8	0	0	11	ἀπαντήσομαι	G528	ἀπαντάω	V-FDI-1S	0.7353	model	7.379	b	several parses	ἀπαντήσομαι	2	G528|ἀπαντάω|V-FDI-1S|analyser|1 ; G528|ἀπαντάω|V-FMI-1S|analyser|1	G528|ἀπαντάω|V-FMI-1S|analyser|1									
 28013008	Hos.13.8	1	12	18	αὐτοῖς	G846	αὐτός	P-DPM	0.9513	model	36.41	b	several parses	αὐτοῖσ	2	G846|αὐτός|P-DPM|nt-form|564 ; G846|αὐτός|P-DPN|nt-form|20	G846|αὐτός|P-DPN|nt-form|20									
 28013008	Hos.13.8	2	19	21	ὡς	G5613	ὡς	PRT	0.9965	unique	inf	a	one reading	ὡσ	1	G5613|ὡς|PRT|nt-form|517										

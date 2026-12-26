@@ -2340,7 +2340,7 @@ ref	osis	token	surface	tier	reason	name_note
 19021007	Ps.21.7	10	ἐξουδένημα	e	no candidate	
 19022002	Ps.22.2	2	χλόης	u	lower case: only name readings	
 19027002	Ps.27.2	8	δέεσθαί	e	no candidate	
-19028001	Ps.28.1	12	Κρίῳ	d	name-like: only common readings	no Hebrew name in the verse
+19028001	Ps.28.1	7	Κρίῳ	d	name-like: only common readings	no Hebrew name in the verse
 19028008	Ps.28.8	4	συνσσείσει	e	no candidate	
 19029001	Ps.29.1	6	ἐνκαινισμοῦ	e	no candidate	
 19031004	Ps.31.4	15	ἐμπαγῆναι	e	no candidate	
@@ -2382,12 +2382,11 @@ ref	osis	token	surface	tier	reason	name_note
 19068005	Ps.68.5	23	ἀπετίννυον	e	no candidate	
 19068015	Ps.68.15	6	ἐνπαγῶ	e	no candidate	
 19068016	Ps.68.16	10	συνσχέτω	e	no candidate	
-19070001	Ps.70.1	3	Ἰωναδὰβ	d	name-like: no candidate	no Hebrew name in the verse; the form matched several Hebrew numbers
 19071009	Ps.71.9	3	Αἰθίοπες	d	name-like: no candidate	no Hebrew name in the verse
 19071010	Ps.71.10	8	Ἀράβων	d	name-like: no candidate	no matching Hebrew name; it may read a common Hebrew word of the verse as a name
 19071010	Ps.71.10	10	Σαβὰ	d	name-like: no candidate	ambiguous between Hebrew names; a Hebrew name of the verse may be its counterpart
 19071015	Ps.71.15	9	Ἀραβίας	d	name-like: no candidate	no matching Hebrew name
-19073001	Ps.73.1	5	ἀπόσω	e	no candidate	
+19073001	Ps.73.1	2	ἀπόσω	e	no candidate	
 19073014	Ps.73.14	5	Αἰθίοψι	d	name-like: no candidate	no Hebrew name in the verse
 19073015	Ps.73.15	8	ἠθάμ	u	lower case: only name readings	
 19073021	Ps.73.21	4	κατῃσχυμμένος	e	no candidate	
@@ -2435,12 +2434,9 @@ ref	osis	token	surface	tier	reason	name_note
 19138016	Ps.138.16	4	ἀφθαλμοί	e	no candidate	
 19140004	Ps.140.4	21	συνδοιάσω	e	no candidate	
 19141006	Ps.141.6	3	ἐκέραξα	e	no candidate	
-19142001	Ps.142.1	7	κατεδιώκει	e	no candidate	
-19143001	Ps.143.1	4	Γολιάδ	d	name-like: no candidate	no Hebrew name in the verse
 19144016	Ps.144.16	6	ἐμπιπλᾷς	e	no candidate	
 19146008	Ps.146.8	17	χλόην	e	no candidate	
 19148014	Ps.148.14	5	ὕμονς	e	no candidate	
-19151001	Ps.151.1	13	Γολιάδ	d	name-like: no candidate	no Hebrew verse
 20001014	Prov.1.14	9	βαλάντιον	e	no candidate	
 20001024	Prov.1.24	1	ἐκάλουνμ	e	no candidate	
 20002004	Prov.2.4	8	θησευροὺς	e	no candidate	

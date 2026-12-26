@@ -2684,7 +2684,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 15006014	Ezra.6.14	5	32	43	ᾠκοδομοῦσαν	G3618	οἰκοδομέω	V-IAI-3P	0.8446	model	12.32	b	several parses	ᾠκοδομοῦσαν	2	G3618|οἰκοδομέω|V-IAI-3P|analyser|1 ; G3618|οἰκοδομέω|V-IPI-3P|analyser|0.5	G3618|οἰκοδομέω|V-IPI-3P|analyser|0.5									
 15006014	Ezra.6.14	6	44	47	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 15006014	Ezra.6.14	7	48	50	οἱ	G3588	ὁ	T-NPM	0.9862	model	117.9	b	several parses	οἱ	2	G3588|ὁ|T-NPM|nt-form|1123 ; G3588|ὁ|T-VPM|nt-form|35	G3588|ὁ|T-VPM|nt-form|35									
-15006014	Ezra.6.14	8	51	58	Λευῖται	G3019	Λευΐτης	N-NPM-PG	0.9895	hebrew-nearby	18	d	name-like: no candidate	λευῖται	0					15006016#5 H3879 לֵוָיֵ֜ Levite	18.00	N-NPM-PG	tbesg			transliterates
+15006014	Ezra.6.14	8	51	58	Λευῖται	G3019	Λευΐτης	N-NPM-PG	0.9855	hebrew-nearby	18	d	name-like: no candidate	λευῖται	0					15006016#5 H3879 לֵוָיֵ֜ Levite	18.00	N-NPM-PG	tbesg			transliterates
 15006014	Ezra.6.14	9	59	61	ἐν	G1722	ἐν	PREP	0.9965	unique	inf	a	one reading	ἐν	1	G1722|ἐν|PREP|nt-form|2829										
 15006014	Ezra.6.14	10	62	71	προφητείᾳ	G4394	προφητεία	N-DSF	0.9965	unique	inf	a	one reading	προφητείᾳ	1	G4394|προφητεία|N-DSF|nt-form|1										
 15006014	Ezra.6.14	11	72	79	Ἀγγαίου	H2292	Ἀγγαῖος		0.9320	hebrew-verse	9.25825	d	name-like: no candidate	ἀγγαίου	0					15006014#6 H2292B חַגַּ֣י Haggai	9.26	N-GSM-P	tahot			transliterates
@@ -6608,19 +6608,19 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 15013006	Ezra.13.6	27	169	174	χεῖρα	G5495	χείρ	N-ASF	0.9965	unique	inf	a	one reading	χεῖρα	1	G5495|χείρ|N-ASF|nt-form|31										
 15013006	Ezra.13.6	28	175	180	αὐτῶν	G846	αὐτός	P-GPM	0.7607	model	21.22	b	several parses	αὐτῶν	3	G846|αὐτός|P-GPM|nt-form|543 ; G846|αὐτός|P-GPN|nt-form|35 ; G846|αὐτός|P-GPF|nt-form|22	G846|αὐτός|P-GPF|nt-form|22									
 15013006	Ezra.13.6	29	181	190	ἐκράτησαν	G2902	κρατέω	V-AAI-3P	0.9965	unique	inf	a	one reading	ἐκράτησαν	1	G2902|κρατέω|V-AAI-3P|nt-form|4										
-15013006	Ezra.13.6	30	191	198	Μαλτίας	H4424	Μαλτίας		0.9895	hebrew-nearby	9.5806	d	name-like: no candidate	μαλτίασ	0					16003007#4 H4424 מְלַטְיָ֣ה Melatiah	9.58	N-?SM-P	tahot			transliterates
+15013006	Ezra.13.6	30	191	198	Μαλτίας	H4424	Μαλτίας		0.9855	hebrew-nearby	9.5806	d	name-like: no candidate	μαλτίασ	0					16003007#4 H4424 מְלַטְיָ֣ה Melatiah	9.58	N-?SM-P	tahot			transliterates
 15013006	Ezra.13.6	31	199	200	ὁ	G3588	ὁ	T-NSM	0.9899	model	123.8	b	several parses	ὁ	2	G3588|ὁ|T-NSM|nt-form|3129 ; G3588|ὁ|T-VSM|nt-form|43	G3588|ὁ|T-VSM|nt-form|43									
 15013006	Ezra.13.6	32	201	211	Γαβαωνίτης							d	name-like: no candidate	γαβαωνίτησ	0									no matching Hebrew name		
 15013006	Ezra.13.6	33	213	216	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 15013006	Ezra.13.6	34	217	223	Εὐάρων							d	name-like: no candidate	εὐάρων	0									no matching Hebrew name		
 15013006	Ezra.13.6	35	224	225	ὁ	G3588	ὁ	T-NSM	0.9899	model	128.4	b	several parses	ὁ	2	G3588|ὁ|T-NSM|nt-form|3129 ; G3588|ὁ|T-VSM|nt-form|43	G3588|ὁ|T-VSM|nt-form|43									
-15013006	Ezra.13.6	36	226	237	Μηρωνωθίτης	H4824	Μηρωνωθίτης		0.9895	hebrew-nearby	20.6414	d	name-like: no candidate	μηρωνωθίτησ	0		H4822			16003007#7 H4824 מֵּרֹ֣נֹתִ֔י Meronothite	22.40	N-NSM-LG	tahot			transliterates
+15013006	Ezra.13.6	36	226	237	Μηρωνωθίτης	H4824	Μηρωνωθίτης		0.9855	hebrew-nearby	20.6414	d	name-like: no candidate	μηρωνωθίτησ	0		H4822			16003007#7 H4824 מֵּרֹ֣נֹתִ֔י Meronothite	22.40	N-NSM-LG	tahot			transliterates
 15013006	Ezra.13.6	37	239	245	ἄνδρες	G435	ἀνήρ	N-NPM	0.9637	model	54.7	b	several parses	ἄνδρεσ	2	G435|ἀνήρ|N-VPM|nt-form|32 ; G435|ἀνήρ|N-NPM|nt-form|31	G435|ἀνήρ|N-VPM|nt-form|32									
 15013006	Ezra.13.6	38	246	249	τῆς	G3588	ὁ	T-GSF	0.9965	unique	inf	a	one reading	τῆσ	1	G3588|ὁ|T-GSF|nt-form|1350										
 15013006	Ezra.13.6	39	250	256	Γαβαὼν							d	name-like: no candidate	γαβαών	0									no matching Hebrew name; the form matched several Hebrew numbers		
 15013006	Ezra.13.6	40	257	260	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 15013006	Ezra.13.6	41	261	264	τῆς	G3588	ὁ	T-GSF	0.9965	unique	inf	a	one reading	τῆσ	1	G3588|ὁ|T-GSF|nt-form|1350										
-15013006	Ezra.13.6	42	265	270	Μασφὰ	H4709	Μασφά		0.9895	hebrew-nearby	11.4383	d	name-like: no candidate	μασφά	0					16003007#10 H4709G מִּצְפָּ֑ה Mizpah	11.44	N-GSF-L	tahot			transliterates
+15013006	Ezra.13.6	42	265	270	Μασφὰ	H4709	Μασφά		0.9855	hebrew-nearby	11.4383	d	name-like: no candidate	μασφά	0					16003007#10 H4709G מִּצְפָּ֑ה Mizpah	11.44	N-GSF-L	tahot			transliterates
 15013006	Ezra.13.6	43	271	274	ἓως	G2193	ἕως	PREP	0.9965	unique	inf	a	one reading	ἕωσ	1	G2193|ἕως|PREP|nt-form|148										
 15013006	Ezra.13.6	44	275	281	θρόνου	G2362	θρόνος	N-GSM	0.9965	unique	inf	a	one reading	θρόνου	1	G2362|θρόνος|N-GSM|nt-form|34										
 15013006	Ezra.13.6	45	282	285	τοῦ	G3588	ὁ	T-GSM	0.9973	model	105.9	c	several words	τοῦ	4	G3588|ὁ|T-GSM|nt-form|2028 ; G3588|ὁ|T-GSN|nt-form|622 ; G846|αὐτός|P-GSN|nt-form|1 ; G846|αὐτός|P-GSM|nt-form+paradigm|0	G846|αὐτός|P-GSM|nt-form+paradigm|0									
@@ -8464,9 +8464,9 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 15016012	Ezra.16.12	13	73	77	κατʼ	G2596	κατά	PREP	0.9965	unique	inf	a	one reading	κατ’	1	G2596|κατά|PREP|nt-form|85										
 15016012	Ezra.16.12	14	78	82	ἐμοῦ	G1473	ἐγώ	S-1SGSN	0.9037	model	22.97	c	several words	ἐμοῦ	2	G1473|ἐγώ|S-1SGSN|nt-form|111 ; G1473|ἐμός|S-1SGSN|nt-form|3	G1473|ἐμός|S-1SGSN|nt-form|3									
 15016013	Ezra.16.13	0	0	3	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
-15016013	Ezra.16.13	1	4	10	Τωβίας	H2900	Τωβίας		0.9895	hebrew-nearby	11.5421	d	name-like: no candidate	τωβίασ	0					16006012#10 H2900I טוֹבִיָּ֥ה Tobiah	11.54	N-NSM-P	tahot			transliterates
+15016013	Ezra.16.13	1	4	10	Τωβίας	H2900	Τωβίας		0.9855	hebrew-nearby	11.5421	d	name-like: no candidate	τωβίασ	0					16006012#10 H2900I טוֹבִיָּ֥ה Tobiah	11.54	N-NSM-P	tahot			transliterates
 15016013	Ezra.16.13	2	11	14	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
-15016013	Ezra.16.13	3	15	25	Σαναβαλλὰτ	H5571	Σαναβαλλάτ		0.9895	hebrew-nearby	21.742	d	name-like: no candidate	σαναβαλλάτ	0					16006012#11 H5571 סַנְבַלַּ֖ט Sanballat	21.74	N-?SM-P	tahot			transliterates
+15016013	Ezra.16.13	3	15	25	Σαναβαλλὰτ	H5571	Σαναβαλλάτ		0.9855	hebrew-nearby	21.742	d	name-like: no candidate	σαναβαλλάτ	0					16006012#11 H5571 סַנְבַלַּ֖ט Sanballat	21.74	N-?SM-P	tahot			transliterates
 15016013	Ezra.16.13	4	26	37	ἐμισθώσαντο	G3409	μισθόω	V-AMI-3P	0.7353	model	9.42	b	several parses	ἐμισθώσαντο	2	G3409|μισθόω|V-AMI-3P|analyser|1 ; G3409|μισθόω|V-ADI-3P|analyser|0.06	G3409|μισθόω|V-ADI-3P|analyser|0.06									
 15016013	Ezra.16.13	5	38	41	ἐπʼ	G1909	ἐπί	PREP	0.9965	unique	inf	a	one reading	ἐπ’	1	G1909|ἐπί|PREP|nt-form|150										
 15016013	Ezra.16.13	6	42	45	ἐμὲ	G1473	ἐγώ	P-1AS	0.9965	unique	inf	a	one reading	ἐμέ	1	G1473|ἐγώ|P-1AS|nt-form|91										
@@ -9047,7 +9047,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 15017051	Ezra.17.51	0	0	4	υἱοὶ	G5207	υἱός	N-NPM	0.8944	model	24.68	b	several parses	υἱοί	2	G5207|υἱός|N-NPM|nt-form|32 ; G5207|υἱός|N-VPM|nt-form|1	G5207|υἱός|N-VPM|nt-form|1									
 15017051	Ezra.17.51	1	5	10	Γηζὰμ	H1502	Γηζάμ		0.9950	hebrew-verse	12.951	d	name-like: no candidate	γηζάμ	0		H5798			16007051#2 H1502 גַזָּ֥ם Gazzam	14.39	N-?SM-P	tahot			transliterates
 15017051	Ezra.17.51	2	12	16	υἱοὶ	G5207	υἱός	N-NPM	0.9513	model	34.26	b	several parses	υἱοί	2	G5207|υἱός|N-NPM|nt-form|32 ; G5207|υἱός|N-VPM|nt-form|1	G5207|υἱός|N-VPM|nt-form|1									
-15017051	Ezra.17.51	3	17	20	Ὀζὶ	H5813	Ὀζί		0.9395	hebrew-consistency	0	d	name-like: only common readings	ὀζί	0			G3605|ὄζω|V-PAI-3S|analyser|0.24|capitalised mid-sentence: a name or title ; G3605|ὄζω|V-PPI-2S|analyser|0.12|capitalised mid-sentence: a name or title ; G3605|ὄζω|V-PMI-2S|analyser|0.06|capitalised mid-sentence: a name or title		13006005#8 H5813G עֻזִּֽי Uzzi	8.63	N-?SM-P	tahot			transliterates
+15017051	Ezra.17.51	3	17	20	Ὀζὶ	H5813	Ὀζί		0.9355	hebrew-consistency	0	d	name-like: only common readings	ὀζί	0			G3605|ὄζω|V-PAI-3S|analyser|0.24|capitalised mid-sentence: a name or title ; G3605|ὄζω|V-PPI-2S|analyser|0.12|capitalised mid-sentence: a name or title ; G3605|ὄζω|V-PMI-2S|analyser|0.06|capitalised mid-sentence: a name or title		13006005#8 H5813G עֻזִּֽי Uzzi	8.63	N-?SM-P	tahot			transliterates
 15017051	Ezra.17.51	4	22	26	υἱοὶ	G5207	υἱός	N-NPM	0.9513	model	34.26	b	several parses	υἱοί	2	G5207|υἱός|N-NPM|nt-form|32 ; G5207|υἱός|N-VPM|nt-form|1	G5207|υἱός|N-VPM|nt-form|1									
 15017051	Ezra.17.51	5	27	31	Φεσὴ	H6454	Φεσή		0.8406	hebrew-verse	8.31392	d	name-like: no candidate	φεσή	0					16007051#6 H6454H פָסֵֽחַ Paseah	8.31	N-?SM-P	tahot			transliterates
 15017052	Ezra.17.52	0	0	4	υἱοὶ	G5207	υἱός	N-NPM	0.8944	model	24.68	b	several parses	υἱοί	2	G5207|υἱός|N-NPM|nt-form|32 ; G5207|υἱός|N-VPM|nt-form|1	G5207|υἱός|N-VPM|nt-form|1									
@@ -9236,7 +9236,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 15017070	Ezra.17.70	8	46	48	τὸ	G3588	ὁ	T-ASN	0.9941	model	1234	b	several parses	τό	3	G3588|ὁ|T-ASN|nt-form|1135 ; G3588|ὁ|T-NSN|nt-form|614 ; G3588|ὁ|T-VSN|nt-form|6	G3588|ὁ|T-NSN|nt-form|614									
 15017070	Ezra.17.70	9	49	54	ἐργον	G2041	ἔργον	N-ASN	0.9503	model	234.1	b	several parses	ἐργον	3	G2041|ἔργον|N-ASN|analyser|0.3 ; G2041|ἔργον|N-NSN|analyser|0.3 ; G2041|ἔργον|N-VSN|analyser|0.3	G2041|ἔργον|N-NSN|analyser|0.3									
 15017070	Ezra.17.70	10	55	57	τῷ	G3588	ὁ	T-DSM	0.8944	model	24.44	b	several parses	τῷ	2	G3588|ὁ|T-DSM|nt-form|863 ; G3588|ὁ|T-DSN|nt-form|424	G3588|ὁ|T-DSN|nt-form|424									
-15017070	Ezra.17.70	11	58	64	Νεεμίᾳ	H5166	Νεεμίας		0.9895	hebrew-nearby	9.05655	d	name-like: no candidate	νεεμίᾳ	0		H7485			16007007#5 H5166G נְחֶמְיָ֡ה Nehemiah	13.31	N-DSM-P	tahot			transliterates
+15017070	Ezra.17.70	11	58	64	Νεεμίᾳ	H5166	Νεεμίας		0.9855	hebrew-nearby	9.05655	d	name-like: no candidate	νεεμίᾳ	0		H7485			16007007#5 H5166G נְחֶמְיָ֡ה Nehemiah	13.31	N-DSM-P	tahot			transliterates
 15017070	Ezra.17.70	12	65	68	εἰς	G1519	εἰς	PREP	0.9965	unique	inf	a	one reading	εἰσ	1	G1519|εἰς|PREP|nt-form|1802										
 15017070	Ezra.17.70	13	69	77	θησαυρὸν	G2344	θησαυρός	N-ASM	0.9965	unique	inf	a	one reading	θησαυρόν	1	G2344|θησαυρός|N-ASM|nt-form|5										
 15017070	Ezra.17.70	14	78	85	χρυσοῦς	G5552	χρύσεος	A-APM	0.9965	unique	inf	a	one reading	χρυσοῦσ	1	G5552|χρύσεος|A-APM|nt-form|1										
@@ -9517,7 +9517,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 15018007	Ezra.18.7	0	0	3	Καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 15018007	Ezra.18.7	1	4	10	Ἰησοῦς	G2424	Ἰησοῦς		0.9965	unique	inf	a	one reading	ἰησοῦσ	1	G2424|Ἰησοῦς||nt-form|511										
 15018007	Ezra.18.7	2	12	15	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
-15018007	Ezra.18.7	3	16	23	Βαναΐας	H1141	Βαναίας		0.9395	hebrew-consistency	0	d	name-like: no candidate	βαναίασ	0					10008018#1 H1141G בְנָיָ֙הוּ֙ Benaiah	10.60	N-NSM-P	tahot			transliterates
+15018007	Ezra.18.7	3	16	23	Βαναΐας	H1141	Βαναίας		0.9355	hebrew-consistency	0	d	name-like: no candidate	βαναίασ	0					10008018#1 H1141G בְנָיָ֙הוּ֙ Benaiah	10.60	N-NSM-P	tahot			transliterates
 15018007	Ezra.18.7	4	25	28	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 15018007	Ezra.18.7	5	29	37	Σαραβίας	H8274	Σαραβίας		0.9950	hebrew-verse	11.7149	d	name-like: no candidate	σαραβίασ	0		H5838			16008007#3 H8274G שֵׁרֵ֥בְיָ֣ה Sherebiah	12.40	N-?SM-P	tahot			transliterates
 15018007	Ezra.18.7	6	38	42	ἦσαν	G1510	εἰμί	V-IAI-3P	0.9965	unique	inf	a	one reading	ἦσαν	1	G1510|εἰμί|V-IAI-3P|nt-form|97										
@@ -11050,7 +11050,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 15020011	Ezra.20.11	4	22	29	Σαβανία	H7645	Σαβανία		0.9950	hebrew-verse	14.9115	e	no candidate	σαβανία	0					16010010#2 H7645H שְׁבַנְיָ֧ה Shebaniah	14.91	N-?SM-P	tahot			transliterates
 15020011	Ezra.20.11	5	31	37	Ὠδουΐα	H1941	Ὠδουία		0.9320	hebrew-verse	11.6664	d	name-like: no candidate	ὠδουία	0					16010010#3 H1941G הֽוֹדִיָּ֛ה Hodiah	11.67	N-?SM-P	tahot			transliterates
 15020011	Ezra.20.11	6	39	46	Καλιτὰν	H7042	Καλιτάν		0.9950	hebrew-verse	14.4092	e	no candidate	καλιτάν	0					16010010#4 H7042G קְלִיטָ֖א Kelita	14.41	N-?SM-P	tahot			transliterates
-15020012	Ezra.20.12	0	0	5	Φελία	H6411	Φελία		0.9895	hebrew-nearby	10.9383	e	no candidate	φελία	0					16010010#5 H6411A פְּלָאיָ֥ה Pelaiah	10.94	N-?SM-P	tahot			transliterates
+15020012	Ezra.20.12	0	0	5	Φελία	H6411	Φελία		0.9855	hebrew-nearby	10.9383	e	no candidate	φελία	0					16010010#5 H6411A פְּלָאיָ֥ה Pelaiah	10.94	N-?SM-P	tahot			transliterates
 15020012	Ezra.20.12	1	7	11	Ανὰν							e	no candidate	ανάν	0									no matching Hebrew name		
 15020012	Ezra.20.12	2	13	17	Μιχὰ	H4316	Μιχά		0.9950	hebrew-verse	12.0653	d	name-like: no candidate	μιχά	0					16010011#1 H4316H מִיכָ֥א Mica	12.07	N-?SM-P	tahot			transliterates
 15020012	Ezra.20.12	3	19	23	Ῥοὼβ	H7340	Ῥοώβ		0.9320	hebrew-verse	10.8967	d	name-like: no candidate	ροώβ	0					16010011#2 H7340J רְח֖וֹב Rehob	10.90	N-?SM-P	tahot			transliterates
@@ -11780,9 +11780,9 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 15021015	Ezra.21.15	4	21	27	Σαμαΐα	H8098	Σαμαίας		0.9320	hebrew-verse	5.58021	d	name-like: no candidate	σαμαία	0		H2811			16011015#3 H8098E שְׁמַעְיָ֧ה Shemaiah	10.47	N-?SM-P	tahot			transliterates
 15021015	Ezra.21.15	5	28	32	υἱὸς	G5207	υἱός	N-NSM	0.9965	unique	inf	a	one reading	υἱόσ	1	G5207|υἱός|N-NSM|nt-form|114		G5207|υἱός|N-NSM-T|nt-form|50|lower case: not a title								
 15021015	Ezra.21.15	6	33	40	Ἐσρικὰμ	H5840	Ἐσρικάμ		0.9950	hebrew-verse	14.1798	d	name-like: no candidate	ἐσρικάμ	0					16011015#7 H5840I עַזְרִיקָ֥ם Azrikam	14.18	N-?SM-P	tahot			transliterates
-15021015	Ezra.21.15	7	42	51	Ματθανίας	H4983	Ματθανίας		0.9895	hebrew-nearby	12.1827	d	name-like: no candidate	ματθανίασ	0					16011017#1 H4983G מַתַּנְיָ֣ה Mattaniah	12.18	N-NSM-P	tahot			transliterates
+15021015	Ezra.21.15	7	42	51	Ματθανίας	H4983	Ματθανίας		0.9855	hebrew-nearby	12.1827	d	name-like: no candidate	ματθανίασ	0					16011017#1 H4983G מַתַּנְיָ֣ה Mattaniah	12.18	N-NSM-P	tahot			transliterates
 15021015	Ezra.21.15	8	52	56	υἱὸς	G5207	υἱός	N-NSM	0.9965	unique	inf	a	one reading	υἱόσ	1	G5207|υἱός|N-NSM|nt-form|114		G5207|υἱός|N-NSM-T|nt-form|50|lower case: not a title								
-15021015	Ezra.21.15	9	57	61	Μιχὰ	H4318	Μιχά		0.9895	hebrew-nearby	10.1233	d	name-like: no candidate	μιχά	0					16011017#3 H4318L מִ֠יכָה Mica	10.12	N-?SM-P	tahot			transliterates
+15021015	Ezra.21.15	9	57	61	Μιχὰ	H4318	Μιχά		0.9855	hebrew-nearby	10.1233	d	name-like: no candidate	μιχά	0					16011017#3 H4318L מִ֠יכָה Mica	10.12	N-?SM-P	tahot			transliterates
 15021017	Ezra.21.17	0	0	3	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 15021017	Ezra.21.17	1	4	9	Ἰωβὴβ							d	name-like: no candidate	ἰωβήβ	0									no matching Hebrew name		
 15021017	Ezra.21.17	2	10	14	υἱὸς	G5207	υἱός	N-NSM	0.9965	unique	inf	a	one reading	υἱόσ	1	G5207|υἱός|N-NSM|nt-form|114		G5207|υἱός|N-NSM-T|nt-form|50|lower case: not a title								
@@ -12015,12 +12015,12 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 15022017	Ezra.22.17	7	38	44	Φελετὶ	H6408	Φελετί		0.9950	hebrew-verse	15.5846	d	name-like: no candidate	φελετί	0					16012017#5 H6408 פִּלְטָֽי Piltai	15.58	N-DSM-P	tahot			transliterates
 15022017	Ezra.22.17	8	46	48	τῷ	G3588	ὁ	T-DSM	0.8944	model	22.96	b	several parses	τῷ	2	G3588|ὁ|T-DSM|nt-form|863 ; G3588|ὁ|T-DSN|nt-form|424	G3588|ὁ|T-DSN|nt-form|424									
 15022017	Ezra.22.17	9	49	55	βαλγὰς							e	no candidate	βαλγάσ	0											
-15022017	Ezra.22.17	10	57	63	Σαμουέ	H8051	Σαμουέ		0.9895	hebrew-nearby	8.59117	e	no candidate	σαμουέ	0		H8098			16012018#2 H8051I שַׁמּ֔וּעַ Shammua	11.52	N-?SM-P	tahot			transliterates
+15022017	Ezra.22.17	10	57	63	Σαμουέ	H8051	Σαμουέ		0.9855	hebrew-nearby	8.59117	e	no candidate	σαμουέ	0		H8098			16012018#2 H8051I שַׁמּ֔וּעַ Shammua	11.52	N-?SM-P	tahot			transliterates
 15022017	Ezra.22.17	11	65	67	τῷ	G3588	ὁ	T-DSM	0.8944	model	29.61	b	several parses	τῷ	2	G3588|ὁ|T-DSM|nt-form|863 ; G3588|ὁ|T-DSN|nt-form|424	G3588|ὁ|T-DSN|nt-form|424									
 15022017	Ezra.22.17	12	68	73	Σεμία							d	name-like: no candidate	σεμία	0									no matching Hebrew name		
-15022017	Ezra.22.17	13	75	82	Ἰωνάθαν	H3083	Ἰωνάθαν		0.9895	hebrew-nearby	16.106	d	name-like: no candidate	ἰωνάθαν	0		H1599			16012018#4 H3083M יְהוֹנָתָֽן Jehonathan	17.12	N-?SM-P	tahot			transliterates
+15022017	Ezra.22.17	13	75	82	Ἰωνάθαν	H3083	Ἰωνάθαν		0.9855	hebrew-nearby	16.106	d	name-like: no candidate	ἰωνάθαν	0		H1599			16012018#4 H3083M יְהוֹנָתָֽן Jehonathan	17.12	N-?SM-P	tahot			transliterates
 15022018	Ezra.22.18	0	0	2	Τῷ	G3588	ὁ	T-DSM	0.8944	model	30.11	b	several parses	τῷ	2	G3588|ὁ|T-DSM|nt-form|863 ; G3588|ὁ|T-DSN|nt-form|424	G3588|ὁ|T-DSN|nt-form|424									
-15022018	Ezra.22.18	1	3	9	Ἰωαρὶβ	H3114	Ἰωαρίβ		0.9895	hebrew-nearby	13.9159	d	name-like: no candidate	ἰωαρίβ	0					16012019#1 H3114G יוֹיָרִ֣יב Joiarib	13.92	N-DSM-P	tahot			transliterates
+15022018	Ezra.22.18	1	3	9	Ἰωαρὶβ	H3114	Ἰωαρίβ		0.9855	hebrew-nearby	13.9159	d	name-like: no candidate	ἰωαρίβ	0					16012019#1 H3114G יוֹיָרִ֣יב Joiarib	13.92	N-DSM-P	tahot			transliterates
 15022019	Ezra.22.19	0	0	8	Ματθαναΐ							e	no candidate	ματθαναί	0											
 15022019	Ezra.22.19	1	9	11	τῷ	G3588	ὁ	T-DSM	0.8944	model	23.83	b	several parses	τῷ	2	G3588|ὁ|T-DSM|nt-form|863 ; G3588|ὁ|T-DSN|nt-form|424	G3588|ὁ|T-DSN|nt-form|424									
 15022019	Ezra.22.19	2	12	16	Ἐδίῳ							d	name-like: no candidate	ἐδίῳ	0									no matching Hebrew name; a Hebrew name of the verse may be its counterpart		

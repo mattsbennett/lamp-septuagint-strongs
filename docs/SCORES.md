@@ -5,6 +5,9 @@ evidence for how often it is right: agreement with other tagged Septuagints, cro
 the New Testament, and samples read one by one. None of it is a guarantee about any particular
 word.
 
+The figures were measured before 87 psalm titles (306 words) were moved out of the verses, and have
+not been measured again.
+
 In short, on the half of the books held back from development:
 
 | | Agreement |

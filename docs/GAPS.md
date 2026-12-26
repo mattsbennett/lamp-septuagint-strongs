@@ -13,25 +13,28 @@ is in [`data/untagged.tsv`](../data/untagged.tsv) with its reason.
 - **Verse letters.** 3 Kingdoms 12:24a–z and Esther's additions are merged into the numbered
   verses they follow.
 
-## Untagged words: 3,153 of 479,567 (0.66%)
+- **87 psalm titles** (306 words), which the source sets before verse 1. They are headings in
+  `LXX.json`, not part of a verse, and only verses are tagged. Titles he numbers as verses are.
+
+## Untagged words: 3,149 of 479,261 (0.66%)
 
 | Why | Words | Examples |
 |---|---|---|
-| The dictionary form is not in STEPBible's lexicon, or the form could not be analysed | 1,530 | δαβίρ, ἴν, φύλαξ, ἐσωτέρας, σῖτα, πεντηκονταετοῦς |
+| The dictionary form is not in STEPBible's lexicon, or the form could not be analysed | 1,529 | δαβίρ, ἴν, φύλαξ, ἐσωτέρας, σῖτα, πεντηκονταετοῦς |
 | A name with no Hebrew name that matches | 1,116 | Ναθινίμ, Αἰθιοπίας, Ἀρταξέρξου, Ἰδουμαίαν, Κύρου, Λίβυες |
-| A name in a verse whose Hebrew has no name left to match | 218 | Βααλίμ, Σαριρά, Σουσακίμ, Ἄδερ |
+| A name in a verse whose Hebrew has no name left to match | 216 | Βααλίμ, Σαριρά, Σουσακίμ, Ἄδερ |
 | A name that fits two Hebrew names equally | 151 | Ἰεβοσθέ, Ἰωάς, Σαβά, Καάθ |
 | A name whose Hebrew counterpart was claimed by another Greek word | 58 | Χαβραθά, Ἐσεβών, Ἀβεσσαλώμ |
 | A lower-case word whose only reading is a name | 38 | χλόης, δορκάς, σατάν |
 | A capitalised word that transliterates a common Hebrew word | 22 | Σηλώμ, Θαιμάν |
-| Other | 20 | Ὁ printed with a capital mid-sentence; names in verses with no Hebrew counterpart |
+| Other | 19 | Ὁ printed with a capital mid-sentence; names in verses with no Hebrew counterpart |
 
 Notes on these:
 
 - **No number is invented.** If STEPBible's lexicon has no entry for a word, it stays untagged
   however obvious its meaning. Transliterated Hebrew words (δαβίρ, θεραφίν, ἐφώδ) are the largest
   group.
-- **Some of the 1,530 are the analyser's failures**, not the lexicon's: φύλαξ and ἐσωτέρας are
+- **Some of the 1,529 are the analyser's failures**, not the lexicon's: φύλαξ and ἐσωτέρας are
   ordinary words it should read.
 - **Greek-origin and translated names** (Αἰθιοπία for Cush, Ἰδουμαία for Edom, Κῦρος) cannot be
   found by transliteration. A few of the commonest are matched another way
@@ -41,11 +44,11 @@ Notes on these:
 
 ## Tagged, but without a parse
 
-24,091 tagged words (5.0%) carry a number and dictionary form and no parse.
+24,037 tagged words (5.0%) carry a number and dictionary form and no parse.
 
-- **10,864 names with a Hebrew number.** By design: the number is a Hebrew one, and a Greek parse
+- **10,859 names with a Hebrew number.** By design: the number is a Hebrew one, and a Greek parse
   beside it would be misread. Their case, where it shows, is in the `name_grammar` column.
-- **13,227 Greek-numbered words**: names and loanwords whose form does not show a case (Ἀδάμ),
+- **13,178 Greek-numbered words**: names and loanwords whose form does not show a case (Ἀδάμ),
   and words found only as the lexicon's own entry (Εὐφράτης).
 
 ## Tagged, and least reliable

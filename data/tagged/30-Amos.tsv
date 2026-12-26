@@ -855,7 +855,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 30003009	Amos.3.9	0	0	11	Ἀναγγείλατε	G312	ἀναγγέλλω	V-AAM-2P	0.9744	unique	inf	a	one reading	ἀναγγείλατε	1	G312|ἀναγγέλλω|V-AAM-2P|analyser|1										
 30003009	Amos.3.9	1	12	18	χώραις	G5561	χώρα	N-DPF	0.9965	unique	inf	a	one reading	χώραισ	1	G5561|χώρα|N-DPF|nt-form|1										
 30003009	Amos.3.9	2	19	21	ἐν	G1722	ἐν	PREP	0.9965	unique	inf	a	one reading	ἐν	1	G1722|ἐν|PREP|nt-form|2829										
-30003009	Amos.3.9	3	22	31	Ἀσσυρίοις	H804	Ἀσσύριος		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἀσσυρίοισ	0					23010005#2 H0804G אַשּׁ֖וּר Assyria	7.51	N-DPM-L	tahot			transliterates
+30003009	Amos.3.9	3	22	31	Ἀσσυρίοις	H804	Ἀσσύριος		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἀσσυρίοισ	0					23010005#2 H0804G אַשּׁ֖וּר Assyria	7.51	N-DPM-L	tahot			transliterates
 30003009	Amos.3.9	4	33	36	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 30003009	Amos.3.9	5	37	40	ἐπὶ	G1909	ἐπί	PREP	0.9965	unique	inf	a	one reading	ἐπί	1	G1909|ἐπί|PREP|nt-form|675										
 30003009	Amos.3.9	6	41	44	τὰς	G3588	ὁ	T-APF	0.9965	unique	inf	a	one reading	τάσ	1	G3588|ὁ|T-APF|nt-form|347										

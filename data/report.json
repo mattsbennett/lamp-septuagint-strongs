@@ -430,17 +430,17 @@
    "tokens": 11105
   },
   "Ps": {
-   "tagged": 34738,
+   "tagged": 34436,
    "taggedPercent": 99.68,
    "tiers": {
-    "a": 22475,
-    "b": 10091,
-    "c": 2054,
-    "d": 100,
-    "e": 88,
-    "u": 43
+    "a": 22355,
+    "b": 9968,
+    "c": 2022,
+    "d": 92,
+    "e": 87,
+    "u": 21
    },
-   "tokens": 34851
+   "tokens": 34545
   },
   "Ruth": {
    "tagged": 2084,
@@ -533,7 +533,7 @@
  },
  "chooser": {
   "features": 78571,
-  "key": "ac8413cffa6848d06448",
+  "key": "0a65f63d31a0379a04b7",
   "settings": {
    "analyser": true,
    "beam": 8,
@@ -547,12 +547,12 @@
  },
  "confidenceBands": {
   "all": {
-   "0.5-0.8": 20792,
-   "0.8-0.9": 29026,
-   "0.9-0.95": 31972,
-   "0.95-0.99": 77653,
-   "<0.5": 2122,
-   ">=0.99": 314849
+   "0.5-0.8": 20786,
+   "0.8-0.9": 29004,
+   "0.9-0.95": 31917,
+   "0.95-0.99": 77560,
+   "<0.5": 2121,
+   ">=0.99": 314724
   },
   "method:hebrew-association": {
    "0.5-0.8": 0,
@@ -565,7 +565,7 @@
   "method:hebrew-consistency": {
    "0.5-0.8": 0,
    "0.8-0.9": 0,
-   "0.9-0.95": 231,
+   "0.9-0.95": 226,
    "0.95-0.99": 0,
    "<0.5": 0,
    ">=0.99": 0
@@ -595,18 +595,18 @@
    ">=0.99": 6129
   },
   "method:model": {
-   "0.5-0.8": 20580,
-   "0.8-0.9": 26777,
-   "0.9-0.95": 26677,
-   "0.95-0.99": 50574,
-   "<0.5": 1826,
-   ">=0.99": 24302
+   "0.5-0.8": 20574,
+   "0.8-0.9": 26755,
+   "0.9-0.95": 26649,
+   "0.95-0.99": 50488,
+   "<0.5": 1825,
+   ">=0.99": 24290
   },
   "method:tolerant": {
    "0.5-0.8": 9,
    "0.8-0.9": 0,
-   "0.9-0.95": 430,
-   "0.95-0.99": 202,
+   "0.9-0.95": 410,
+   "0.95-0.99": 200,
    "<0.5": 296,
    ">=0.99": 28
   },
@@ -621,39 +621,39 @@
   "method:unique": {
    "0.5-0.8": 0,
    "0.8-0.9": 0,
-   "0.9-0.95": 2278,
-   "0.95-0.99": 26571,
+   "0.9-0.95": 2276,
+   "0.95-0.99": 26566,
    "<0.5": 0,
-   ">=0.99": 284352
+   ">=0.99": 284239
   },
   "tier:a": {
    "0.5-0.8": 1,
    "0.8-0.9": 0,
-   "0.9-0.95": 2278,
-   "0.95-0.99": 26571,
+   "0.9-0.95": 2276,
+   "0.95-0.99": 26566,
    "<0.5": 0,
-   ">=0.99": 284352
+   ">=0.99": 284239
   },
   "tier:b": {
-   "0.5-0.8": 17901,
-   "0.8-0.9": 24704,
-   "0.9-0.95": 18131,
-   "0.95-0.99": 42120,
-   "<0.5": 518,
-   ">=0.99": 21255
+   "0.5-0.8": 17895,
+   "0.8-0.9": 24698,
+   "0.9-0.95": 18108,
+   "0.95-0.99": 42045,
+   "<0.5": 517,
+   ">=0.99": 21243
   },
   "tier:c": {
    "0.5-0.8": 2678,
-   "0.8-0.9": 2073,
-   "0.9-0.95": 8546,
-   "0.95-0.99": 8454,
+   "0.8-0.9": 2057,
+   "0.9-0.95": 8541,
+   "0.95-0.99": 8443,
    "<0.5": 1308,
    ">=0.99": 3047
   },
   "tier:d": {
    "0.5-0.8": 195,
    "0.8-0.9": 2167,
-   "0.9-0.95": 2516,
+   "0.9-0.95": 2511,
    "0.95-0.99": 277,
    "<0.5": 0,
    ">=0.99": 6041
@@ -669,8 +669,8 @@
   "tier:u": {
    "0.5-0.8": 9,
    "0.8-0.9": 6,
-   "0.9-0.95": 438,
-   "0.95-0.99": 222,
+   "0.9-0.95": 418,
+   "0.95-0.99": 220,
    "<0.5": 296,
    ">=0.99": 29
   }
@@ -942,17 +942,17 @@
    ],
    "hebrew-consistency": [
     {
-     "confidence": 0.9395,
+     "confidence": 0.9355,
      "fromScore": 0.0
     }
    ],
    "hebrew-nearby": [
     {
-     "confidence": 0.9895,
+     "confidence": 0.9855,
      "fromScore": 12.0
     },
     {
-     "confidence": 0.9895,
+     "confidence": 0.9855,
      "fromScore": 15.0
     }
    ],
@@ -1141,7 +1141,7 @@
     "hebrew-order": 56,
     "hebrew-verse": 79
    },
-   "transliterates": 11318
+   "transliterates": 11313
   },
   "settings": {
    "chapter_margin": 6.0,
@@ -1164,11 +1164,11 @@
   "tagged": {
    "byKey": {
     "NT name's Greek number (TBESG relation)": 628,
-    "hebrew (TAHOT)": 10864
+    "hebrew (TAHOT)": 10859
    },
    "byMethod": {
     "hebrew-association": 38,
-    "hebrew-consistency": 231,
+    "hebrew-consistency": 226,
     "hebrew-nearby": 286,
     "hebrew-order": 203,
     "hebrew-verse": 10734
@@ -1181,7 +1181,7 @@
      "12-15": 37,
      "15-20": 20,
      "6-9": 51,
-     "9-12": 114,
+     "9-12": 109,
      ">=20": 9
     },
     "hebrew-nearby": {
@@ -1202,17 +1202,17 @@
      ">=20": 1065
     }
    },
-   "fromTierD": 11477,
-   "tokens": 11492
+   "fromTierD": 11472,
+   "tokens": 11487
   },
   "tierD": {
    "after": {
-    "forms": 1172,
-    "tokens": 1951
+    "forms": 1170,
+    "tokens": 1948
    },
    "before": {
-    "forms": 4105,
-    "tokens": 13428
+    "forms": 4104,
+    "tokens": 13420
    },
    "note": "candidates include capitalised tier-e words (see tierE)"
   },
@@ -1221,8 +1221,8 @@
    "tagged": 281
   },
   "tolerantNameTags": {
-   "checked": 748,
-   "confirmed": 576,
+   "checked": 746,
+   "confirmed": 574,
    "kept, TBESG gives it no Hebrew name": 77,
    "kept, no Hebrew name": 66,
    "kept, not sure": 14,
@@ -1494,8 +1494,8 @@
     ]
    },
    "no Hebrew name in the verse": {
-    "forms": 138,
-    "tokens": 192,
+    "forms": 136,
+    "tokens": 190,
     "top": [
      {
       "form": "Βααλίμ",
@@ -1560,16 +1560,12 @@
     ]
    },
    "no Hebrew verse": {
-    "forms": 5,
-    "tokens": 8,
+    "forms": 4,
+    "tokens": 7,
     "top": [
      {
       "form": "Ἄδερ",
       "tokens": 4
-     },
-     {
-      "form": "Γολιάδ",
-      "tokens": 1
      },
      {
       "form": "Λευῖται",
@@ -1728,18 +1724,18 @@
      "precisionPercent": 100.0
     },
     "hebrew-consistency": {
-     "correct": 24,
-     "distinctForms": 7,
-     "distinctFormsCorrect": 7,
-     "matched": 24,
+     "correct": 14,
+     "distinctForms": 6,
+     "distinctFormsCorrect": 6,
+     "matched": 14,
      "precisionPercent": 100.0
     },
     "hebrew-nearby": {
-     "correct": 144,
+     "correct": 114,
      "distinctForms": 16,
      "distinctFormsCorrect": 15,
-     "matched": 145,
-     "precisionPercent": 99.31
+     "matched": 115,
+     "precisionPercent": 99.13
     },
     "hebrew-order": {
      "correct": 0,
@@ -1749,10 +1745,10 @@
      "precisionPercent": 0.0
     },
     "hebrew-verse": {
-     "correct": 2352,
+     "correct": 2351,
      "distinctForms": 67,
      "distinctFormsCorrect": 49,
-     "matched": 2402,
+     "matched": 2401,
      "precisionPercent": 97.92
     }
    },
@@ -1776,10 +1772,6 @@
       "correct": 4,
       "matched": 4
      },
-     "15-20": {
-      "correct": 10,
-      "matched": 10
-     },
      "9-12": {
       "correct": 10,
       "matched": 10
@@ -1787,12 +1779,12 @@
     },
     "hebrew-nearby": {
      "12-15": {
-      "correct": 93,
-      "matched": 93
+      "correct": 67,
+      "matched": 67
      },
      "15-20": {
-      "correct": 33,
-      "matched": 33
+      "correct": 29,
+      "matched": 29
      },
      "9-12": {
       "correct": 18,
@@ -1810,8 +1802,8 @@
       "matched": 598
      },
      "15-20": {
-      "correct": 1309,
-      "matched": 1321
+      "correct": 1308,
+      "matched": 1320
      },
      "3-6": {
       "correct": 1,
@@ -1831,8 +1823,8 @@
      }
     }
    },
-   "ceiling": 3083,
-   "ceilingPercent": 95.42,
+   "ceiling": 3056,
+   "ceilingPercent": 95.8,
    "commonestErrors": [
     {
      "greek": "Ἀμὼς",
@@ -1985,30 +1977,30 @@
      "tokens": 1
     }
    ],
-   "correct": 3057,
-   "coveragePercent": 96.22,
+   "correct": 3016,
+   "coveragePercent": 96.18,
    "heldOutNames": 50,
-   "matched": 3109,
-   "precisionPercent": 98.33,
-   "tokens": 3231,
+   "matched": 3068,
+   "precisionPercent": 98.31,
+   "tokens": 3190,
    "transliteratedNames": {
-    "correct": 2162,
-    "coveragePercent": 98.62,
-    "matched": 2213,
-    "precisionPercent": 97.7,
-    "tokens": 2244
+    "correct": 2121,
+    "coveragePercent": 98.59,
+    "matched": 2172,
+    "precisionPercent": 97.65,
+    "tokens": 2203
    }
   }
  },
  "normalisationRules": {
   "apostrophe-breathing": 105,
-  "case": 58378,
+  "case": 58226,
   "crasis-subscript": 80,
-  "diaeresis": 899,
+  "diaeresis": 879,
   "editorial-marks": 1,
   "elision": 3771,
   "enclitic-accent": 5041,
-  "grave": 149070,
+  "grave": 148989,
   "grave-tis": 4,
   "joined": 1724,
   "misprint": 90,
@@ -2022,46 +2014,46 @@
   "tbesg-tolerant"
  ],
  "source": "data/source/LXX.json",
- "tagged": 476414,
+ "tagged": 476112,
  "taggedByMethod": {
   "hebrew-association": 38,
-  "hebrew-consistency": 231,
+  "hebrew-consistency": 226,
   "hebrew-nearby": 286,
   "hebrew-order": 203,
   "hebrew-verse": 10734,
-  "model": 150736,
-  "tolerant": 965,
+  "model": 150581,
+  "tolerant": 943,
   "tolerant-mismatch": 20,
-  "unique": 313201
+  "unique": 313081
  },
  "taggedBySource": {
-  "analyser": 58659,
+  "analyser": 58596,
   "nt-caps": 203,
   "nt-caps:name-breathing": 9,
   "nt-compound": 241,
   "nt-compound+paradigm": 15,
-  "nt-form": 394878,
+  "nt-form": 394668,
   "nt-form+paradigm": 1271,
   "nt-form:infinitive-subscript": 26,
   "nt-form:lemps": 142,
   "nt-form:movable-nu": 5925,
   "nt-form:name-breathing": 285,
-  "nt-tolerant": 692,
-  "nt-tolerant+name-parse": 180,
-  "tahot-name": 11492,
-  "tbesg": 2283,
+  "nt-tolerant": 671,
+  "nt-tolerant+name-parse": 179,
+  "tahot-name": 11487,
+  "tbesg": 2281,
   "tbesg-tolerant": 113
  },
  "taggedByTier": {
-  "a": 313202,
-  "b": 124629,
-  "c": 26106,
-  "d": 11196,
+  "a": 313082,
+  "b": 124506,
+  "c": 26074,
+  "d": 11191,
   "e": 281,
-  "u": 1000
+  "u": 978
  },
  "taggedPercent": 99.34,
- "taggedWithoutMorphology": 24091,
+ "taggedWithoutMorphology": 24037,
  "tierDescriptions": {
   "a": "one reading: tagged",
   "b": "one Strong's number and lemma, several parses",
@@ -2072,37 +2064,37 @@
  },
  "tiers": {
   "a": {
-   "percent": 65.31,
-   "tokens": 313202
+   "percent": 65.33,
+   "tokens": 313082
   },
   "b": {
-   "percent": 25.99,
-   "tokens": 124629
+   "percent": 25.98,
+   "tokens": 124506
   },
   "c": {
    "percent": 5.44,
-   "tokens": 26106
+   "tokens": 26074
   },
   "d": {
    "percent": 2.65,
-   "tokens": 12705
+   "tokens": 12697
   },
   "e": {
    "percent": 0.39,
-   "tokens": 1887
+   "tokens": 1886
   },
   "u": {
-   "percent": 0.22,
-   "tokens": 1038
+   "percent": 0.21,
+   "tokens": 1016
   }
  },
- "tokens": 479567,
+ "tokens": 479261,
  "tolerantNameParses": {
   "byRule": {
    "apposition": 9,
-   "article": 77,
+   "article": 76,
    "contradicted": 56,
-   "ending": 78,
+   "ending": 77,
    "kinship": 97,
    "preposition": 28,
    "subscript": 67,
@@ -4124,17 +4116,6 @@
    "tokens": 2
   },
   {
-   "key": "γολιάδ",
-   "readings": [],
-   "surfaces": [
-    "Γολιάδ"
-   ],
-   "tiers": {
-    "d": 2
-   },
-   "tokens": 2
-  },
-  {
    "key": "γοναιθλάν",
    "readings": [],
    "surfaces": [
@@ -5484,12 +5465,23 @@
     "d": 2
    },
    "tokens": 2
+  },
+  {
+   "key": "ἀβεσσαλώμ",
+   "readings": [],
+   "surfaces": [
+    "Ἀβεσσαλὼμ"
+   ],
+   "tiers": {
+    "d": 2
+   },
+   "tokens": 2
   }
  ],
  "untaggedReasons": {
   "lower case: only name readings": 38,
-  "name-like: no candidate": 1328,
+  "name-like: no candidate": 1325,
   "name-like: only common readings": 181,
-  "no candidate": 1606
+  "no candidate": 1605
  }
 }

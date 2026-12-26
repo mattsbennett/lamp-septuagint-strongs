@@ -229,7 +229,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 33001011	Mic.1.11	5	35	38	οὐκ	G3756	οὐ	PRT-N	0.9965	unique	inf	a	one reading	οὐκ	1	G3756|οὐ|PRT-N|nt-form|831										
 33001011	Mic.1.11	6	39	45	ἐξῆλθε	G1831	ἐξέρχομαι	V-2AAI-3S	0.9965	unique	inf	a	one reading	ἐξῆλθε	1	G1831|ἐξέρχομαι|V-2AAI-3S|nt-form:movable-nu|68										
 33001011	Mic.1.11	7	46	56	κατοικοῦσα	G2730	κατοικέω	V-PAP-NSF	0.9677	model	79.87	b	several parses	κατοικοῦσα	2	G2730|κατοικέω|V-PAP-NSF|analyser|1 ; G2730|κατοικέω|V-PAP-VSF|analyser|1	G2730|κατοικέω|V-PAP-VSF|analyser|1									
-33001011	Mic.1.11	8	57	64	Σενναὰρ	H8152	Σενναάρ		0.9395	hebrew-consistency	0	d	name-like: no candidate	σενναάρ	0					1014001#5 H8152 שִׁנְעָ֔ר Shinar	12.76	N-???-L	tahot			transliterates
+33001011	Mic.1.11	8	57	64	Σενναὰρ	H8152	Σενναάρ		0.9355	hebrew-consistency	0	d	name-like: no candidate	σενναάρ	0					1014001#5 H8152 שִׁנְעָ֔ר Shinar	12.76	N-???-L	tahot			transliterates
 33001011	Mic.1.11	9	66	74	κόψασθαι	G2875	κόπτω	V-AMN	0.9441	model	31.18	b	several parses	κόψασθαι	2	G2875|κόπτω|V-AMN|analyser|1 ; G2875|κόπτω|V-ADN|analyser|0.06	G2875|κόπτω|V-ADN|analyser|0.06									
 33001011	Mic.1.11	10	75	80	οἶκον	G3624	οἶκος	N-ASM	0.9965	unique	inf	a	one reading	οἶκον	1	G3624|οἶκος|N-ASM|nt-form|59										
 33001011	Mic.1.11	11	81	89	ἐχόμενον	G2192	ἔχω	V-PMP-ASM	0.5636	model	6.169	b	several parses	ἐχόμενον	9	G2192|ἔχω|V-PMP-ASM|analyser|1 ; G2192|ἔχω|V-PMP-ASN|analyser|1 ; G2192|ἔχω|V-PMP-NSN|analyser|1 ; G2192|ἔχω|V-PNP-ASM|analyser|0.4231 ; G2192|ἔχω|V-PNP-ASN|analyser|0.4231 ; G2192|ἔχω|V-PNP-NSN|analyser|0.4231 ; G2192|ἔχω|V-PPP-ASM|analyser|0.3846 ; G2192|ἔχω|V-PPP-ASN|analyser|0.3846 ; G2192|ἔχω|V-PPP-NSN|analyser|0.3846	G2192|ἔχω|V-PNP-ASM|analyser|0.4231									
@@ -294,7 +294,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 33001015	Mic.1.15	2	9	20	κληρονόμους	G2818	κληρονόμος	N-APM	0.9965	unique	inf	a	one reading	κληρονόμουσ	1	G2818|κληρονόμος|N-APM|nt-form|1										
 33001015	Mic.1.15	3	21	28	ἀγάγωσι	G71	ἄγω	V-2AAS-3P	0.9744	unique	inf	a	one reading	ἀγάγωσι	1	G71|ἄγω|V-2AAS-3P|analyser|1										
 33001015	Mic.1.15	4	30	40	κατοικοῦσα	G2730	κατοικέω	V-PAP-NSF	0.8446	model	12.42	b	several parses	κατοικοῦσα	2	G2730|κατοικέω|V-PAP-NSF|analyser|1 ; G2730|κατοικέω|V-PAP-VSF|analyser|1	G2730|κατοικέω|V-PAP-VSF|analyser|1									
-33001015	Mic.1.15	5	41	47	Λαχείς	H3923	Λαχείς		0.9395	hebrew-consistency	0	d	name-like: no candidate	λαχείσ	0					6010033#8 H3923 לָכִ֑ישׁ Lachish	10.98	N-???-L	tahot			transliterates
+33001015	Mic.1.15	5	41	47	Λαχείς	H3923	Λαχείς		0.9355	hebrew-consistency	0	d	name-like: no candidate	λαχείσ	0					6010033#8 H3923 לָכִ֑ישׁ Lachish	10.98	N-???-L	tahot			transliterates
 33001015	Mic.1.15	6	49	59	κληρονομία	G2817	κληρονομία	N-NSF	0.9965	unique	inf	a	one reading	κληρονομία	1	G2817|κληρονομία|N-NSF|nt-form|3										
 33001015	Mic.1.15	7	60	63	ἕως	G2193	ἕως	PREP	0.9965	unique	inf	a	one reading	ἕωσ	1	G2193|ἕως|PREP|nt-form|148										
 33001015	Mic.1.15	8	64	71	Ὀδολλὰμ	H5725	Ὀδολλάμ		0.9950	hebrew-verse	13.6824	d	name-like: no candidate	ὀδολλάμ	0					33001015#8 H5725 עֲדֻּלָּ֥ם Adullam	13.68	N-???-L	tahot			transliterates

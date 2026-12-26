@@ -36,10 +36,10 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 5001002	Deut.1.2	4	23	27	ὁδὸς	G3598	ὁδός	N-NSF	0.9965	unique	inf	a	one reading	ὁδόσ	1	G3598|ὁδός|N-NSF|nt-form|5										
 5001002	Deut.1.2	5	28	31	ἐπʼ	G1909	ἐπί	PREP	0.9965	unique	inf	a	one reading	ἐπ’	1	G1909|ἐπί|PREP|nt-form|150										
 5001002	Deut.1.2	6	32	36	ὄρος	G3735	ὄρος	N-ASN	0.9941	model	1021	b	several parses	ὄροσ	3	G3735|ὄρος|N-ASN|nt-form|17 ; G3735|ὄρος|N-NSN|nt-form|3 ; G3735|ὄρος|N-VSN|nt-form+paradigm|0	G3735|ὄρος|N-NSN|nt-form|3	G3735|ὄρος||nt-form|9|lower case: not a name								
-5001003	Deut.1.3	0	0	5	Σηεὶρ	H8165	Σηείρ		0.9395	hebrew-consistency	0	d	name-like: no candidate	σηείρ	0					1014006#4 H8165A שֵׂעִ֑יר Seir	9.90	N-???-L	tahot			transliterates
+5001003	Deut.1.3	0	0	5	Σηεὶρ	H8165	Σηείρ		0.9355	hebrew-consistency	0	d	name-like: no candidate	σηείρ	0					1014006#4 H8165A שֵׂעִ֑יר Seir	9.90	N-???-L	tahot			transliterates
 5001003	Deut.1.3	1	6	9	ἕως	G2193	ἕως	PREP	0.9965	unique	inf	a	one reading	ἕωσ	1	G2193|ἕως|PREP|nt-form|148										
 5001003	Deut.1.3	2	10	15	Κάδης							d	name-like: no candidate	κάδησ	0									no Hebrew name in the verse; it may read a common Hebrew word of the verse as a name		
-5001003	Deut.1.3	3	16	21	Βαρνή	H6947	Βαρνή		0.9895	hebrew-nearby	7.12012	d	name-like: no candidate	βαρνή	0		H6290			5001002#9 H6947 קָדֵ֥שׁ בַּרְנֵֽעַ Kadesh-barnea (the word בַּרְנֵעַ)	10.04	N-???-L	tahot			transliterates
+5001003	Deut.1.3	3	16	21	Βαρνή	H6947	Βαρνή		0.9855	hebrew-nearby	7.12012	d	name-like: no candidate	βαρνή	0		H6290			5001002#9 H6947 קָדֵ֥שׁ בַּרְנֵֽעַ Kadesh-barnea (the word בַּרְנֵעַ)	10.04	N-???-L	tahot			transliterates
 5001003	Deut.1.3	4	23	26	Καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 5001003	Deut.1.3	5	27	34	ἐγενήθη	G1096	γίνομαι	V-2AOI-3S	0.9965	unique	inf	a	one reading	ἐγενήθη	1	G1096|γίνομαι|V-2AOI-3S|nt-form|12										
 5001003	Deut.1.3	6	35	37	ἐν	G1722	ἐν	PREP	0.9965	unique	inf	a	one reading	ἐν	1	G1722|ἐν|PREP|nt-form|2829										
@@ -89,7 +89,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 5001004	Deut.1.4	16	100	107	Ἀσταρὼθ	H6252	Ἀσταρώθ		0.9950	hebrew-verse	18.143	d	name-like: no candidate	ἀσταρώθ	0					5001004#16 H6252H עַשְׁתָּרֹ֖ת Ashtaroth	18.14	N-D??-L	tahot			transliterates
 5001004	Deut.1.4	17	108	111	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 5001004	Deut.1.4	18	112	114	ἐν	G1722	ἐν	PREP	0.9965	unique	inf	a	one reading	ἐν	1	G1722|ἐν|PREP|nt-form|2829										
-5001005	Deut.1.5	0	0	6	Ἐδραῒν	H154	Ἐδραίν		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἐδραίν	0					6012004#9 H0154 אֶדְרֶֽעִי Edrei	8.95	N-???-L	tahot			transliterates
+5001005	Deut.1.5	0	0	6	Ἐδραῒν	H154	Ἐδραίν		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἐδραίν	0					6012004#9 H0154 אֶדְרֶֽעִי Edrei	8.95	N-???-L	tahot			transliterates
 5001005	Deut.1.5	1	8	10	ἐν	G1722	ἐν	PREP	0.9965	unique	inf	a	one reading	ἐν	1	G1722|ἐν|PREP|nt-form|2829										
 5001005	Deut.1.5	2	11	13	τῷ	G3588	ὁ	T-DSN	0.7052	model	9.81	b	several parses	τῷ	2	G3588|ὁ|T-DSM|nt-form|863 ; G3588|ὁ|T-DSN|nt-form|424	G3588|ὁ|T-DSM|nt-form|863									
 5001005	Deut.1.5	3	14	19	πέραν	G4008	πέραν	PREP	0.9965	unique	inf	a	one reading	πέραν	1	G4008|πέραν|PREP|nt-form|23										
@@ -668,7 +668,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 5001030	Deut.1.30	29	170	174	ὁδὸν	G3598	ὁδός	N-ASF	0.9965	unique	inf	a	one reading	ὁδόν	1	G3598|ὁδός|N-ASF|nt-form|52										
 5001030	Deut.1.30	30	175	180	ὄρους	G3735	ὄρος	N-GSN	0.9965	unique	inf	a	one reading	ὄρουσ	1	G3735|ὄρος|N-GSN|nt-form|8		G3735|ὄρος||nt-form|4|lower case: not a name								
 5001030	Deut.1.30	31	181	184	τοῦ	G3588	ὁ	T-GSN	0.7245	model	15.88	c	several words	τοῦ	4	G3588|ὁ|T-GSM|nt-form|2028 ; G3588|ὁ|T-GSN|nt-form|622 ; G846|αὐτός|P-GSN|nt-form|1 ; G846|αὐτός|P-GSM|nt-form+paradigm|0	G3588|ὁ|T-GSM|nt-form|2028									
-5001030	Deut.1.30	32	185	194	Ἀμοῤῥαίου	H567	Ἀμορραῖος		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἀμορραίου	0					1014013#10 H0567 אֱמֹרִ֗י Amorite	8.62	N-GSN-LG	tahot			transliterates
+5001030	Deut.1.30	32	185	194	Ἀμοῤῥαίου	H567	Ἀμορραῖος		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἀμορραίου	0					1014013#10 H0567 אֱמֹרִ֗י Amorite	8.62	N-GSN-LG	tahot			transliterates
 5001030	Deut.1.30	33	196	198	ὡς	G5613	ὡς	PRT	0.9965	unique	inf	a	one reading	ὡσ	1	G5613|ὡς|PRT|nt-form|517										
 5001030	Deut.1.30	34	199	211	τροφοφορήσαι	G9503	τροφοφορέω	V-AAO-3S	0.9744	unique	inf	a	one reading	τροφοφορήσαι	1	G9503|τροφοφορέω|V-AAO-3S|analyser|1										
 5001030	Deut.1.30	35	212	214	σε	G4771	σύ	P-2AS	0.9965	unique	inf	a	one reading	σε	1	G4771|σύ|P-2AS|nt-form|165										
@@ -1149,7 +1149,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 5002008	Deut.2.8	14	88	91	τὴν	G3588	ὁ	T-ASF	0.9965	unique	inf	a	one reading	τήν	1	G3588|ὁ|T-ASF|nt-form|1579										
 5002008	Deut.2.8	15	92	97	Ἄραβα	H6160	Ἄραβα		0.9950	hebrew-verse	12.4738	d	name-like: no candidate	ἄραβα	0					5002008#9 H6160G עֲרָבָ֔ה Arabah	12.47	N-ASF-L	tahot			transliterates
 5002008	Deut.2.8	16	98	101	ἀπὸ	G575	ἀπό	PREP	0.9965	unique	inf	a	one reading	ἀπό	1	G575|ἀπό|PREP|nt-form|507										
-5002008	Deut.2.8	17	102	107	Αἰλὼν	H357	Αἰλών		0.9395	hebrew-consistency	0	d	name-like: no candidate	αἰλών	0					6010012#21 H0357 אַיָּלֽוֹן Aijalon	9.02	N-G??-L	tahot			transliterates
+5002008	Deut.2.8	17	102	107	Αἰλὼν	H357	Αἰλών		0.9355	hebrew-consistency	0	d	name-like: no candidate	αἰλών	0					6010012#21 H0357 אַיָּלֽוֹן Aijalon	9.02	N-G??-L	tahot			transliterates
 5002008	Deut.2.8	18	108	111	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 5002008	Deut.2.8	19	112	115	ἀπὸ	G575	ἀπό	PREP	0.9965	unique	inf	a	one reading	ἀπό	1	G575|ἀπό|PREP|nt-form|507										
 5002008	Deut.2.8	20	116	122	Γεσιὼν	H6100	Γεσιών		0.9320	hebrew-verse	11.0846	d	name-like: no candidate	γεσιών	0					5002008#11 H6100 עֶצְיֹ֣ן גָּ֑בֶר Ezion-geber (the word עֶצְיוֹן)	11.08	N-G??-L	tahot			transliterates
@@ -1192,7 +1192,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 5002009	Deut.2.9	29	153	156	Λὼτ	G3091	Λώτ		0.9965	unique	inf	a	one reading	λώτ	1	G3091|Λώτ||nt-form|4										
 5002009	Deut.2.9	30	157	163	δέδωκα	G1325	δίδωμι	V-RAI-1S	0.9965	unique	inf	a	one reading	δέδωκα	1	G1325|δίδωμι|V-RAI-1S|nt-form|5										
 5002009	Deut.2.9	31	164	167	τὴν	G3588	ὁ	T-ASF	0.9965	unique	inf	a	one reading	τήν	1	G3588|ὁ|T-ASF|nt-form|1579										
-5002009	Deut.2.9	32	168	173	Ἀροὴρ	H6177	Ἀροήρ		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἀροήρ	0					4032034#9 H6177G עֲרֹעֵֽר Aroer	11.57	N-ASF-L	tahot			transliterates
+5002009	Deut.2.9	32	168	173	Ἀροὴρ	H6177	Ἀροήρ		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἀροήρ	0					4032034#9 H6177G עֲרֹעֵֽר Aroer	11.57	N-ASF-L	tahot			transliterates
 5002009	Deut.2.9	33	174	185	κληρονομεῖν	G2816	κληρονομέω	V-PAN	0.9965	unique	inf	a	one reading	κληρονομεῖν	1	G2816|κληρονομέω|V-PAN|nt-form|1										
 5002010	Deut.2.10	0	0	2	Οἱ	G3588	ὁ	T-NPM	0.9899	model	127.4	b	several parses	οἱ	2	G3588|ὁ|T-NPM|nt-form|1123 ; G3588|ὁ|T-VPM|nt-form|35	G3588|ὁ|T-VPM|nt-form|35									
 5002010	Deut.2.10	1	3	8	Ὀμμὶν	H368	Ὀμμίν		0.8406	hebrew-verse	5.25013	d	name-like: no candidate	ὀμμίν	0					5002010#1 H0368 אֵמִ֥ים Emim	5.25	N-NPM-L	tahot			transliterates
@@ -1349,7 +1349,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 5002017	Deut.2.17	8	49	53	ὅρια	G3725	ὅριον	N-APN	0.9234	model	116.4	b	several parses	ὅρια	3	G3725|ὅριον|N-APN|nt-form|4 ; G3725|ὅριον|N-NPN|nt-form+paradigm|0 ; G3725|ὅριον|N-VPN|nt-form+paradigm|0	G3725|ὅριον|N-NPN|nt-form+paradigm|0									
 5002018	Deut.2.18	0	0	4	Μωὰβ	H4124	Μωάβ		0.9950	hebrew-verse	12.8605	d	name-like: no candidate	μωάβ	0					5002018#6 H4124G מוֹאָ֖ב Moab	12.86	N-???-L	tahot			transliterates
 5002018	Deut.2.18	1	5	8	τὴν	G3588	ὁ	T-ASF	0.9965	unique	inf	a	one reading	τήν	1	G3588|ὁ|T-ASF|nt-form|1579										
-5002018	Deut.2.18	2	9	14	Ἀροὴρ	H6177	Ἀροήρ		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἀροήρ	0					4032034#9 H6177G עֲרֹעֵֽר Aroer	11.57	N-ASF-L	tahot			transliterates
+5002018	Deut.2.18	2	9	14	Ἀροὴρ	H6177	Ἀροήρ		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἀροήρ	0					4032034#9 H6177G עֲרֹעֵֽר Aroer	11.57	N-ASF-L	tahot			transliterates
 5002019	Deut.2.19	0	0	3	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 5002019	Deut.2.19	1	4	13	προσάξετε	G4317	προσάγω	V-FAI-2P	0.9744	unique	inf	a	one reading	προσάξετε	1	G4317|προσάγω|V-FAI-2P|analyser|1										
 5002019	Deut.2.19	2	14	19	ἐγγὺς	G1451	ἐγγύς	PREP	0.9965	unique	inf	a	one reading	ἐγγύσ	1	G1451|ἐγγύς|PREP|nt-form|30										
@@ -1463,7 +1463,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 5002023	Deut.2.23	3	14	16	οἱ	G3588	ὁ	T-NPM	0.9940	model	145.2	b	several parses	οἱ	2	G3588|ὁ|T-NPM|nt-form|1123 ; G3588|ὁ|T-VPM|nt-form|35	G3588|ὁ|T-VPM|nt-form|35									
 5002023	Deut.2.23	4	17	29	κατοικοῦντες	G2730	κατοικέω	V-PAP-NPM	0.9940	model	150.9	b	several parses	κατοικοῦντεσ	2	G2730|κατοικέω|V-PAP-NPM|nt-form|8 ; G2730|κατοικέω|V-PAP-VPM|nt-form|1	G2730|κατοικέω|V-PAP-VPM|nt-form|1									
 5002023	Deut.2.23	5	30	32	ἐν	G1722	ἐν	PREP	0.9965	unique	inf	a	one reading	ἐν	1	G1722|ἐν|PREP|nt-form|2829										
-5002023	Deut.2.23	6	33	39	Ἀσηδὼθ	H2698	Ἀσηδώθ		0.9895	hebrew-nearby	7.55664	d	name-like: no candidate	ἀσηδώθ	0		H6252			5001001#20 H2698 חֲצֵרֹ֖ת Hazeroth	14.71	N-D??-L	tahot			transliterates
+5002023	Deut.2.23	6	33	39	Ἀσηδὼθ	H2698	Ἀσηδώθ		0.9855	hebrew-nearby	7.55664	d	name-like: no candidate	ἀσηδώθ	0		H6252			5001001#20 H2698 חֲצֵרֹ֖ת Hazeroth	14.71	N-D??-L	tahot			transliterates
 5002023	Deut.2.23	7	40	43	ἕως	G2193	ἕως	PREP	0.9965	unique	inf	a	one reading	ἕωσ	1	G2193|ἕως|PREP|nt-form|148										
 5002023	Deut.2.23	8	44	49	Γάζης	G1048	Γάζα	N-NSM-L	0.9950	hebrew-verse	20	d	name-like: only common readings	γάζησ	0			G1047|γάζα|N-GSF|nt-form|1|capitalised mid-sentence: a name or title ; G1047|γάζα|N-GSF|analyser|1|capitalised mid-sentence: a name or title ; G1047|γάζα|N-GSF|nt-tolerant|1|capitalised mid-sentence: a name or title		5002023#5 H5804 עַזָּ֑ה Gaza	20.00	N-NSM-L	tbesg			transliterates
 5002023	Deut.2.23	9	51	54	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
@@ -1607,7 +1607,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 5002029	Deut.2.29	13	74	76	οἱ	G3588	ὁ	T-NPM	0.9899	model	140.4	b	several parses	οἱ	2	G3588|ὁ|T-NPM|nt-form|1123 ; G3588|ὁ|T-VPM|nt-form|35	G3588|ὁ|T-VPM|nt-form|35									
 5002029	Deut.2.29	14	77	89	κατοικοῦντες	G2730	κατοικέω	V-PAP-NPM	0.9899	model	142	b	several parses	κατοικοῦντεσ	2	G2730|κατοικέω|V-PAP-NPM|nt-form|8 ; G2730|κατοικέω|V-PAP-VPM|nt-form|1	G2730|κατοικέω|V-PAP-VPM|nt-form|1									
 5002029	Deut.2.29	15	90	92	ἐν	G1722	ἐν	PREP	0.9965	unique	inf	a	one reading	ἐν	1	G1722|ἐν|PREP|nt-form|2829										
-5002029	Deut.2.29	16	93	98	Ἀροήρ	H6177	Ἀροήρ		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἀροήρ	0					4032034#9 H6177G עֲרֹעֵֽר Aroer	11.57	N-D??-L	tahot			transliterates
+5002029	Deut.2.29	16	93	98	Ἀροήρ	H6177	Ἀροήρ		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἀροήρ	0					4032034#9 H6177G עֲרֹעֵֽר Aroer	11.57	N-D??-L	tahot			transliterates
 5002029	Deut.2.29	17	100	103	ἕως	G2193	ἕως	PREP	0.9965	unique	inf	a	one reading	ἕωσ	1	G2193|ἕως|PREP|nt-form|148										
 5002029	Deut.2.29	18	104	111	παρέλθω	G3928	παρέρχομαι	V-2AAS-1S	0.9744	unique	inf	a	one reading	παρέλθω	1	G3928|παρέρχομαι|V-2AAS-1S|analyser|1										
 5002029	Deut.2.29	19	112	115	τὸν	G3588	ὁ	T-ASM	0.9899	model	133.6	b	several parses	τόν	2	G3588|ὁ|T-ASM|nt-form|1638 ; G3588|ὁ|T-DSF|nt-form|1	G3588|ὁ|T-DSF|nt-form|1									
@@ -1673,7 +1673,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 5002031	Deut.2.31	13	73	80	βασιλέα	G935	βασιλεύς	N-ASM	0.9965	unique	inf	a	one reading	βασιλέα	1	G935|βασιλεύς|N-ASM|nt-form|11		G935|βασιλεύς|N-ASM-T|nt-form|4|lower case: not a title								
 5002031	Deut.2.31	14	81	87	Ἐσεβὼν							d	name-like: no candidate	ἐσεβών	0									Hebrew name taken by another Greek name; a Hebrew name of the verse may be its counterpart		
 5002031	Deut.2.31	15	88	91	τὸν	G3588	ὁ	T-ASM	0.9862	model	96.6	b	several parses	τόν	2	G3588|ὁ|T-ASM|nt-form|1638 ; G3588|ὁ|T-DSF|nt-form|1	G3588|ὁ|T-DSF|nt-form|1									
-5002031	Deut.2.31	16	92	101	Ἀμοῤῥαῖον	H567	Ἀμορραῖος		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἀμορραῖον	0					1010016#4 H0567 אֱמֹרִ֔י Amorite	8.64	N-ASM-LG	tahot			transliterates
+5002031	Deut.2.31	16	92	101	Ἀμοῤῥαῖον	H567	Ἀμορραῖος		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἀμορραῖον	0					1010016#4 H0567 אֱמֹרִ֔י Amorite	8.64	N-ASM-LG	tahot			transliterates
 5002031	Deut.2.31	17	103	106	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 5002031	Deut.2.31	18	107	110	τὴν	G3588	ὁ	T-ASF	0.9965	unique	inf	a	one reading	τήν	1	G3588|ὁ|T-ASF|nt-form|1579										
 5002031	Deut.2.31	19	111	114	γῆν	G1093	γῆ	N-ASF	0.9965	unique	inf	a	one reading	γῆν	1	G1093|γῆ|N-ASF|nt-form|79										
@@ -2788,7 +2788,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 5004009	Deut.4.9	48	278	282	Θεοῦ	G2316	θεός	N-GSM-T	0.9965	unique	inf	a	one reading	θεοῦ	1	G2316|θεός|N-GSM-T|nt-form|702		G2316|θεός|N-GSM|nt-form|2|capitalised mid-sentence: a name or title								
 5004009	Deut.4.9	49	283	287	ἡμῶν	G3165	ἐγώ	P-1GP	0.9965	unique	inf	a	one reading	ἡμῶν	1	G3165|ἐγώ|P-1GP|nt-form|425										
 5004009	Deut.4.9	50	288	290	ἐν	G1722	ἐν	PREP	0.9965	unique	inf	a	one reading	ἐν	1	G1722|ἐν|PREP|nt-form|2829										
-5004009	Deut.4.9	51	291	296	Χωρὴβ	H2722	Χωρήβ		0.9895	hebrew-nearby	15.3137	d	name-like: no candidate	χωρήβ	0					5004010#7 H2722 חֹרֵב֒ Horeb	15.31	N-D??-L	tahot			transliterates
+5004009	Deut.4.9	51	291	296	Χωρὴβ	H2722	Χωρήβ		0.9855	hebrew-nearby	15.3137	d	name-like: no candidate	χωρήβ	0					5004010#7 H2722 חֹרֵב֒ Horeb	15.31	N-D??-L	tahot			transliterates
 5004009	Deut.4.9	52	297	299	τῇ	G3588	ὁ	T-DSF	0.9965	unique	inf	a	one reading	τῇ	1	G3588|ὁ|T-DSF|nt-form|904										
 5004009	Deut.4.9	53	300	305	ἡμέρᾳ	G2250	ἡμέρα	N-DSF	0.9965	unique	inf	a	one reading	ἡμέρᾳ	1	G2250|ἡμέρα|N-DSF|nt-form|85										
 5004009	Deut.4.9	54	306	309	τῆς	G3588	ὁ	T-GSF	0.9965	unique	inf	a	one reading	τῆσ	1	G3588|ὁ|T-GSF|nt-form|1350										
@@ -13459,7 +13459,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 5020017	Deut.20.17	15	110	113	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 5020017	Deut.20.17	16	114	124	Ἰεβουσαῖον	H2983	Ἰεβουσαῖος		0.9950	hebrew-verse	14.682	d	name-like: no candidate	ἰεβουσαῖον	0					5020017#9 H2983G יְבוּסִ֑י Jebusite	14.68	N-ASM-LG	tahot			transliterates
 5020017	Deut.20.17	17	126	129	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
-5020017	Deut.20.17	18	130	140	Γεργεσαῖον	H1622	Γεργεσαῖος		0.9395	hebrew-consistency	0	d	name-like: no candidate	γεργεσαῖον	0					1010016#6 H1622 גִּרְגָּשִֽׁי Girgashite	16.84	N-ASM-PG	tahot			transliterates
+5020017	Deut.20.17	18	130	140	Γεργεσαῖον	H1622	Γεργεσαῖος		0.9355	hebrew-consistency	0	d	name-like: no candidate	γεργεσαῖον	0					1010016#6 H1622 גִּרְגָּשִֽׁי Girgashite	16.84	N-ASM-PG	tahot			transliterates
 5020017	Deut.20.17	19	142	144	ὃν	G3739	ὅς, ἥ	R-ASM	0.9965	unique	inf	a	one reading	ὅν	1	G3739|ὅς, ἥ|R-ASM|nt-form|167										
 5020017	Deut.20.17	20	145	151	τρόπον	G5158	τρόπος	N-ASM	0.9965	unique	inf	a	one reading	τρόπον	1	G5158|τρόπος|N-ASM|nt-form|10										
 5020017	Deut.20.17	21	152	162	ἐνετείλατό	G1781	ἐντέλλω	V-ADI-3S	0.9965	unique	inf	a	one reading	ἐνετείλατο	1	G1781|ἐντέλλω|V-ADI-3S|nt-form|8										
@@ -18937,7 +18937,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 5029001	Deut.29.1	12	75	81	Ἰσραὴλ	G2474	Ἰσραήλ		0.9965	unique	inf	a	one reading	ἰσραήλ	1	G2474|Ἰσραήλ||nt-form|69										
 5029001	Deut.29.1	13	82	84	ἐν	G1722	ἐν	PREP	0.9965	unique	inf	a	one reading	ἐν	1	G1722|ἐν|PREP|nt-form|2829										
 5029001	Deut.29.1	14	85	87	γῇ	G1093	γῆ	N-DSF	0.9965	unique	inf	a	one reading	γῇ	1	G1093|γῆ|N-DSF|nt-form|14										
-5029001	Deut.29.1	15	88	92	Μωὰβ	H4124	Μωάβ		0.9895	hebrew-nearby	11.8605	d	name-like: no candidate	μωάβ	0					5029001#14 H4124G מוֹאָ֑ב Moab	11.86	N-???-L	tahot			transliterates
+5029001	Deut.29.1	15	88	92	Μωὰβ	H4124	Μωάβ		0.9855	hebrew-nearby	11.8605	d	name-like: no candidate	μωάβ	0					5029001#14 H4124G מוֹאָ֑ב Moab	11.86	N-???-L	tahot			transliterates
 5029001	Deut.29.1	16	94	98	πλὴν	G4133	πλήν	PREP	0.7052	model	3.371	b	several parses	πλήν	2	G4133|πλήν|CONJ|nt-form|27 ; G4133|πλήν|PREP|nt-form|5	G4133|πλήν|CONJ|nt-form|27									
 5029001	Deut.29.1	17	99	102	τῆς	G3588	ὁ	T-GSF	0.9965	unique	inf	a	one reading	τῆσ	1	G3588|ὁ|T-GSF|nt-form|1350										
 5029001	Deut.29.1	18	103	111	διαθήκης	G1242	διαθήκη	N-GSF	0.9965	unique	inf	a	one reading	διαθήκησ	1	G1242|διαθήκη|N-GSF|nt-form|16										
@@ -18945,7 +18945,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 5029001	Deut.29.1	20	115	122	διέθετο	G1303	διατίθημι	V-2AMI-3S	0.9965	unique	inf	a	one reading	διέθετο	1	G1303|διατίθημι|V-2AMI-3S|nt-form|2										
 5029001	Deut.29.1	21	123	129	αὐτοῖς	G846	αὐτός	P-DPM	0.8944	model	24.36	b	several parses	αὐτοῖσ	2	G846|αὐτός|P-DPM|nt-form|564 ; G846|αὐτός|P-DPN|nt-form|20	G846|αὐτός|P-DPN|nt-form|20									
 5029001	Deut.29.1	22	130	132	ἐν	G1722	ἐν	PREP	0.9965	unique	inf	a	one reading	ἐν	1	G1722|ἐν|PREP|nt-form|2829										
-5029001	Deut.29.1	23	133	138	Χωρήβ	H2722	Χωρήβ		0.9895	hebrew-nearby	15.3137	d	name-like: no candidate	χωρήβ	0					5029001#20 H2722 חֹרֵֽב Horeb	15.31	N-D??-L	tahot			transliterates
+5029001	Deut.29.1	23	133	138	Χωρήβ	H2722	Χωρήβ		0.9855	hebrew-nearby	15.3137	d	name-like: no candidate	χωρήβ	0					5029001#20 H2722 חֹרֵֽב Horeb	15.31	N-D??-L	tahot			transliterates
 5029002	Deut.29.2	0	0	3	Καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 5029002	Deut.29.2	1	4	11	ἐκάλεσε	G2564	καλέω	V-AAI-3S	0.9965	unique	inf	a	one reading	ἐκάλεσε	1	G2564|καλέω|V-AAI-3S|nt-form:movable-nu|10										
 5029002	Deut.29.2	2	12	18	Μωυσῆς	G3475	Μωϋσῆς, Μωσῆς	N-NSM-P	0.9965	unique	inf	a	one reading	μωυσῆσ	1	G3475|Μωϋσῆς, Μωσῆς|N-NSM-P|nt-form|43										
@@ -19063,11 +19063,11 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 5029007	Deut.29.7	7	37	43	ἑξῆλθε	G1831	ἐξέρχομαι	V-2AAI-3S	0.8505	model	36.38	c	several words	ἑξῆλθε	4	G1831|ἐξέρχομαι|V-2AAI-3S|analyser|0.2 ; G1814|ἐξάλλομαι|V-RMI-2P|analyser|0.0673 ; G1814|ἐξάλλομαι|V-RMM-2P|analyser|0.0673 ; G1814|ἐξάλλομαι||analyser|0.0337	G1814|ἐξάλλομαι|V-RMI-2P|analyser|0.0673									
 5029007	Deut.29.7	8	44	48	Σηὼν							d	name-like: no candidate	σηών	0									no matching Hebrew name		
 5029007	Deut.29.7	9	49	57	βασιλεὺς	G935	βασιλεύς	N-NSM	0.9965	unique	inf	a	one reading	βασιλεύσ	1	G935|βασιλεύς|N-NSM|nt-form|21		G935|βασιλεύς|N-NSM-T|nt-form|27|lower case: not a title ; G935|βασιλεύς|N-VSM-T|nt-form|1|lower case: not a title								
-5029007	Deut.29.7	10	58	64	Ἐσεβὼν	H2809	Ἐσεβών		0.9895	hebrew-nearby	12.0219	d	name-like: no candidate	ἐσεβών	0					5029007#8 H2809 חֶ֠שְׁבּוֹן Heshbon	12.02	N-???-L	tahot			transliterates
+5029007	Deut.29.7	10	58	64	Ἐσεβὼν	H2809	Ἐσεβών		0.9855	hebrew-nearby	12.0219	d	name-like: no candidate	ἐσεβών	0					5029007#8 H2809 חֶ֠שְׁבּוֹן Heshbon	12.02	N-???-L	tahot			transliterates
 5029007	Deut.29.7	11	66	69	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
-5029007	Deut.29.7	12	70	72	Ὢγ	H5747	Ὤγ		0.9395	hebrew-consistency	0	d	name-like: no candidate	ὤγ	0					4021033#6 H5747 עוֹג֩ Og	9.18	N-?SM-P	tahot			transliterates
+5029007	Deut.29.7	12	70	72	Ὢγ	H5747	Ὤγ		0.9355	hebrew-consistency	0	d	name-like: no candidate	ὤγ	0					4021033#6 H5747 עוֹג֩ Og	9.18	N-?SM-P	tahot			transliterates
 5029007	Deut.29.7	13	73	81	βασιλεὺς	G935	βασιλεύς	N-NSM	0.9965	unique	inf	a	one reading	βασιλεύσ	1	G935|βασιλεύς|N-NSM|nt-form|21		G935|βασιλεύς|N-NSM-T|nt-form|27|lower case: not a title ; G935|βασιλεύς|N-VSM-T|nt-form|1|lower case: not a title								
-5029007	Deut.29.7	14	82	87	Βασὰν	H1316	Βασάν		0.9895	hebrew-nearby	10.9772	d	name-like: only common readings	βασάν	0			G6647|βαίνω|V-2AAP-ASF|analyser|0.3|capitalised mid-sentence: a name or title		5029007#11 H1316 בָּשָׁ֧ן Bashan	10.98	N-???-L	tahot			transliterates
+5029007	Deut.29.7	14	82	87	Βασὰν	H1316	Βασάν		0.9855	hebrew-nearby	10.9772	d	name-like: only common readings	βασάν	0			G6647|βαίνω|V-2AAP-ASF|analyser|0.3|capitalised mid-sentence: a name or title		5029007#11 H1316 בָּשָׁ֧ן Bashan	10.98	N-???-L	tahot			transliterates
 5029007	Deut.29.7	15	88	91	εἰς	G1519	εἰς	PREP	0.9965	unique	inf	a	one reading	εἰσ	1	G1519|εἰς|PREP|nt-form|1802										
 5029007	Deut.29.7	16	92	102	συνάντησιν	G4877	συνάντησις	N-ASF	0.9744	unique	inf	a	one reading	συνάντησιν	1	G4877|συνάντησις|N-ASF|analyser|1										
 5029007	Deut.29.7	17	103	107	ἡμῖν	G3165	ἐγώ	P-1DP	0.9965	unique	inf	a	one reading	ἡμῖν	1	G3165|ἐγώ|P-1DP|nt-form|173										
@@ -19090,7 +19090,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 5029008	Deut.29.8	14	79	85	Ῥουβὴν	G4502	Ῥουβήν		0.9965	unique	inf	a	one reading	ρουβήν	1	G4502|Ῥουβήν||nt-form|1										
 5029008	Deut.29.8	15	87	90	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 5029008	Deut.29.8	16	91	93	τῷ	G3588	ὁ	T-DSM	0.8944	model	24.79	b	several parses	τῷ	2	G3588|ὁ|T-DSM|nt-form|863 ; G3588|ὁ|T-DSN|nt-form|424	G3588|ὁ|T-DSN|nt-form|424									
-5029008	Deut.29.8	17	94	99	Γαδδὶ	H1425	Γαδδί		0.9895	hebrew-nearby	12.3033	d	name-like: no candidate	γαδδί	0					5029008#7 H1425 גָּדִ֑י Gad	12.30	N-DSM-PG	tahot			transliterates
+5029008	Deut.29.8	17	94	99	Γαδδὶ	H1425	Γαδδί		0.9855	hebrew-nearby	12.3033	d	name-like: no candidate	γαδδί	0					5029008#7 H1425 גָּדִ֑י Gad	12.30	N-DSM-PG	tahot			transliterates
 5029008	Deut.29.8	18	101	104	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 5029008	Deut.29.8	19	105	107	τῷ	G3588	ὁ	T-DSM	0.7052	model	9.338	b	several parses	τῷ	2	G3588|ὁ|T-DSM|nt-form|863 ; G3588|ὁ|T-DSN|nt-form|424	G3588|ὁ|T-DSN|nt-form|424									
 5029008	Deut.29.8	20	108	114	ἡμίσει	G2255	ἥμισυς	A-DSM	0.7353	model	9.338	b	several parses	ἡμίσει	2	G2255|ἥμισυς|A-DSM|analyser|0.3 ; G2255|ἥμισυς|A-DSN|analyser|0.3	G2255|ἥμισυς|A-DSN|analyser|0.3									
@@ -19486,9 +19486,9 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 5029023	Deut.29.23	21	129	135	Σόδομα	G4670	Σόδομα	N-NPN-L	0.8944	model	19.56	b	several parses	σόδομα	2	G4670|Σόδομα|N-NPN-L|nt-form|3 ; G4670|Σόδομα|N-APN-L|nt-form+paradigm|0	G4670|Σόδομα|N-APN-L|nt-form+paradigm|0									
 5029023	Deut.29.23	22	136	139	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 5029023	Deut.29.23	23	140	147	Γόμοῤῥα	G1116	Γόμορρα	N-NSF-L	0.9965	unique	inf	a	one reading	γόμορρα	1	G1116|Γόμορρα|N-NSF-L|nt-form|2										
-5029023	Deut.29.23	24	149	154	Ἀδαμὰ	H126	Ἀδαμά		0.9895	hebrew-nearby	10.8537	d	name-like: only common readings	ἀδαμά	0			G6134|ἀδάμας|N-DSM|analyser|0.3|capitalised mid-sentence: a name or title ; G6134|ἀδάμας|N-VSM|analyser|0.3|capitalised mid-sentence: a name or title		5029023#18 H0126 אַדְמָ֣ה Admah	10.85	N-???-L	tahot			transliterates
+5029023	Deut.29.23	24	149	154	Ἀδαμὰ	H126	Ἀδαμά		0.9855	hebrew-nearby	10.8537	d	name-like: only common readings	ἀδαμά	0			G6134|ἀδάμας|N-DSM|analyser|0.3|capitalised mid-sentence: a name or title ; G6134|ἀδάμας|N-VSM|analyser|0.3|capitalised mid-sentence: a name or title		5029023#18 H0126 אַדְמָ֣ה Admah	10.85	N-???-L	tahot			transliterates
 5029023	Deut.29.23	25	155	158	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
-5029023	Deut.29.23	26	159	165	Σεβωῒμ	H6636	Σεβωίμ		0.9895	hebrew-nearby	14.3428	d	name-like: no candidate	σεβωίμ	0					5029023#19 H6636 צְבוֹיִ֔ם Zeboiim	14.34	N-???-L	tahot			transliterates
+5029023	Deut.29.23	26	159	165	Σεβωῒμ	H6636	Σεβωίμ		0.9855	hebrew-nearby	14.3428	d	name-like: no candidate	σεβωίμ	0					5029023#19 H6636 צְבוֹיִ֔ם Zeboiim	14.34	N-???-L	tahot			transliterates
 5029023	Deut.29.23	27	167	169	ἃς	G3739	ὅς, ἥ	R-APF	0.9965	unique	inf	a	one reading	ἅσ	1	G3739|ὅς, ἥ|R-APF|nt-form|2										
 5029023	Deut.29.23	28	170	180	κατέστρεψε	G2690	καταστρέφω	V-AAI-3S	0.9965	unique	inf	a	one reading	κατέστρεψε	1	G2690|καταστρέφω|V-AAI-3S|nt-form:movable-nu|2										
 5029023	Deut.29.23	29	181	187	Κύριος	G2962	κύριος	N-NSM-T	0.9982	model	170.1	b	several parses	κύριοσ	2	G2962|κύριος|N-NSM-T|nt-form|153 ; G2962|κύριος|N-VSM-T|nt-form|2	G2962|κύριος|N-VSM-T|nt-form|2	G2962|κύριος|N-NSM|nt-form|31|capitalised mid-sentence: a name or title								

@@ -12683,7 +12683,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 26023020	Ezek.23.20	1	4	10	ἐπέθου	G2007	ἐπιτίθημι	V-2AMI-2S	0.8446	model	11.77	b	several parses	ἐπέθου	2	G2007|ἐπιτίθημι|V-2AMI-2S|analyser|1 ; G2007|ἐπιτίθημι|V-2ADI-2S|analyser|0.06	G2007|ἐπιτίθημι|V-2ADI-2S|analyser|0.06									
 26023020	Ezek.23.20	2	11	14	ἐπὶ	G1909	ἐπί	PREP	0.9965	unique	inf	a	one reading	ἐπί	1	G1909|ἐπί|PREP|nt-form|675										
 26023020	Ezek.23.20	3	15	19	τοὺς	G3588	ὁ	T-APM	0.9965	unique	inf	a	one reading	τούσ	1	G3588|ὁ|T-APM|nt-form|747										
-26023020	Ezek.23.20	4	20	29	Χαλδαίους	G5466	Χαλδαῖος	N-APM-L	0.9895	hebrew-nearby	20	d	name-like: no candidate	χαλδαίουσ	0					26023014#10 H3778 כַשְׂדִּ֔ים Chaldea	20.00	N-APM-L	tbesg			transliterates
+26023020	Ezek.23.20	4	20	29	Χαλδαίους	G5466	Χαλδαῖος	N-APM-L	0.9855	hebrew-nearby	20	d	name-like: no candidate	χαλδαίουσ	0					26023014#10 H3778 כַשְׂדִּ֔ים Chaldea	20.00	N-APM-L	tbesg			transliterates
 26023020	Ezek.23.20	5	31	33	ὧν	G3739	ὅς, ἥ	R-GPF	0.5960	model	2.867	b	several parses	ὧν	3	G3739|ὅς, ἥ|R-GPN|nt-form|44 ; G3739|ὅς, ἥ|R-GPM|nt-form|31 ; G3739|ὅς, ἥ|R-GPF|nt-form|5	G3739|ὅς, ἥ|R-GPM|nt-form|31									
 26023020	Ezek.23.20	6	34	36	ὡς	G5613	ὡς	PRT	0.9965	unique	inf	a	one reading	ὡσ	1	G5613|ὡς|PRT|nt-form|517										
 26023020	Ezek.23.20	7	37	41	ὄνων	G3688	ὄνος	N-GPF	0.7353	model	10.54	b	several parses	ὄνων	2	G3688|ὄνος|N-GPF|analyser|1 ; G3688|ὄνος|N-GPM|analyser|0.5	G3688|ὄνος|N-GPM|analyser|0.5									
@@ -15123,7 +15123,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 26027016	Ezek.27.16	9	62	65	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 26027016	Ezek.27.16	10	66	76	ποικίλματα	G8832	ποίκιλμα	N-NPN	0.5978	model	11.7	b	several parses	ποικίλματα	3	G8832|ποίκιλμα|N-APN|analyser|1 ; G8832|ποίκιλμα|N-NPN|analyser|1 ; G8832|ποίκιλμα|N-VPN|analyser|1	G8832|ποίκιλμα|N-APN|analyser|1									
 26027016	Ezek.27.16	11	77	79	ἐκ	G1537	ἐκ	PREP	0.9965	unique	inf	a	one reading	ἐκ	1	G1537|ἐκ|PREP|nt-form|697										
-26027016	Ezek.27.16	12	80	86	Θαρσὶς	H8659	Θαρσίς		0.9895	hebrew-nearby	9.94405	d	name-like: only common readings	θαρσίσ	0		H6539	G7642|θαρσείς|N-NSF|analyser|0.8|capitalised mid-sentence: a name or title ; G7642|θαρσείς|N-VSF|analyser|0.8|capitalised mid-sentence: a name or title		26027012#1 H8659H תַּרְשִׁ֥ישׁ Tarshish	14.72	N-G??-L	tahot			transliterates
+26027016	Ezek.27.16	12	80	86	Θαρσὶς	H8659	Θαρσίς		0.9855	hebrew-nearby	9.94405	d	name-like: only common readings	θαρσίσ	0		H6539	G7642|θαρσείς|N-NSF|analyser|0.8|capitalised mid-sentence: a name or title ; G7642|θαρσείς|N-VSF|analyser|0.8|capitalised mid-sentence: a name or title		26027012#1 H8659H תַּרְשִׁ֥ישׁ Tarshish	14.72	N-G??-L	tahot			transliterates
 26027016	Ezek.27.16	13	88	91	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 26027016	Ezek.27.16	14	92	97	Ῥαμὸθ							d	name-like: no candidate	ραμόθ	0									no matching Hebrew name; it may read a common Hebrew word of the verse as a name		
 26027016	Ezek.27.16	15	99	102	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
@@ -15248,7 +15248,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 26027023	Ezek.27.23	3	18	23	οὗτοι	G3778	οὗτος	D-NPM	0.9965	unique	inf	a	one reading	οὗτοι	1	G3778|οὗτος|D-NPM|nt-form|75										
 26027023	Ezek.27.23	4	24	31	ἔμποροί	G1713	ἔμπορος	N-NPM	0.9862	model	96.34	b	several parses	ἔμποροι	2	G1713|ἔμπορος|N-NPM|nt-form|4 ; G1713|ἔμπορος|N-VPM|nt-form+paradigm|0	G1713|ἔμπορος|N-VPM|nt-form+paradigm|0									
 26027023	Ezek.27.23	5	32	35	σου	G4771	σύ	P-2GS	0.9965	unique	inf	a	one reading	σου	1	G4771|σύ|P-2GS|nt-form|443										
-26027024	Ezek.27.24	0	0	6	Ἀσσοὺρ	H804	Ἀσσούρ		0.9895	hebrew-nearby	10.8997	d	name-like: no candidate	ἀσσούρ	0					26027023#6 H0804G אַשּׁ֖וּר Assyria	10.90	N-???-L	tahot			transliterates
+26027024	Ezek.27.24	0	0	6	Ἀσσοὺρ	H804	Ἀσσούρ		0.9855	hebrew-nearby	10.8997	d	name-like: no candidate	ἀσσούρ	0					26027023#6 H0804G אַשּׁ֖וּר Assyria	10.90	N-???-L	tahot			transliterates
 26027024	Ezek.27.24	1	7	10	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 26027024	Ezek.27.24	2	11	17	Χαρμὰν							d	name-like: no candidate	χαρμάν	0									no Hebrew name in the verse		
 26027024	Ezek.27.24	3	18	25	ἔμποροί	G1713	ἔμπορος	N-NPM	0.9637	model	54.35	b	several parses	ἔμποροι	2	G1713|ἔμπορος|N-NPM|nt-form|4 ; G1713|ἔμπορος|N-VPM|nt-form+paradigm|0	G1713|ἔμπορος|N-VPM|nt-form+paradigm|0									
@@ -16633,7 +16633,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 26030004	Ezek.30.4	18	128	130	τὰ	G3588	ὁ	T-APN	0.8828	model	65.03	b	several parses	τά	3	G3588|ὁ|T-APN|nt-form|637 ; G3588|ὁ|T-NPN|nt-form|230 ; G3588|ὁ|T-VPN|nt-form|3	G3588|ὁ|T-NPN|nt-form|230									
 26030004	Ezek.30.4	19	131	138	θεμέλια	G2310	θεμέλιος	N-APN	0.8828	model	65.03	b	several parses	θεμέλια	3	G2310|θεμέλιος|N-APN|nt-form|1 ; G2310|θεμέλιος|N-NPN|nt-form+paradigm|0 ; G2310|θεμέλιος|N-VPN|nt-form+paradigm|0	G2310|θεμέλιος|N-NPN|nt-form+paradigm|0									
 26030004	Ezek.30.4	20	139	144	αὐτῆς	G846	αὐτός	P-GSF	0.9965	unique	inf	a	one reading	αὐτῆσ	1	G846|αὐτός|P-GSF|nt-form|176										
-26030005	Ezek.30.5	0	0	6	Πέρσαι	H6539	Περσῶν		0.9395	hebrew-consistency	0	e	no candidate	πέρσαι	0					26027010#1 H6539 פָּרַ֨ס Persia	6.72	N-NPM-L	tahot			transliterates
+26030005	Ezek.30.5	0	0	6	Πέρσαι	H6539	Περσῶν		0.9355	hebrew-consistency	0	e	no candidate	πέρσαι	0					26027010#1 H6539 פָּרַ֨ס Persia	6.72	N-NPM-L	tahot			transliterates
 26030005	Ezek.30.5	1	8	11	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 26030005	Ezek.30.5	2	12	18	Κρῆτες	G2912	Κρής	N-NPM-LG	0.9940	model	156.6	b	several parses	κρῆτεσ	2	G2912|Κρής|N-NPM-LG|nt-form|2 ; G2912|Κρής|N-VPM-LG|nt-form+paradigm|0	G2912|Κρής|N-VPM-LG|nt-form+paradigm|0									
 26030005	Ezek.30.5	3	20	23	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
@@ -21618,7 +21618,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 26038004	Ezek.38.4	3	13	15	σὲ	G4771	σύ	P-2AS	0.9965	unique	inf	a	one reading	σέ	1	G4771|σύ|P-2AS|nt-form|39										
 26038004	Ezek.38.4	4	16	23	ἄρχοντα	G758	ἄρχων	N-ASM	0.9965	unique	inf	a	one reading	ἄρχοντα	1	G758|ἄρχων|N-ASM|nt-form|6										
 26038004	Ezek.38.4	5	24	27	Ῥὼς							d	name-like: no candidate	ρώσ	0									no Hebrew name in the verse		
-26038004	Ezek.38.4	6	28	33	Μεσὸχ	H4902	Μεσόχ		0.9895	hebrew-nearby	11.9009	d	name-like: no candidate	μεσόχ	0					26038003#11 H4902H מֶ֥שֶׁךְ Meshech	11.90	N-???-L	tahot			transliterates
+26038004	Ezek.38.4	6	28	33	Μεσὸχ	H4902	Μεσόχ		0.9855	hebrew-nearby	11.9009	d	name-like: no candidate	μεσόχ	0					26038003#11 H4902H מֶ֥שֶׁךְ Meshech	11.90	N-???-L	tahot			transliterates
 26038004	Ezek.38.4	7	35	38	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 26038004	Ezek.38.4	8	39	44	Θοβὲλ							d	name-like: no candidate	θοβέλ	0									no Hebrew name in the verse; it may read a common Hebrew word of the verse as a name		
 26038004	Ezek.38.4	9	46	49	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
@@ -24978,7 +24978,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 26042013	Ezek.42.13	30	167	169	οἱ	G3588	ὁ	T-NPM	0.9982	model	223.8	b	several parses	οἱ	2	G3588|ὁ|T-NPM|nt-form|1123 ; G3588|ὁ|T-VPM|nt-form|35	G3588|ὁ|T-VPM|nt-form|35									
 26042013	Ezek.42.13	31	170	176	ἱερεῖς	G2409	ἱερεύς	N-NPM	0.8828	model	57.48	b	several parses	ἱερεῖσ	3	G2409|ἱερεύς|N-NPM|nt-form|6 ; G2409|ἱερεύς|N-APM|nt-form|5 ; G2409|ἱερεύς|N-VPM|nt-form+paradigm|0	G2409|ἱερεύς|N-APM|nt-form|5									
 26042013	Ezek.42.13	32	177	181	υἱοὶ	G5207	υἱός	N-NPM	0.9862	model	104	b	several parses	υἱοί	2	G5207|υἱός|N-NPM|nt-form|32 ; G5207|υἱός|N-VPM|nt-form|1	G5207|υἱός|N-VPM|nt-form|1									
-26042013	Ezek.42.13	33	182	189	Σαδδοὺκ	H6659	Σαδδούκ		0.9895	hebrew-nearby	15.1564	d	name-like: no candidate	σαδδούκ	0					26043019#8 H6659G צָד֜וֹק Zadok	15.16	N-?SM-P	tahot			transliterates
+26042013	Ezek.42.13	33	182	189	Σαδδοὺκ	H6659	Σαδδούκ		0.9855	hebrew-nearby	15.1564	d	name-like: no candidate	σαδδούκ	0					26043019#8 H6659G צָד֜וֹק Zadok	15.16	N-?SM-P	tahot			transliterates
 26042013	Ezek.42.13	34	191	193	οἱ	G3588	ὁ	T-NPM	0.9862	model	118.3	b	several parses	οἱ	2	G3588|ὁ|T-NPM|nt-form|1123 ; G3588|ὁ|T-VPM|nt-form|35	G3588|ὁ|T-VPM|nt-form|35									
 26042013	Ezek.42.13	35	194	204	ἐγγίζοντες	G1448	ἐγγίζω	V-PAP-NPM	0.9982	model	171.1	b	several parses	ἐγγίζοντεσ	2	G1448|ἐγγίζω|V-PAP-NPM|nt-form|1 ; G1448|ἐγγίζω|V-PAP-VPM|nt-form+paradigm|0	G1448|ἐγγίζω|V-PAP-VPM|nt-form+paradigm|0									
 26042013	Ezek.42.13	36	205	209	πρὸς	G4314	πρός	PREP	0.9965	unique	inf	a	one reading	πρόσ	1	G4314|πρός|PREP|nt-form|734										

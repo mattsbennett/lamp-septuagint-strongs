@@ -6,6 +6,7 @@ red letter, divine names, added words, footnotes, section headings, etc.
 """
 
 import argparse
+import hashlib
 import json
 import re
 import sys
@@ -419,7 +420,37 @@ def parse_config(config_text: str) -> dict:
 DROP_STRONGS = {"ASV"}
 
 
-def get_translation_meta(config: dict, module_id: str) -> dict:
+# When Lamp's KJV was last converted for release, which its notice states.
+KJV_CONVERTED_ON = "2026-12-22"
+KJV_GRANT = "grants a general public license to use this text for any purpose"
+
+
+def kjv_notice(config: dict, source_sha256: str) -> str:
+    """CrossWire's notice, its licence label, the source and Lamp's conversion
+    record, as the KJV's `meta.copyright`: the module is offered as a file on
+    its own, so they travel inside it. Both apps show it under Copyright.
+
+    Stops on a module whose version or terms are not the ones the notice (and
+    CONTENT_RIGHTS.json) states, or without the source archive's SHA-256."""
+    if not re.fullmatch("[0-9a-f]{64}", source_sha256):
+        raise ValueError(f"The KJV's notice needs its source archive's SHA-256, not {source_sha256!r}")
+    if config.get("Version") != "3.1" or config.get("DistributionLicense") != "GPL" \
+            or KJV_GRANT not in config.get("About", "") or not config.get("TextSource"):
+        raise ValueError("This KJV module's version or terms are not CrossWire v3.1's; "
+                         "review its notice and its record in CONTENT_RIGHTS.json")
+    return (
+        "Any copyright in CrossWire's digital work is held by CrossWire Bible Society, © 2003-2023. "
+        "CrossWire offers the KJV2003 Project text freely for any purpose and "
+        f"{KJV_GRANT}. CrossWire's module also states DistributionLicense=GPL.\n\n"
+        f"Source: CrossWire's SWORD module KJV, version {config['Version']}. "
+        f"https://wiki.crosswire.org/CrossWire_KJV and {config['TextSource']}\n\n"
+        f"Changed by Lamp Bible on {KJV_CONVERTED_ON}: converted from the SWORD module "
+        f"(KJV.zip, SHA-256 {source_sha256}) to a Lamp module by sword_to_translation_schema.py. "
+        "This changes the file format and how the annotations are stored, not the intended wording."
+    )
+
+
+def get_translation_meta(config: dict, module_id: str, source_sha256: str) -> dict:
     """Build translation metadata from SWORD config."""
     # Map known translations to their philosophy
     philosophy_map = {
@@ -453,12 +484,13 @@ def get_translation_meta(config: dict, module_id: str) -> dict:
         "paragraphs": "NoParagraphs" not in config.get("Feature", "")
     }
 
-    # A module whose source has Strong's keeps the "s" on its id, since the
-    # apps key what people save by it, even where the tags are dropped. The
-    # name and abbreviation people see have no suffix: features.strongs says
-    # whether the module has the tags.
+    # The id is the SWORD module's name; features.strongs says whether the
+    # module has the tags. Until 2026-11-17 a module whose source had Strong's
+    # carried an "s" on its id (KJVs, ASVs); lamp-bible-core's
+    # LampTranslationID still reads those ids, and the apps key what people
+    # saved by them.
     display_name = name_map.get(module_id, config.get("Description", module_id))
-    trans_id = f"{module_id}s" if has_strongs else module_id
+    trans_id = module_id
     if module_id in DROP_STRONGS:
         features["strongs"] = False
 
@@ -482,6 +514,8 @@ def get_translation_meta(config: dict, module_id: str) -> dict:
         meta["license"] = config.get("DistributionLicense")
     if config.get("Copyright"):
         meta["copyright"] = config.get("Copyright")
+    if module_id == "KJV":
+        meta["copyright"] = kjv_notice(config, source_sha256)
 
     return meta
 
@@ -525,7 +559,9 @@ def convert_module(source_file: str, module_id: str, output_file: str):
         else:
             config = {}
 
-    meta = get_translation_meta(config, module_id)
+    with open(source_file, 'rb') as f:
+        source_sha256 = hashlib.sha256(f.read()).hexdigest()
+    meta = get_translation_meta(config, module_id, source_sha256)
 
     # Get book structure
     structure = bible.get_structure()

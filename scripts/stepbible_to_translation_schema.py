@@ -31,6 +31,15 @@ Two editorial decisions, because the amalgamated files hold more than one text:
 The variants are in the source for anyone who wants them. This module is a
 reading text with its morphology, and says so in its description.
 
+Each word also carries its English in the verse (`gloss`, from the datasets'
+translation column; the Greek's is based on the Berean Study Bible) and, where
+STEPBible letters its number, the lettered key (`subKey`, `H1254A`, `G2424I`)
+beside the plain `strongs` every lexicon is keyed by. The letter tells one
+sub-meaning or one person of a name from another, so a lexicon can open the
+right entry. STEPBible's sub-meaning labels are not carried: some are doctrinal
+judgements (κύριος labelled "God" where Jesus is addressed), and the key needs
+none.
+
 Usage:
     python stepbible_to_translation_schema.py --source-dir ../sources/stepbible \
         --output-dir ../outputs
@@ -159,6 +168,86 @@ def ketiv_note(columns: list[str], read: bool) -> str | None:
     return f"{label}: {written}" + (f", “{gloss}”" if gloss else "")
 
 
+def raw_keys(field: str) -> list[str]:
+    """The dStrongs a word's field names that `strongs_keys` offers, as written."""
+    stems = re.findall(r"\{([HG][0-9]+[A-Za-z]?)\}", field)
+    if stems:
+        return stems
+    return [key for key in re.findall(r"[HG][0-9]+[A-Za-z]?", field) if not re.match(r"H9\d{3}", key)]
+
+
+def sub_keys(field: str) -> list[str] | None:
+    """Each key with its sub-meaning letter, `H7225G` or `G2424I`, unpadded and the
+    letter as written (`H2148z` and `H2148Z` are two people), aligned with
+    `strongs_keys`; None when none has a letter. STEPBible's
+    letter names a sub-meaning or one person of a name (TinyURL.com/DisambiguatedStrongs);
+    `strongs` stays the plain number every lexicon is keyed by."""
+    raw = raw_keys(field)
+    if not any(re.search(r"[A-Za-z]$", key) for key in raw):
+        return None
+    out = []
+    for key in raw:
+        match = re.fullmatch(r"([HG])0*([0-9]+)([A-Za-z]?)", key)
+        out.append(match.group(1) + match.group(2) + match.group(3))
+    return out
+
+
+def word_gloss(translation: str, grammar: str = "") -> str | None:
+    """The word's English in this verse, from the dataset's translation column:
+    `of [the] genealogy` -> `of the genealogy`, `<obj.>` -> None.
+
+    Not the gloss: a verse marker where English numbers a verse differently
+    (`{14.24} To Him`, `[11] Cretans`, `(39) in`, `(8b) all`), the Hebrew interrogative
+    mark `¿`, and an unmatched angle bracket (`and the> bushes`).
+
+    The Hebrew's slashes mirror its morphemes, so a pronoun suffix comes last:
+    `to/ husband/ her`. Where the grammar column says the suffix hangs on a noun,
+    a participle, or a descriptive or ordinal adjective, it is that word's
+    possessive and opens its phrase, past any implied word the phrase starts
+    with: `to her husband`, `in/ own image/ his` -> `in his own image`,
+    `[was] name/ its` -> `was its name`. It opens the whole phrase even where
+    the English is a chain, as the suffix belongs to the one Hebrew word:
+    `cry of distress/ their` -> `their cry of distress`, and `[the] place of
+    head/ his` -> `his place of head`, the implied article dropped. A
+    construct's trailing `of` goes with it, `blood of/ your` -> `your blood`.
+    An infinitive takes a possessive the same way, `of/ going out/ their` ->
+    `of their going out`. A finite verb whose English carries its object noun
+    takes it before that noun, `you will break neck/ its` -> `you will break
+    its neck`. `her` after a verb, a preposition, the object marker or a
+    cardinal (`behind/ her`) is the object and stays.
+
+    Left as written: about fifteen suffixes after a preposition or particle
+    whose English is a phrase (`for own sake/ my`, `like/ his`); they read
+    plainly, and placing them needs more than the grammar column says.
+    """
+    # A suppressed span can hold a slash (`<from/before>`): dropped whole, the
+    # slash kept so the parts still line up with the grammar's morphemes.
+    translation = re.sub(r"<[^<>]*>", lambda span: "/" * span.group(0).count("/"), translation)
+    translation = re.sub(r"[\[({][\d.]+[a-z]?[\])}]", "", translation).replace("¿", "")
+    parts = translation.split("/")
+    morphemes = grammar.split("/") if grammar else []
+    if morphemes:
+        morphemes[0] = morphemes[0][1:]  # the language letter, `H`
+    if len(morphemes) == len(parts):
+        for index in range(1, len(parts)):
+            word, before = parts[index].strip(), morphemes[index - 1]
+            if not (morphemes[index].startswith("Sp") and word in POSSESSIVES and parts[index - 1].strip()):
+                continue
+            if word != "her" and re.match(r"V.[pqwiv]", before) and " " in parts[index - 1].strip():
+                verb, _, noun = parts[index - 1].strip().rpartition(" ")
+                parts[index - 1], parts[index] = f"{verb} {word} {noun}", ""
+            elif re.match(r"N|A[ao]|V.[rs]", before) or (word != "her" and re.match(r"V.c", before)):
+                implied, phrase = re.match(r"\s*((?:\[[^\]]*\]\s*)*)(.*)", parts[index - 1]).groups()
+                phrase = re.sub(r"\s+of\s*$", "", phrase)
+                implied = "" if re.fullmatch(r"\[(the|a|an)\]\s*", implied) else implied
+                parts[index - 1] = f"{implied}{parts[index].strip()} {phrase}"
+                parts[index] = ""
+    words = [re.sub(r"\s+", " ", re.sub(r"[<>\[\]]", "", part)).strip() for part in parts]
+    gloss = " ".join(word for word in words if word)
+    gloss = re.sub(r"[\s.,;:!?·]+$", "", gloss)
+    return gloss or None
+
+
 def strongs_keys(field: str) -> list[str]:
     """The Strong's keys a word's dStrongs field names, stems first.
 
@@ -169,14 +258,7 @@ def strongs_keys(field: str) -> list[str]:
     dropped here survives in the morphology, which keeps the whole segmented
     tag.
     """
-    stems = re.findall(r"\{([HG][0-9]+[A-Za-z]?)\}", field)
-    if stems:
-        return [normalize_strongs(key) for key in stems]
-    plain = [
-        key for key in re.findall(r"[HG][0-9]+[A-Za-z]?", field)
-        if not re.match(r"H9\d{3}", key)
-    ]
-    return [normalize_strongs(key) for key in plain]
+    return [normalize_strongs(key) for key in raw_keys(field)]
 
 
 def lemma_from(expanded: str, dictionary_form: str) -> str | None:
@@ -224,7 +306,7 @@ def clean_hebrew(word: str) -> tuple[str, str]:
 
 def read_words(path: Path, greek: bool):
     """Yields (osis, chapter, verse, text, marks, strongs, morphology, lemma,
-    note) per word. A word whose text is empty is a footnote alone: a Ketiv
+    note, gloss, sub-meaning keys) per word. A word whose text is empty is a footnote alone: a Ketiv
     the Qere does not read."""
     restored = None
     with io.open(path, encoding="utf-8-sig") as handle:
@@ -243,12 +325,14 @@ def read_words(path: Path, greek: bool):
                 text, marks = clean_greek(columns[1]), ""
                 strongs_field, grammar = split_strongs_grammar(columns[3])
                 lemma = lemma_from("", columns[4] if len(columns) > 4 else "")
+                gloss = word_gloss(columns[2])
             else:
                 if not hebrew_is_text(word_type):
                     continue
                 text, marks = clean_hebrew(columns[1])
                 strongs_field, grammar = columns[4], columns[5]
                 lemma = lemma_from(columns[11] if len(columns) > 11 else "", "")
+                gloss = word_gloss(columns[3], columns[5])
                 kind = word_type[:1].upper()
                 if kind == "Q":
                     note = ketiv_note(columns, read=bool(text))
@@ -262,6 +346,7 @@ def read_words(path: Path, greek: bool):
             yield (
                 osis(code), chapter, verse, text, marks,
                 strongs_keys(strongs_field), grammar.strip() or None, lemma, note,
+                gloss, sub_keys(strongs_field),
             )
 
 
@@ -297,7 +382,7 @@ def build(paths: list[Path], greek: bool, wanted: set[str] | None):
     books: dict[str, dict] = {}
     words = footnotes = 0
     for path in paths:
-        for code, chapter, verse, text, marks, keys, grammar, lemma, note in read_words(path, greek):
+        for code, chapter, verse, text, marks, keys, grammar, lemma, note, gloss, subs in read_words(path, greek):
             if wanted and code not in wanted:
                 continue
             book = books.setdefault(code, {})
@@ -325,6 +410,10 @@ def build(paths: list[Path], greek: bool, wanted: set[str] | None):
                 data["morphology"] = grammar
             if lemma:
                 data["lemma"] = lemma
+            if gloss:
+                data["gloss"] = gloss
+            if subs:  # read from the same keys as `strongs`, so aligned with it
+                data["subKey"] = ",".join(subs)
             if not data:
                 continue
             first, last, word = word_span(text, start)
@@ -383,7 +472,7 @@ EDITIONS = {
         "textDirection": "rtl",
         "description": (
             "The Hebrew text of the Leningrad Codex with per-word Strong's numbers, "
-            "dictionary forms and morphology, from STEPBible's Translators Amalgamated "
+            "dictionary forms, morphology and English glosses, from STEPBible's Translators Amalgamated "
             "Hebrew Old Testament. It reads the scribes' corrections (Qere), with the "
             "written text they replace (Ketiv) in footnotes, and supplies Joshua 21:36–37 "
             "and Nehemiah 7:68's last words from their parallels. Other variants are in "
@@ -401,7 +490,7 @@ EDITIONS = {
         "textDirection": "ltr",
         "description": (
             "The Greek text of the Nestlé-Aland editions with per-word Strong's numbers, "
-            "dictionary forms and morphology, from STEPBible's Translators Amalgamated "
+            "dictionary forms, morphology and English glosses, from STEPBible's Translators Amalgamated "
             "Greek New Testament. Words read only by the Textus Receptus or by other "
             "editions are in the source dataset rather than in this reading text."
         ),

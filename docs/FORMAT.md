@@ -78,6 +78,7 @@ checksum is in the manifest.
 
 ## `data/source/`
 
-`LXX.json` is Brenton's Greek text, the build's input: books, chapters and verses with their text.
+`LXX.json` is Brenton's Greek text, the build's input: books, chapters and verses with their text,
+and the titles of 87 psalms as headings.
 `versemap_lxx_to_english.json` maps each Septuagint `BBCCCVVV` reference to the English reference
 it corresponds to, or `null` where there is none.

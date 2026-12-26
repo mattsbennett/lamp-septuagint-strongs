@@ -2280,7 +2280,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 27003024	Dan.3.24	12	76	82	Κύριον	G2962	κύριος	N-ASM-T	0.9965	unique	inf	a	one reading	κύριον	1	G2962|κύριος|N-ASM-T|nt-form|64		G2962|κύριος|N-ASM|nt-form|4|capitalised mid-sentence: a name or title								
 27003025	Dan.3.25	0	0	3	Καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 27003025	Dan.3.25	1	4	10	συστὰς	G4921	συνίστημι, συνιστάω	V-2AAP-NSM	0.9208	model	22.72	b	several parses	συστάσ	2	G4921|συνίστημι, συνιστάω|V-2AAP-NSM|analyser|1 ; G4921|συνίστημι, συνιστάω|V-AAP-NSM|analyser|0.0534	G4921|συνίστημι, συνιστάω|V-AAP-NSM|analyser|0.0534									
-27003025	Dan.3.25	2	11	18	Ἀζαρίας	H5838	Ἀζαρίας		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἀζαρίασ	0					11004002#5 H5838G עֲזַרְיָ֥הוּ Azariah	13.54	N-NSM-P	tahot			transliterates
+27003025	Dan.3.25	2	11	18	Ἀζαρίας	H5838	Ἀζαρίας		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἀζαρίασ	0					11004002#5 H5838G עֲזַרְיָ֥הוּ Azariah	13.54	N-NSM-P	tahot			transliterates
 27003025	Dan.3.25	3	19	29	προσηύξατο	G4336	προσεύχομαι	V-ADI-3S	0.9965	unique	inf	a	one reading	προσηύξατο	1	G4336|προσεύχομαι|V-ADI-3S|nt-form|7										
 27003025	Dan.3.25	4	30	35	οὕτως	G3779	οὕτω, οὕτως	ADV	0.9965	unique	inf	a	one reading	οὕτωσ	1	G3779|οὕτω, οὕτως|ADV|nt-form|211										
 27003025	Dan.3.25	5	37	40	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
@@ -2726,7 +2726,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 27003049	Dan.3.49	6	34	38	τοῖς	G3588	ὁ	T-DPM	0.7052	model	8.982	b	several parses	τοῖσ	2	G3588|ὁ|T-DPM|nt-form|472 ; G3588|ὁ|T-DPN|nt-form|167	G3588|ὁ|T-DPN|nt-form|167									
 27003049	Dan.3.49	7	39	43	περὶ	G4012	περί	PREP	0.9965	unique	inf	a	one reading	περί	1	G4012|περί|PREP|nt-form|336										
 27003049	Dan.3.49	8	44	47	τὸν	G3588	ὁ	T-ASM	0.9780	model	71.16	b	several parses	τόν	2	G3588|ὁ|T-ASM|nt-form|1638 ; G3588|ὁ|T-DSF|nt-form|1	G3588|ὁ|T-DSF|nt-form|1									
-27003049	Dan.3.49	9	48	55	Αζαρίαν	H5839	Ἀζαρίας		0.9895	hebrew-nearby	13.304	d	name-like: no candidate	αζαρίαν	0					27002017#7 H5839 עֲזַרְיָ֛ה Azariah	13.30	N-ASM-P	tahot			transliterates
+27003049	Dan.3.49	9	48	55	Αζαρίαν	H5839	Ἀζαρίας		0.9855	hebrew-nearby	13.304	d	name-like: no candidate	αζαρίαν	0					27002017#7 H5839 עֲזַרְיָ֛ה Azariah	13.30	N-ASM-P	tahot			transliterates
 27003049	Dan.3.49	10	56	59	εἰς	G1519	εἰς	PREP	0.9965	unique	inf	a	one reading	εἰσ	1	G1519|εἰς|PREP|nt-form|1802										
 27003049	Dan.3.49	11	60	63	τὴν	G3588	ὁ	T-ASF	0.9965	unique	inf	a	one reading	τήν	1	G3588|ὁ|T-ASF|nt-form|1579										
 27003049	Dan.3.49	12	64	71	κάμινον	G2575	κάμινος	N-ASF	0.9965	unique	inf	a	one reading	κάμινον	1	G2575|κάμινος|N-ASF|nt-form|2										
@@ -3263,8 +3263,8 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 27003087	Dan.3.87	14	89	95	αἰῶνας	G165	αἰών	N-APM	0.9965	unique	inf	a	one reading	αἰῶνασ	1	G165|αἰών|N-APM|nt-form|31										
 27003088	Dan.3.88	0	0	9	Εὐλογεῖτε	G2127	εὐλογέω	V-PAM-2P	0.9637	model	44.85	b	several parses	εὐλογεῖτε	2	G2127|εὐλογέω|V-PAM-2P|nt-form|4 ; G2127|εὐλογέω|V-PAI-2P|nt-form+paradigm|0	G2127|εὐλογέω|V-PAI-2P|nt-form+paradigm|0									
 27003088	Dan.3.88	1	10	16	Ἀνανία	G367	Ἀνανίας	N-VSM-P	0.4500	tolerant	inf	u	tolerant match only	ἀνανία	1	G367|Ἀνανίας|N-VSM-P|nt-tolerant|2				27002017#5 H2608B חֲנַנְיָה Hananiah	13.44			the Hebrew suggests H2608 Hananiah; TBESG gives the tolerant match no Hebrew name to contradict, so it is kept; parse: the NT form's; the case is not known, so its confidence is capped		
-27003088	Dan.3.88	2	18	24	Ἀζαρία	H5839	Ἀζαρίας		0.9895	hebrew-nearby	15.1615	d	name-like: no candidate	ἀζαρία	0					27002017#7 H5839 עֲזַרְיָ֛ה Azariah	15.16	N-DSM-P	tahot			transliterates
-27003088	Dan.3.88	3	26	32	Μισαὴλ	H4333	Μισαήλ		0.9895	hebrew-nearby	15.5355	d	name-like: no candidate	μισαήλ	0					27002017#6 H4333 מִֽישָׁאֵ֧ל Mishael	15.54	N-?SM-P	tahot			transliterates
+27003088	Dan.3.88	2	18	24	Ἀζαρία	H5839	Ἀζαρίας		0.9855	hebrew-nearby	15.1615	d	name-like: no candidate	ἀζαρία	0					27002017#7 H5839 עֲזַרְיָ֛ה Azariah	15.16	N-DSM-P	tahot			transliterates
+27003088	Dan.3.88	3	26	32	Μισαὴλ	H4333	Μισαήλ		0.9855	hebrew-nearby	15.5355	d	name-like: no candidate	μισαήλ	0					27002017#6 H4333 מִֽישָׁאֵ֧ל Mishael	15.54	N-?SM-P	tahot			transliterates
 27003088	Dan.3.88	4	33	36	τὸν	G3588	ὁ	T-ASM	0.9982	model	185.1	b	several parses	τόν	2	G3588|ὁ|T-ASM|nt-form|1638 ; G3588|ὁ|T-DSF|nt-form|1	G3588|ὁ|T-DSF|nt-form|1									
 27003088	Dan.3.88	5	37	43	Κύριον	G2962	κύριος	N-ASM-T	0.9965	unique	inf	a	one reading	κύριον	1	G2962|κύριος|N-ASM-T|nt-form|64		G2962|κύριος|N-ASM|nt-form|4|capitalised mid-sentence: a name or title								
 27003088	Dan.3.88	6	45	52	ὑμνεῖτε	G5214	ὑμνέω	V-PAM-2P	0.8343	model	26.25	b	several parses	ὑμνεῖτε	3	G5214|ὑμνέω|V-IAI-2P|analyser|1 ; G5214|ὑμνέω|V-PAI-2P|analyser|1 ; G5214|ὑμνέω|V-PAM-2P|analyser|1	G5214|ὑμνέω|V-PAI-2P|analyser|1									
@@ -4010,7 +4010,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 27004018	Dan.4.18	8	46	54	βασιλεὺς	G935	βασιλεύς	N-NSM	0.9965	unique	inf	a	one reading	βασιλεύσ	1	G935|βασιλεύς|N-NSM|nt-form|21		G935|βασιλεύς|N-NSM-T|nt-form|27|lower case: not a title ; G935|βασιλεύς|N-VSM-T|nt-form|1|lower case: not a title								
 27004018	Dan.4.18	9	56	59	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 27004018	Dan.4.18	10	60	62	σύ	G4771	σύ	P-2NS	0.9965	unique	inf	a	one reading	σύ	1	G4771|σύ|P-2NS|nt-form|178										
-27004018	Dan.4.18	11	63	71	Βαλτάσαρ	H1096	Βαλτάσαρ		0.9895	hebrew-nearby	14.569	d	name-like: no candidate	βαλτάσαρ	0					27004019#5 H1096 בֵּלְטְשַׁאצַּ֗ר Belteshazzar	14.57	N-?SM-P	tahot			transliterates
+27004018	Dan.4.18	11	63	71	Βαλτάσαρ	H1096	Βαλτάσαρ		0.9855	hebrew-nearby	14.569	d	name-like: no candidate	βαλτάσαρ	0					27004019#5 H1096 בֵּלְטְשַׁאצַּ֗ר Belteshazzar	14.57	N-?SM-P	tahot			transliterates
 27004018	Dan.4.18	12	72	74	τὸ	G3588	ὁ	T-ASN	0.9941	model	188.3	b	several parses	τό	3	G3588|ὁ|T-ASN|nt-form|1135 ; G3588|ὁ|T-NSN|nt-form|614 ; G3588|ὁ|T-VSN|nt-form|6	G3588|ὁ|T-NSN|nt-form|614									
 27004018	Dan.4.18	13	75	83	σύγκριμα	G9240	σύγκριμα	N-ASN	0.9503	model	174.9	b	several parses	σύγκριμα	3	G9240|σύγκριμα|N-ASN|analyser|1 ; G9240|σύγκριμα|N-NSN|analyser|1 ; G9240|σύγκριμα|N-VSN|analyser|1	G9240|σύγκριμα|N-NSN|analyser|1									
 27004018	Dan.4.18	14	84	89	εἰπὸν	G2036	ἔπω, ἐρῶ, εἶπον	V-2AAM-2S	0.9965	unique	inf	a	one reading	εἰπόν	1	G2036|ἔπω, ἐρῶ, εἶπον|V-2AAM-2S|nt-form|4										

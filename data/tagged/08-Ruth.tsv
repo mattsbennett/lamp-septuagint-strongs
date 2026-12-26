@@ -420,7 +420,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 8001017	Ruth.1.17	21	135	138	σοῦ	G4771	σύ	P-2GS	0.9965	unique	inf	a	one reading	σοῦ	1	G4771|σύ|P-2GS|nt-form|60										
 8001018	Ruth.1.18	0	0	6	Ἰδοῦσα	G1492	εἴδω	V-2AAP-NSF	0.9965	unique	inf	a	one reading	ἰδοῦσα	1	G1492|εἴδω|V-2AAP-NSF|nt-form|7										
 8001018	Ruth.1.18	1	7	9	δὲ	G1161	δέ	CONJ	0.9965	unique	inf	a	one reading	δέ	1	G1161|δέ|CONJ|nt-form|2920										
-8001018	Ruth.1.18	2	10	16	Νωεμὶν	H5281	Νωεμίν		0.9395	hebrew-consistency	0	d	name-like: no candidate	νωεμίν	0					8001002#6 H5281 נָעֳמִ֜י Naomi	9.72	N-?SF-P	tahot			transliterates
+8001018	Ruth.1.18	2	10	16	Νωεμὶν	H5281	Νωεμίν		0.9355	hebrew-consistency	0	d	name-like: no candidate	νωεμίν	0					8001002#6 H5281 נָעֳמִ֜י Naomi	9.72	N-?SF-P	tahot			transliterates
 8001018	Ruth.1.18	3	17	20	ὅτι	G3754	ὅτι	CONJ	0.9965	unique	inf	a	one reading	ὅτι	1	G3754|ὅτι|CONJ|nt-form|1331										
 8001018	Ruth.1.18	4	21	32	κραταιοῦται	G2901	κραταιόω	V-PPI-3S	0.9441	model	31.02	b	several parses	κραταιοῦται	2	G2901|κραταιόω|V-PPI-3S|analyser|1 ; G2901|κραταιόω|V-PMI-3S|analyser|0.075	G2901|κραταιόω|V-PMI-3S|analyser|0.075									
 8001018	Ruth.1.18	5	33	37	αὐτὴ	G846	αὐτός	P-NSF	0.9965	unique	inf	a	one reading	αὐτή	1	G846|αὐτός|P-NSF|nt-form|11										

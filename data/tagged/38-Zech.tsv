@@ -3569,7 +3569,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 38011011	Zech.11.11	6	41	44	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 38011011	Zech.11.11	7	45	54	γνώσονται	G1097	γινώσκω	V-FDI-3P	0.9965	unique	inf	a	one reading	γνώσονται	1	G1097|γινώσκω|V-FDI-3P|nt-form|3										
 38011011	Zech.11.11	8	55	57	οἱ	G3588	ὁ	T-NPM	0.9899	model	122.5	b	several parses	οἱ	2	G3588|ὁ|T-NPM|nt-form|1123 ; G3588|ὁ|T-VPM|nt-form|35	G3588|ὁ|T-VPM|nt-form|35									
-38011011	Zech.11.11	9	58	67	Χαναναῖοι	H3669	Χαναναῖος		0.9395	hebrew-consistency	0	d	name-like: no candidate	χαναναῖοι	0					1012006#10 H3669A כְּנַעֲנִ֖י Canaanite	12.02	N-NPM-LG	tahot			transliterates
+38011011	Zech.11.11	9	58	67	Χαναναῖοι	H3669	Χαναναῖος		0.9355	hebrew-consistency	0	d	name-like: no candidate	χαναναῖοι	0					1012006#10 H3669A כְּנַעֲנִ֖י Canaanite	12.02	N-NPM-LG	tahot			transliterates
 38011011	Zech.11.11	10	68	70	τὰ	G3588	ὁ	T-APN	0.8828	model	52.27	b	several parses	τά	3	G3588|ὁ|T-APN|nt-form|637 ; G3588|ὁ|T-NPN|nt-form|230 ; G3588|ὁ|T-VPN|nt-form|3	G3588|ὁ|T-NPN|nt-form|230									
 38011011	Zech.11.11	11	71	78	πρόβατα	G4263	πρόβατον	N-APN	0.8828	model	52.27	b	several parses	πρόβατα	3	G4263|πρόβατον|N-APN|nt-form|15 ; G4263|πρόβατον|N-NPN|nt-form|12 ; G4263|πρόβατον|N-VPN|nt-form+paradigm|0	G4263|πρόβατον|N-NPN|nt-form|12									
 38011011	Zech.11.11	12	79	81	τὰ	G3588	ὁ	T-APN	0.9234	model	122.7	b	several parses	τά	3	G3588|ὁ|T-APN|nt-form|637 ; G3588|ὁ|T-NPN|nt-form|230 ; G3588|ὁ|T-VPN|nt-form|3	G3588|ὁ|T-NPN|nt-form|230									

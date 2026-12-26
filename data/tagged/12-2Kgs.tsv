@@ -66,7 +66,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 12001003	2Kgs.1.3	11	73	83	συνάντησιν	G4877	συνάντησις	N-ASF	0.9744	unique	inf	a	one reading	συνάντησιν	1	G4877|συνάντησις|N-ASF|analyser|1										
 12001003	2Kgs.1.3	12	84	87	τῶν	G3588	ὁ	T-GPM	0.8828	model	64.13	b	several parses	τῶν	3	G3588|ὁ|T-GPM|nt-form|848 ; G3588|ὁ|T-GPN|nt-form|264 ; G3588|ὁ|T-GPF|nt-form|147	G3588|ὁ|T-GPN|nt-form|264									
 12001003	2Kgs.1.3	13	88	95	ἀγγέλων	G32	ἄγγελος	N-GPM	0.9965	unique	inf	a	one reading	ἀγγέλων	1	G32|ἄγγελος|N-GPM|nt-form|31										
-12001003	2Kgs.1.3	14	96	103	Ὀχοζίου	H274	Ὀχοζίας		0.9395	hebrew-consistency	0	d	name-like: no candidate	ὀχοζίου	0					12001018#3 H0274G אֲחַזְיָ֖הוּ Ahaziah	9.53	N-GSM-P	tahot			transliterates
+12001003	2Kgs.1.3	14	96	103	Ὀχοζίου	H274	Ὀχοζίας		0.9355	hebrew-consistency	0	d	name-like: no candidate	ὀχοζίου	0					12001018#3 H0274G אֲחַזְיָ֖הוּ Ahaziah	9.53	N-GSM-P	tahot			transliterates
 12001003	2Kgs.1.3	15	104	112	βασιλέως	G935	βασιλεύς	N-GSM	0.9965	unique	inf	a	one reading	βασιλέωσ	1	G935|βασιλεύς|N-GSM|nt-form|8		G935|βασιλεύς|N-GSM-T|nt-form|1|lower case: not a title								
 12001003	2Kgs.1.3	16	113	122	Σαμαρείας	G4540	Σαμάρεια	N-GSF-L	0.9637	model	51.48	b	several parses	σαμαρείασ	2	G4540|Σαμάρεια|N-GSF-L|nt-form|8 ; G4540|Σαμάρεια|N-APF-L|nt-form+paradigm|0	G4540|Σαμάρεια|N-APF-L|nt-form+paradigm|0									
 12001003	2Kgs.1.3	17	124	127	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
@@ -790,7 +790,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 12002006	2Kgs.2.6	14	72	80	Ἰορδάνην	G2446	Ἰορδάνης	N-ASM-L	0.9965	unique	inf	a	one reading	ἰορδάνην	1	G2446|Ἰορδάνης|N-ASM-L|nt-form|2										
 12002006	2Kgs.2.6	15	82	85	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 12002006	2Kgs.2.6	16	86	91	εἶπεν	G2036	ἔπω, ἐρῶ, εἶπον	V-2AAI-3S	0.9965	unique	inf	a	one reading	εἶπεν	1	G2036|ἔπω, ἐρῶ, εἶπον|V-2AAI-3S|nt-form|626										
-12002006	2Kgs.2.6	17	92	99	Ἑλισαιὲ	H477	Ἑλισαιέ		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἑλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
+12002006	2Kgs.2.6	17	92	99	Ἑλισαιὲ	H477	Ἑλισαιέ		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἑλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
 12002006	2Kgs.2.6	18	101	103	ζῇ	G2198	ζάω	V-PAI-3S	0.9965	unique	inf	a	one reading	ζῇ	1	G2198|ζάω|V-PAI-3S|nt-form|13										
 12002006	2Kgs.2.6	19	104	110	Κύριος	G2962	κύριος	N-NSM-T	0.9940	model	158.4	b	several parses	κύριοσ	2	G2962|κύριος|N-NSM-T|nt-form|153 ; G2962|κύριος|N-VSM-T|nt-form|2	G2962|κύριος|N-VSM-T|nt-form|2	G2962|κύριος|N-NSM|nt-form|31|capitalised mid-sentence: a name or title								
 12002006	2Kgs.2.6	20	111	114	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
@@ -962,10 +962,10 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 12002013	2Kgs.2.13	5	29	30	ἣ	G3739	ὅς, ἥ	R-NSF	0.9735	model	43.92	c	several words	ἥ	2	G3588|ὁ|T-NSF|nt-form|5 ; G3739|ὅς, ἥ|R-NSF|nt-form|4	G3588|ὁ|T-NSF|nt-form|5									
 12002013	2Kgs.2.13	6	31	37	ἔπεσεν	G4098	πίπτω	V-2AAI-3S	0.9965	unique	inf	a	one reading	ἔπεσεν	1	G4098|πίπτω|V-2AAI-3S|nt-form|29										
 12002013	2Kgs.2.13	7	38	46	ἐπάνωθεν	G7366	ἐπάνωθεν	PREP	0.9305	unique	inf	a	one reading	ἐπάνωθεν	1	G7366|ἐπάνωθεν|PREP|tbesg|1										
-12002013	2Kgs.2.13	8	47	54	Ἑλισαιέ	H477	Ἑλισαιέ		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἑλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
+12002013	2Kgs.2.13	8	47	54	Ἑλισαιέ	H477	Ἑλισαιέ		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἑλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
 12002013	2Kgs.2.13	9	56	59	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 12002013	2Kgs.2.13	10	60	70	ἐπέστρεψεν	G1994	ἐπιστρέφω	V-2AAI-3S	0.9965	unique	inf	a	one reading	ἐπέστρεψεν	1	G1994|ἐπιστρέφω|V-2AAI-3S|nt-form|2										
-12002013	2Kgs.2.13	11	71	78	Ἑλισαιὲ	H477	Ἑλισαιέ		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἑλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
+12002013	2Kgs.2.13	11	71	78	Ἑλισαιὲ	H477	Ἑλισαιέ		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἑλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
 12002013	2Kgs.2.13	12	80	83	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 12002013	2Kgs.2.13	13	84	88	ἔστη	G2476	ἵστημι	V-2AAI-3S	0.9965	unique	inf	a	one reading	ἔστη	1	G2476|ἵστημι|V-2AAI-3S|nt-form|9										
 12002013	2Kgs.2.13	14	89	92	ἐπὶ	G1909	ἐπί	PREP	0.9965	unique	inf	a	one reading	ἐπί	1	G1909|ἐπί|PREP|nt-form|675										
@@ -1079,7 +1079,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 12002016	2Kgs.2.16	41	225	231	βουνῶν	G1015	βουνός	N-GPM	0.9744	unique	inf	a	one reading	βουνῶν	1	G1015|βουνός|N-GPM|analyser|1										
 12002016	2Kgs.2.16	42	233	236	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 12002016	2Kgs.2.16	43	237	242	εἶπεν	G2036	ἔπω, ἐρῶ, εἶπον	V-2AAI-3S	0.9965	unique	inf	a	one reading	εἶπεν	1	G2036|ἔπω, ἐρῶ, εἶπον|V-2AAI-3S|nt-form|626										
-12002016	2Kgs.2.16	44	243	250	Ἑλισαιὲ	H477	Ἑλισαιέ		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἑλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
+12002016	2Kgs.2.16	44	243	250	Ἑλισαιὲ	H477	Ἑλισαιέ		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἑλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
 12002016	2Kgs.2.16	45	252	255	οὐκ	G3756	οὐ	PRT-N	0.9965	unique	inf	a	one reading	οὐκ	1	G3756|οὐ|PRT-N|nt-form|831										
 12002016	2Kgs.2.16	46	256	267	ἀποστελεῖτε	G649	ἀποστέλλω	V-FAI-2P	0.9744	unique	inf	a	one reading	ἀποστελεῖτε	1	G649|ἀποστέλλω|V-FAI-2P|analyser|1										
 12002017	2Kgs.2.17	0	0	3	Καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
@@ -1114,7 +1114,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 12002018	2Kgs.2.18	8	48	54	Ἱεριχώ	G2410	Ἱεριχώ		0.9305	unique	inf	a	one reading	ἱεριχώ	1	G2410|Ἱεριχώ||tbesg|1										
 12002018	2Kgs.2.18	9	56	59	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 12002018	2Kgs.2.18	10	60	65	εἶπεν	G2036	ἔπω, ἐρῶ, εἶπον	V-2AAI-3S	0.9965	unique	inf	a	one reading	εἶπεν	1	G2036|ἔπω, ἐρῶ, εἶπον|V-2AAI-3S|nt-form|626										
-12002018	2Kgs.2.18	11	66	73	Ἑλισαῖε	H477	Ἑλισαιέ		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἑλισαῖε	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
+12002018	2Kgs.2.18	11	66	73	Ἑλισαῖε	H477	Ἑλισαιέ		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἑλισαῖε	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
 12002018	2Kgs.2.18	12	75	78	οὐκ	G3756	οὐ	PRT-N	0.9965	unique	inf	a	one reading	οὐκ	1	G3756|οὐ|PRT-N|nt-form|831										
 12002018	2Kgs.2.18	13	79	84	εἶπον	G2036	ἔπω, ἐρῶ, εἶπον	V-2AAI-1S	0.8944	model	18.08	b	several parses	εἶπον	2	G2036|ἔπω, ἐρῶ, εἶπον|V-2AAI-1S|nt-form|34 ; G2036|ἔπω, ἐρῶ, εἶπον|V-2AAI-3P|nt-form|27	G2036|ἔπω, ἐρῶ, εἶπον|V-2AAI-3P|nt-form|27									
 12002018	2Kgs.2.18	14	85	89	πρὸς	G4314	πρός	PREP	0.9965	unique	inf	a	one reading	πρόσ	1	G4314|πρός|PREP|nt-form|734										
@@ -1149,7 +1149,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 12002019	2Kgs.2.19	25	134	145	ἀτεκνουμένη	G6589	ἀτεκνόω	V-PPP-NSF	0.8505	model	16.4	c	several words	ἀτεκνουμένη	8	G20156|ἀτεκνέω|V-PPP-NSF|analyser|1 ; G6589|ἀτεκνόω|V-PPP-NSF|analyser|1 ; G20156|ἀτεκνέω|V-PPP-DSF|analyser|0.8 ; G6589|ἀτεκνόω|V-PPP-DSF|analyser|0.8 ; G20156|ἀτεκνέω|V-PMP-NSF|analyser|0.5 ; G6589|ἀτεκνόω|V-PMP-NSF|analyser|0.5 ; G20156|ἀτεκνέω|V-PMP-DSF|analyser|0.4 ; G6589|ἀτεκνόω|V-PMP-DSF|analyser|0.4	G6589|ἀτεκνόω|V-PMP-NSF|analyser|0.5									
 12002020	2Kgs.2.20	0	0	3	Καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 12002020	2Kgs.2.20	1	4	9	εἶπεν	G2036	ἔπω, ἐρῶ, εἶπον	V-2AAI-3S	0.9965	unique	inf	a	one reading	εἶπεν	1	G2036|ἔπω, ἐρῶ, εἶπον|V-2AAI-3S|nt-form|626										
-12002020	2Kgs.2.20	2	10	17	Ἑλισαιὲ	H477	Ἑλισαιέ		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἑλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
+12002020	2Kgs.2.20	2	10	17	Ἑλισαιὲ	H477	Ἑλισαιέ		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἑλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
 12002020	2Kgs.2.20	3	18	24	λάβετέ	G2983	λαμβάνω	V-2AAM-2P	0.9965	unique	inf	a	one reading	λάβετε	1	G2983|λαμβάνω|V-2AAM-2P|nt-form|8										
 12002020	2Kgs.2.20	4	25	28	μοι	G3165	ἐγώ	P-1DS	0.9965	unique	inf	a	one reading	μοι	1	G3165|ἐγώ|P-1DS|nt-form|235										
 12002020	2Kgs.2.20	5	29	37	ὑδρίσκην	G9529	ὑδρίσκη	N-ASF	0.9744	unique	inf	a	one reading	ὑδρίσκην	1	G9529|ὑδρίσκη|N-ASF|analyser|1										
@@ -1166,7 +1166,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 12002020	2Kgs.2.20	16	94	99	αὐτόν	G846	αὐτός	P-ASM	0.9965	unique	inf	a	one reading	αὐτόν	1	G846|αὐτός|P-ASM|nt-form|1006										
 12002021	2Kgs.2.21	0	0	3	Καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 12002021	2Kgs.2.21	1	4	11	ἐξῆλθεν	G1831	ἐξέρχομαι	V-2AAI-3S	0.9965	unique	inf	a	one reading	ἐξῆλθεν	1	G1831|ἐξέρχομαι|V-2AAI-3S|nt-form|68										
-12002021	2Kgs.2.21	2	12	19	Ἐλισαιὲ	H477	Ἑλισαιέ		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἐλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
+12002021	2Kgs.2.21	2	12	19	Ἐλισαιὲ	H477	Ἑλισαιέ		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἐλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
 12002021	2Kgs.2.21	3	20	23	εἰς	G1519	εἰς	PREP	0.9965	unique	inf	a	one reading	εἰσ	1	G1519|εἰς|PREP|nt-form|1802										
 12002021	2Kgs.2.21	4	24	27	τὴν	G3588	ὁ	T-ASF	0.9965	unique	inf	a	one reading	τήν	1	G3588|ὁ|T-ASF|nt-form|1579										
 12002021	2Kgs.2.21	5	28	36	διέξοδον	G1327	διέξοδος	N-ASF	0.9744	unique	inf	a	one reading	διέξοδον	1	G1327|διέξοδος|N-ASF|analyser|1										
@@ -2086,7 +2086,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 12004007	2Kgs.4.7	7	39	43	Θεοῦ	G2316	θεός	N-GSM-T	0.9965	unique	inf	a	one reading	θεοῦ	1	G2316|θεός|N-GSM-T|nt-form|702		G2316|θεός|N-GSM|nt-form|2|capitalised mid-sentence: a name or title								
 12004007	2Kgs.4.7	8	45	48	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 12004007	2Kgs.4.7	9	49	54	εἶπεν	G2036	ἔπω, ἐρῶ, εἶπον	V-2AAI-3S	0.9965	unique	inf	a	one reading	εἶπεν	1	G2036|ἔπω, ἐρῶ, εἶπον|V-2AAI-3S|nt-form|626										
-12004007	2Kgs.4.7	10	55	62	Ἑλισαιὲ	H477	Ἑλισαιέ		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἑλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
+12004007	2Kgs.4.7	10	55	62	Ἑλισαιὲ	H477	Ἑλισαιέ		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἑλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
 12004007	2Kgs.4.7	11	64	69	δεῦρο	G1204	δεῦρο	INJ	0.9965	unique	inf	a	one reading	δεῦρο	1	G1204|δεῦρο|INJ|nt-form|9										
 12004007	2Kgs.4.7	12	70	73	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 12004007	2Kgs.4.7	13	74	80	ἀπόδου	G591	ἀποδίδωμι	V-2AMM-2S	0.9208	model	21.74	b	several parses	ἀπόδου	2	G591|ἀποδίδωμι|V-2AMM-2S|analyser|1 ; G591|ἀποδίδωμι|V-2ADM-2S|analyser|0.06	G591|ἀποδίδωμι|V-2ADM-2S|analyser|0.06									
@@ -2294,7 +2294,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 12004015	2Kgs.4.15	7	38	43	θύραν	G2374	θύρα	N-ASF	0.9965	unique	inf	a	one reading	θύραν	1	G2374|θύρα|N-ASF|nt-form|14										
 12004016	2Kgs.4.16	0	0	3	Καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 12004016	2Kgs.4.16	1	4	9	εἶπεν	G2036	ἔπω, ἐρῶ, εἶπον	V-2AAI-3S	0.9965	unique	inf	a	one reading	εἶπεν	1	G2036|ἔπω, ἐρῶ, εἶπον|V-2AAI-3S|nt-form|626										
-12004016	2Kgs.4.16	2	10	17	Ἐλισαιὲ	H477	Ἑλισαιέ		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἐλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
+12004016	2Kgs.4.16	2	10	17	Ἐλισαιὲ	H477	Ἑλισαιέ		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἐλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
 12004016	2Kgs.4.16	3	18	22	πρὸς	G4314	πρός	PREP	0.9965	unique	inf	a	one reading	πρόσ	1	G4314|πρός|PREP|nt-form|734										
 12004016	2Kgs.4.16	4	23	28	αὐτήν	G846	αὐτός	P-ASF	0.9735	model	54.84	c	several words	αὐτήν	2	G846|αὐτός|P-ASF|nt-form|142 ; G1438|ἑαυτοῦ|F-3ASF|nt-form|1	G1438|ἑαυτοῦ|F-3ASF|nt-form|1									
 12004016	2Kgs.4.16	5	30	33	εἰς	G1519	εἰς	PREP	0.9965	unique	inf	a	one reading	εἰσ	1	G1519|εἰς|PREP|nt-form|1802										
@@ -2490,7 +2490,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 12004024	2Kgs.4.24	31	173	176	εἰς	G1519	εἰς	PREP	0.9965	unique	inf	a	one reading	εἰσ	1	G1519|εἰς|PREP|nt-form|1802										
 12004024	2Kgs.4.24	32	177	181	ὄρος	G3735	ὄρος	N-ASN	0.9941	model	1125	b	several parses	ὄροσ	3	G3735|ὄρος|N-ASN|nt-form|17 ; G3735|ὄρος|N-NSN|nt-form|3 ; G3735|ὄρος|N-VSN|nt-form+paradigm|0	G3735|ὄρος|N-VSN|nt-form+paradigm|0	G3735|ὄρος||nt-form|9|lower case: not a name								
 12004024	2Kgs.4.24	33	182	184	τὸ	G3588	ὁ	T-ASN	0.9234	model	111.8	b	several parses	τό	3	G3588|ὁ|T-ASN|nt-form|1135 ; G3588|ὁ|T-NSN|nt-form|614 ; G3588|ὁ|T-VSN|nt-form|6	G3588|ὁ|T-VSN|nt-form|6									
-12004024	2Kgs.4.24	34	185	194	Καρμήλιον	H3760	Καρμήλιος		0.9895	hebrew-nearby	13.529	d	name-like: no candidate	καρμήλιον	0					12004025#8 H3760H כַּרְמֶ֑ל (Mount )Carmel	13.53	N-ASN-L	tahot			transliterates
+12004024	2Kgs.4.24	34	185	194	Καρμήλιον	H3760	Καρμήλιος		0.9855	hebrew-nearby	13.529	d	name-like: no candidate	καρμήλιον	0					12004025#8 H3760H כַּרְמֶ֑ל (Mount )Carmel	13.53	N-ASN-L	tahot			transliterates
 12004025	2Kgs.4.25	0	0	3	Καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 12004025	2Kgs.4.25	1	4	12	ἐπορεύθη	G4198	πορεύω	V-AOI-3S	0.9965	unique	inf	a	one reading	ἐπορεύθη	1	G4198|πορεύω|V-AOI-3S|nt-form|12										
 12004025	2Kgs.4.25	2	13	16	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
@@ -2507,7 +2507,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 12004025	2Kgs.4.25	13	66	73	ἐγένετο	G1096	γίνομαι	V-2ADI-3S	0.9965	unique	inf	a	one reading	ἐγένετο	1	G1096|γίνομαι|V-2ADI-3S|nt-form|206										
 12004025	2Kgs.4.25	14	74	76	ὡς	G5613	ὡς	PRT	0.9965	unique	inf	a	one reading	ὡσ	1	G5613|ὡς|PRT|nt-form|517										
 12004025	2Kgs.4.25	15	77	82	εἶδεν	G1492	εἴδω	V-2AAI-3S	0.9965	unique	inf	a	one reading	εἶδεν	1	G1492|εἴδω|V-2AAI-3S|nt-form|43										
-12004025	2Kgs.4.25	16	83	90	Ἑλισαιὲ	H477	Ἑλισαιέ		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἑλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
+12004025	2Kgs.4.25	16	83	90	Ἑλισαιὲ	H477	Ἑλισαιέ		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἑλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
 12004025	2Kgs.4.25	17	91	100	ἐρχομένην	G2064	ἔρχομαι	V-PNP-ASF	0.9965	unique	inf	a	one reading	ἐρχομένην	1	G2064|ἔρχομαι|V-PNP-ASF|nt-form|1										
 12004025	2Kgs.4.25	18	101	106	αὐτὴν	G846	αὐτός	P-ASF	0.9735	model	43.8	c	several words	αὐτήν	2	G846|αὐτός|P-ASF|nt-form|142 ; G1438|ἑαυτοῦ|F-3ASF|nt-form|1	G1438|ἑαυτοῦ|F-3ASF|nt-form|1									
 12004025	2Kgs.4.25	19	108	111	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
@@ -2548,7 +2548,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 12004027	2Kgs.4.27	0	0	3	Καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 12004027	2Kgs.4.27	1	4	8	ἦλθε	G2064	ἔρχομαι	V-2AAI-3S	0.9965	unique	inf	a	one reading	ἦλθε	1	G2064|ἔρχομαι|V-2AAI-3S|nt-form:movable-nu|91										
 12004027	2Kgs.4.27	2	9	13	πρὸς	G4314	πρός	PREP	0.9965	unique	inf	a	one reading	πρόσ	1	G4314|πρός|PREP|nt-form|734										
-12004027	2Kgs.4.27	3	14	21	Ἑλισαιὲ	H477	Ἑλισαιέ		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἑλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
+12004027	2Kgs.4.27	3	14	21	Ἑλισαιὲ	H477	Ἑλισαιέ		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἑλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
 12004027	2Kgs.4.27	4	22	25	εἰς	G1519	εἰς	PREP	0.9965	unique	inf	a	one reading	εἰσ	1	G1519|εἰς|PREP|nt-form|1802										
 12004027	2Kgs.4.27	5	26	28	τὸ	G3588	ὁ	T-ASN	0.9941	model	1116	b	several parses	τό	3	G3588|ὁ|T-ASN|nt-form|1135 ; G3588|ὁ|T-NSN|nt-form|614 ; G3588|ὁ|T-VSN|nt-form|6	G3588|ὁ|T-NSN|nt-form|614									
 12004027	2Kgs.4.27	6	29	33	ὄρος	G3735	ὄρος	N-ASN	0.9585	model	149.3	b	several parses	ὄροσ	3	G3735|ὄρος|N-ASN|nt-form|17 ; G3735|ὄρος|N-NSN|nt-form|3 ; G3735|ὄρος|N-VSN|nt-form+paradigm|0	G3735|ὄρος|N-NSN|nt-form|3	G3735|ὄρος||nt-form|9|lower case: not a name								
@@ -2564,7 +2564,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 12004027	2Kgs.4.27	16	93	98	αὐτήν	G846	αὐτός	P-ASF	0.9735	model	42.98	c	several words	αὐτήν	2	G846|αὐτός|P-ASF|nt-form|142 ; G1438|ἑαυτοῦ|F-3ASF|nt-form|1	G1438|ἑαυτοῦ|F-3ASF|nt-form|1									
 12004027	2Kgs.4.27	17	100	103	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 12004027	2Kgs.4.27	18	104	109	εἶπεν	G2036	ἔπω, ἐρῶ, εἶπον	V-2AAI-3S	0.9965	unique	inf	a	one reading	εἶπεν	1	G2036|ἔπω, ἐρῶ, εἶπον|V-2AAI-3S|nt-form|626										
-12004027	2Kgs.4.27	19	110	117	Ἑλισαιὲ	H477	Ἑλισαιέ		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἑλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
+12004027	2Kgs.4.27	19	110	117	Ἑλισαιὲ	H477	Ἑλισαιέ		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἑλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
 12004027	2Kgs.4.27	20	119	123	ἄφες	G863	ἀφίημι	V-2AAM-2S	0.9965	unique	inf	a	one reading	ἄφεσ	1	G863|ἀφίημι|V-2AAM-2S|nt-form|15										
 12004027	2Kgs.4.27	21	124	129	αὐτὴν	G846	αὐτός	P-ASF	0.9735	model	51.67	c	several words	αὐτήν	2	G846|αὐτός|P-ASF|nt-form|142 ; G1438|ἑαυτοῦ|F-3ASF|nt-form|1	G1438|ἑαυτοῦ|F-3ASF|nt-form|1									
 12004027	2Kgs.4.27	22	131	134	ὅτι	G3754	ὅτι	CONJ	0.9965	unique	inf	a	one reading	ὅτι	1	G3754|ὅτι|CONJ|nt-form|1331										
@@ -2603,7 +2603,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 12004028	2Kgs.4.28	16	81	85	ἐμοῦ	G1473	ἐγώ	S-1SGSN	0.9037	model	22.97	c	several words	ἐμοῦ	2	G1473|ἐγώ|S-1SGSN|nt-form|111 ; G1473|ἐμός|S-1SGSN|nt-form|3	G1473|ἐμός|S-1SGSN|nt-form|3									
 12004029	2Kgs.4.29	0	0	3	Καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 12004029	2Kgs.4.29	1	4	9	εἶπεν	G2036	ἔπω, ἐρῶ, εἶπον	V-2AAI-3S	0.9965	unique	inf	a	one reading	εἶπεν	1	G2036|ἔπω, ἐρῶ, εἶπον|V-2AAI-3S|nt-form|626										
-12004029	2Kgs.4.29	2	10	17	Ἐλισαιὲ	H477	Ἑλισαιέ		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἐλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
+12004029	2Kgs.4.29	2	10	17	Ἐλισαιὲ	H477	Ἑλισαιέ		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἐλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
 12004029	2Kgs.4.29	3	18	20	τῷ	G3588	ὁ	T-DSM	0.9513	model	30.63	b	several parses	τῷ	2	G3588|ὁ|T-DSM|nt-form|863 ; G3588|ὁ|T-DSN|nt-form|424	G3588|ὁ|T-DSN|nt-form|424									
 12004029	2Kgs.4.29	4	21	26	Γιεζί	H1522	Γιεζί		0.9320	hebrew-verse	11.7306	d	name-like: no candidate	γιεζί	0					12004029#2 H1522 גֵיחֲזִ֜י Gehazi	11.73	N-DSM-P	tahot			transliterates
 12004029	2Kgs.4.29	5	28	33	ζῶσαι	G2224	ζώννυμι	V-AMM-2S	0.9965	unique	inf	a	one reading	ζῶσαι	1	G2224|ζώννυμι|V-AMM-2S|nt-form|1										
@@ -2663,7 +2663,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 12004030	2Kgs.4.30	15	77	79	σε	G4771	σύ	P-2AS	0.9965	unique	inf	a	one reading	σε	1	G4771|σύ|P-2AS|nt-form|165										
 12004030	2Kgs.4.30	16	81	84	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 12004030	2Kgs.4.30	17	85	91	ἀνέστη	G450	ἀνίστημι	V-2AAI-3S	0.9965	unique	inf	a	one reading	ἀνέστη	1	G450|ἀνίστημι|V-2AAI-3S|nt-form|16										
-12004030	2Kgs.4.30	18	92	99	Ἑλισαιὲ	H477	Ἑλισαιέ		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἑλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
+12004030	2Kgs.4.30	18	92	99	Ἑλισαιὲ	H477	Ἑλισαιέ		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἑλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
 12004030	2Kgs.4.30	19	101	104	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 12004030	2Kgs.4.30	20	105	113	ἐπορεύθη	G4198	πορεύω	V-AOI-3S	0.9965	unique	inf	a	one reading	ἐπορεύθη	1	G4198|πορεύω|V-AOI-3S|nt-form|12										
 12004030	2Kgs.4.30	21	114	119	ὀπίσω	G3694	ὀπίσω	PREP	0.7052	model	14.53	b	several parses	ὀπίσω	2	G3694|ὀπίσω|PREP|nt-form|28 ; G3694|ὀπίσω|ADV|nt-form|9	G3694|ὀπίσω|ADV|nt-form|9									
@@ -2720,7 +2720,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 12004032	2Kgs.4.32	15	96	101	αὐτοῦ	G846	αὐτός	P-GSM	0.9420	model	24.46	c	several words	αὐτοῦ	5	G846|αὐτός|P-GSM|nt-form|1456 ; G846|αὐτός|P-GSN|nt-form|52 ; G847|αὐτοῦ|ADV|nt-form|5 ; G1438|ἑαυτοῦ|F-3GSM|nt-form|1 ; G1438|ἑαυτοῦ|F-3GSN|nt-form+paradigm|0	G846|αὐτός|P-GSN|nt-form|52									
 12004033	2Kgs.4.33	0	0	3	Καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 12004033	2Kgs.4.33	1	4	12	εἰσῆλθεν	G1525	εἰσέρχομαι	V-2AAI-3S	0.9965	unique	inf	a	one reading	εἰσῆλθεν	1	G1525|εἰσέρχομαι|V-2AAI-3S|nt-form|43										
-12004033	2Kgs.4.33	2	13	20	Ἑλισαιὲ	H477	Ἑλισαιέ		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἑλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
+12004033	2Kgs.4.33	2	13	20	Ἑλισαιὲ	H477	Ἑλισαιέ		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἑλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
 12004033	2Kgs.4.33	3	21	24	εἰς	G1519	εἰς	PREP	0.9965	unique	inf	a	one reading	εἰσ	1	G1519|εἰς|PREP|nt-form|1802										
 12004033	2Kgs.4.33	4	25	28	τὸν	G3588	ὁ	T-ASM	0.9940	model	163.3	b	several parses	τόν	2	G3588|ὁ|T-ASM|nt-form|1638 ; G3588|ὁ|T-DSF|nt-form|1	G3588|ὁ|T-DSF|nt-form|1									
 12004033	2Kgs.4.33	5	29	34	οἶκον	G3624	οἶκος	N-ASM	0.9965	unique	inf	a	one reading	οἶκον	1	G3624|οἶκος|N-ASM|nt-form|59										
@@ -2806,7 +2806,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 12004035	2Kgs.4.35	25	151	156	αὐτοῦ	G846	αὐτός	P-GSM	0.9420	model	29.56	c	several words	αὐτοῦ	5	G846|αὐτός|P-GSM|nt-form|1456 ; G846|αὐτός|P-GSN|nt-form|52 ; G847|αὐτοῦ|ADV|nt-form|5 ; G1438|ἑαυτοῦ|F-3GSM|nt-form|1 ; G1438|ἑαυτοῦ|F-3GSN|nt-form+paradigm|0	G846|αὐτός|P-GSN|nt-form|52									
 12004036	2Kgs.4.36	0	0	3	Καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 12004036	2Kgs.4.36	1	4	13	ἐξεβόησεν							e	no candidate	ἐξεβόησεν	0											
-12004036	2Kgs.4.36	2	14	21	Ἑλισαιὲ	H477	Ἑλισαιέ		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἑλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
+12004036	2Kgs.4.36	2	14	21	Ἑλισαιὲ	H477	Ἑλισαιέ		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἑλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
 12004036	2Kgs.4.36	3	22	26	πρὸς	G4314	πρός	PREP	0.9965	unique	inf	a	one reading	πρόσ	1	G4314|πρός|PREP|nt-form|734										
 12004036	2Kgs.4.36	4	27	32	Γιεζὶ	H1522	Γιεζί		0.9320	hebrew-verse	11.7306	d	name-like: no candidate	γιεζί	0					12004036#3 H1522 גֵּיחֲזִ֗י Gehazi	11.73	N-?SM-P	tahot			transliterates
 12004036	2Kgs.4.36	5	34	37	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
@@ -2823,7 +2823,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 12004036	2Kgs.4.36	16	104	109	αὐτόν	G846	αὐτός	P-ASM	0.9965	unique	inf	a	one reading	αὐτόν	1	G846|αὐτός|P-ASM|nt-form|1006										
 12004036	2Kgs.4.36	17	111	114	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 12004036	2Kgs.4.36	18	115	120	εἶπεν	G2036	ἔπω, ἐρῶ, εἶπον	V-2AAI-3S	0.9965	unique	inf	a	one reading	εἶπεν	1	G2036|ἔπω, ἐρῶ, εἶπον|V-2AAI-3S|nt-form|626										
-12004036	2Kgs.4.36	19	121	128	Ἑλισαιὲ	H477	Ἑλισαιέ		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἑλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
+12004036	2Kgs.4.36	19	121	128	Ἑλισαιὲ	H477	Ἑλισαιέ		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἑλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
 12004036	2Kgs.4.36	20	130	134	λάβε	G2983	λαμβάνω	V-2AAM-2S	0.9965	unique	inf	a	one reading	λάβε	1	G2983|λαμβάνω|V-2AAM-2S|nt-form|2										
 12004036	2Kgs.4.36	21	135	138	τὸν	G3588	ὁ	T-ASM	0.9982	model	185.6	b	several parses	τόν	2	G3588|ὁ|T-ASM|nt-form|1638 ; G3588|ὁ|T-DSF|nt-form|1	G3588|ὁ|T-DSF|nt-form|1									
 12004036	2Kgs.4.36	22	139	143	υἱόν	G5207	υἱός	N-ASM	0.9965	unique	inf	a	one reading	υἱόν	1	G5207|υἱός|N-ASM|nt-form|65		G5207|υἱός|N-ASM-T|nt-form|21|lower case: not a title								
@@ -2960,9 +2960,9 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 12004041	2Kgs.4.41	8	47	53	λέβητα	G8172	λέβης	N-ASM	0.9744	unique	inf	a	one reading	λέβητα	1	G8172|λέβης|N-ASM|analyser|1										
 12004041	2Kgs.4.41	9	55	58	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 12004041	2Kgs.4.41	10	59	64	εἶπεν	G2036	ἔπω, ἐρῶ, εἶπον	V-2AAI-3S	0.9965	unique	inf	a	one reading	εἶπεν	1	G2036|ἔπω, ἐρῶ, εἶπον|V-2AAI-3S|nt-form|626										
-12004041	2Kgs.4.41	11	65	72	Ἑλισαιὲ	H477	Ἑλισαιέ		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἑλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
+12004041	2Kgs.4.41	11	65	72	Ἑλισαιὲ	H477	Ἑλισαιέ		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἑλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
 12004041	2Kgs.4.41	12	73	77	πρὸς	G4314	πρός	PREP	0.9965	unique	inf	a	one reading	πρόσ	1	G4314|πρός|PREP|nt-form|734										
-12004041	2Kgs.4.41	13	78	83	Γιεζὶ	H1522	Γιεζί		0.9395	hebrew-consistency	0	d	name-like: no candidate	γιεζί	0					12004012#3 H1522 גֵּחֲזִ֣י Gehazi	11.73	N-?SM-P	tahot			transliterates
+12004041	2Kgs.4.41	13	78	83	Γιεζὶ	H1522	Γιεζί		0.9355	hebrew-consistency	0	d	name-like: no candidate	γιεζί	0					12004012#3 H1522 גֵּחֲזִ֣י Gehazi	11.73	N-?SM-P	tahot			transliterates
 12004041	2Kgs.4.41	14	84	86	τὸ	G3588	ὁ	T-ASN	0.8462	model	38.24	b	several parses	τό	3	G3588|ὁ|T-ASN|nt-form|1135 ; G3588|ὁ|T-NSN|nt-form|614 ; G3588|ὁ|T-VSN|nt-form|6	G3588|ὁ|T-NSN|nt-form|614									
 12004041	2Kgs.4.41	15	87	96	παιδάριον	G3808	παιδάριον	N-ASN	0.8462	model	38.24	b	several parses	παιδάριον	3	G3808|παιδάριον|N-NSN|nt-form|1 ; G3808|παιδάριον|N-ASN|nt-form+paradigm|0 ; G3808|παιδάριον|N-VSN|nt-form+paradigm|0	G3808|παιδάριον|N-NSN|nt-form|1									
 12004041	2Kgs.4.41	16	98	103	ἔγχει	G7040	ἐγχέω	V-PAM-2S	0.9744	unique	inf	a	one reading	ἔγχει	1	G7040|ἐγχέω|V-PAM-2S|analyser|1										
@@ -3406,7 +3406,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 12005014	2Kgs.5.14	9	55	59	κατὰ	G2596	κατά	PREP	0.9965	unique	inf	a	one reading	κατά	1	G2596|κατά|PREP|nt-form|338										
 12005014	2Kgs.5.14	10	60	62	τὸ	G3588	ὁ	T-ASN	0.9941	model	234.9	b	several parses	τό	3	G3588|ὁ|T-ASN|nt-form|1135 ; G3588|ὁ|T-NSN|nt-form|614 ; G3588|ὁ|T-VSN|nt-form|6	G3588|ὁ|T-VSN|nt-form|6									
 12005014	2Kgs.5.14	11	63	67	ῥῆμα	G4487	ῥῆμα	N-ASN	0.9941	model	178.9	b	several parses	ρῆμα	3	G4487|ῥῆμα|N-ASN|nt-form|14 ; G4487|ῥῆμα|N-NSN|nt-form|10 ; G4487|ῥῆμα|N-VSN|nt-form+paradigm|0	G4487|ῥῆμα|N-NSN|nt-form|10									
-12005014	2Kgs.5.14	12	68	75	Ἐλισαῖε	H477	Ἑλισαιέ		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἐλισαῖε	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
+12005014	2Kgs.5.14	12	68	75	Ἐλισαῖε	H477	Ἑλισαιέ		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἐλισαῖε	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
 12005014	2Kgs.5.14	13	77	80	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 12005014	2Kgs.5.14	14	81	91	ἐπέστρεψεν	G1994	ἐπιστρέφω	V-2AAI-3S	0.9965	unique	inf	a	one reading	ἐπέστρεψεν	1	G1994|ἐπιστρέφω|V-2AAI-3S|nt-form|2										
 12005014	2Kgs.5.14	15	92	93	ἡ	G3588	ὁ	T-NSF	0.9940	model	148	b	several parses	ἡ	2	G3588|ὁ|T-NSF|nt-form|1000 ; G3588|ὁ|T-VSF|nt-form|13	G3588|ὁ|T-VSF|nt-form|13									
@@ -3421,7 +3421,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 12005015	2Kgs.5.15	0	0	3	Καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 12005015	2Kgs.5.15	1	4	13	ἐπέστρεψε	G1994	ἐπιστρέφω	V-2AAI-3S	0.9965	unique	inf	a	one reading	ἐπέστρεψε	1	G1994|ἐπιστρέφω|V-2AAI-3S|nt-form:movable-nu|2										
 12005015	2Kgs.5.15	2	14	18	πρὸς	G4314	πρός	PREP	0.9965	unique	inf	a	one reading	πρόσ	1	G4314|πρός|PREP|nt-form|734										
-12005015	2Kgs.5.15	3	19	26	Ἐλισαιὲ	H477	Ἑλισαιέ		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἐλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
+12005015	2Kgs.5.15	3	19	26	Ἐλισαιὲ	H477	Ἑλισαιέ		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἐλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
 12005015	2Kgs.5.15	4	27	32	αὐτὸς	G846	αὐτός	P-NSM	0.9965	unique	inf	a	one reading	αὐτόσ	1	G846|αὐτός|P-NSM|nt-form|178										
 12005015	2Kgs.5.15	5	33	36	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 12005015	2Kgs.5.15	6	37	41	πᾶσα	G3956	πᾶς	A-NSF	0.9965	unique	inf	a	one reading	πᾶσα	1	G3956|πᾶς|A-NSF|nt-form|47										
@@ -3463,7 +3463,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 12005015	2Kgs.5.15	42	217	220	σου	G4771	σύ	P-2GS	0.9965	unique	inf	a	one reading	σου	1	G4771|σύ|P-2GS|nt-form|443										
 12005016	2Kgs.5.16	0	0	3	Καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 12005016	2Kgs.5.16	1	4	9	εἶπεν	G2036	ἔπω, ἐρῶ, εἶπον	V-2AAI-3S	0.9965	unique	inf	a	one reading	εἶπεν	1	G2036|ἔπω, ἐρῶ, εἶπον|V-2AAI-3S|nt-form|626										
-12005016	2Kgs.5.16	2	10	17	Ἐλισαιὲ	H477	Ἑλισαιέ		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἐλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
+12005016	2Kgs.5.16	2	10	17	Ἐλισαιὲ	H477	Ἑλισαιέ		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἐλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
 12005016	2Kgs.5.16	3	18	20	ζῇ	G2198	ζάω	V-PAI-3S	0.9965	unique	inf	a	one reading	ζῇ	1	G2198|ζάω|V-PAI-3S|nt-form|13										
 12005016	2Kgs.5.16	4	21	27	Κύριος	G2962	κύριος	N-NSM-T	0.9940	model	167	b	several parses	κύριοσ	2	G2962|κύριος|N-NSM-T|nt-form|153 ; G2962|κύριος|N-VSM-T|nt-form|2	G2962|κύριος|N-VSM-T|nt-form|2	G2962|κύριος|N-NSM|nt-form|31|capitalised mid-sentence: a name or title								
 12005016	2Kgs.5.16	5	28	29	ᾧ	G3739	ὅς, ἥ	R-DSM	0.8944	model	29.87	b	several parses	ᾧ	2	G3739|ὅς, ἥ|R-DSM|nt-form|80 ; G3739|ὅς, ἥ|R-DSN|nt-form|41	G3739|ὅς, ἥ|R-DSN|nt-form|41									
@@ -3569,7 +3569,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 12005018	2Kgs.5.18	46	263	268	τούτῳ	G3778	οὗτος	D-DSM	0.9513	model	40.61	b	several parses	τούτῳ	2	G3778|οὗτος|D-DSN|nt-form|48 ; G3778|οὗτος|D-DSM|nt-form|42	G3778|οὗτος|D-DSN|nt-form|48									
 12005019	2Kgs.5.19	0	0	3	Καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 12005019	2Kgs.5.19	1	4	9	εἶπεν	G2036	ἔπω, ἐρῶ, εἶπον	V-2AAI-3S	0.9965	unique	inf	a	one reading	εἶπεν	1	G2036|ἔπω, ἐρῶ, εἶπον|V-2AAI-3S|nt-form|626										
-12005019	2Kgs.5.19	2	10	17	Ἐλισαιὲ	H477	Ἑλισαιέ		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἐλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
+12005019	2Kgs.5.19	2	10	17	Ἐλισαιὲ	H477	Ἑλισαιέ		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἐλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
 12005019	2Kgs.5.19	3	18	22	πρὸς	G4314	πρός	PREP	0.9965	unique	inf	a	one reading	πρόσ	1	G4314|πρός|PREP|nt-form|734										
 12005019	2Kgs.5.19	4	23	29	Ναιμὰν	G3497	Νεεμάν, Ναιμάν		0.9965	unique	inf	a	one reading	ναιμάν	1	G3497|Νεεμάν, Ναιμάν||nt-form|1										
 12005019	2Kgs.5.19	5	31	36	δεῦρο	G1204	δεῦρο	INJ	0.9965	unique	inf	a	one reading	δεῦρο	1	G1204|δεῦρο|INJ|nt-form|9										
@@ -3751,7 +3751,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 12005026	2Kgs.5.26	1	4	8	εἶπε	G2036	ἔπω, ἐρῶ, εἶπον	V-2AAI-3S	0.9513	model	41.11	b	several parses	εἶπε	2	G2036|ἔπω, ἐρῶ, εἶπον|V-2AAI-3S|nt-form|2 ; G2036|ἔπω, ἐρῶ, εἶπον|V-2AAM-2S|nt-form|1	G2036|ἔπω, ἐρῶ, εἶπον|V-2AAM-2S|nt-form|1									
 12005026	2Kgs.5.26	2	9	13	πρὸς	G4314	πρός	PREP	0.9965	unique	inf	a	one reading	πρόσ	1	G4314|πρός|PREP|nt-form|734										
 12005026	2Kgs.5.26	3	14	19	αὐτὸν	G846	αὐτός	P-ASM	0.9965	unique	inf	a	one reading	αὐτόν	1	G846|αὐτός|P-ASM|nt-form|1006										
-12005026	2Kgs.5.26	4	20	27	Ἐλισαιὲ	H477	Ἑλισαιέ		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἐλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
+12005026	2Kgs.5.26	4	20	27	Ἐλισαιὲ	H477	Ἑλισαιέ		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἐλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
 12005026	2Kgs.5.26	5	29	33	οὐχὶ	G3780	οὐχί	PRT-N	0.9965	unique	inf	a	one reading	οὐχί	1	G3780|οὐχί|PRT-N|nt-form|54										
 12005026	2Kgs.5.26	6	34	35	ἡ	G3588	ὁ	T-NSF	0.9899	model	124.8	b	several parses	ἡ	2	G3588|ὁ|T-NSF|nt-form|1000 ; G3588|ὁ|T-VSF|nt-form|13	G3588|ὁ|T-VSF|nt-form|13									
 12005026	2Kgs.5.26	7	36	42	καρδία	G2588	καρδία	N-NSF	0.9965	unique	inf	a	one reading	καρδία	1	G2588|καρδία|N-NSF|nt-form|19										
@@ -3962,7 +3962,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 12006008	2Kgs.6.8	21	123	132	παρεμβαλῶ	G6070	παρεμβάλλω	V-FAI-1S	0.7353	model	9.476	b	several parses	παρεμβαλῶ	2	G6070|παρεμβάλλω|V-FAI-1S|analyser|1 ; G6070|παρεμβάλλω||analyser|0.15	G6070|παρεμβάλλω||analyser|0.15									
 12006009	2Kgs.6.9	0	0	3	Καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 12006009	2Kgs.6.9	1	4	14	ἀπέστειλεν	G649	ἀποστέλλω	V-AAI-3S	0.9965	unique	inf	a	one reading	ἀπέστειλεν	1	G649|ἀποστέλλω|V-AAI-3S|nt-form|38										
-12006009	2Kgs.6.9	2	15	22	Ἐλισαιὲ	H477	Ἑλισαιέ		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἐλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
+12006009	2Kgs.6.9	2	15	22	Ἐλισαιὲ	H477	Ἑλισαιέ		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἐλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
 12006009	2Kgs.6.9	3	23	27	πρὸς	G4314	πρός	PREP	0.9965	unique	inf	a	one reading	πρόσ	1	G4314|πρός|PREP|nt-form|734										
 12006009	2Kgs.6.9	4	28	31	τὸν	G3588	ὁ	T-ASM	0.9940	model	151.4	b	several parses	τόν	2	G3588|ὁ|T-ASM|nt-form|1638 ; G3588|ὁ|T-DSF|nt-form|1	G3588|ὁ|T-DSF|nt-form|1									
 12006009	2Kgs.6.9	5	32	39	βασιλέα	G935	βασιλεύς	N-ASM	0.9965	unique	inf	a	one reading	βασιλέα	1	G935|βασιλεύς|N-ASM|nt-form|11		G935|βασιλεύς|N-ASM-T|nt-form|4|lower case: not a title								
@@ -3990,7 +3990,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 12006010	2Kgs.6.10	8	47	49	ὃν	G3739	ὅς, ἥ	R-ASM	0.9965	unique	inf	a	one reading	ὅν	1	G3739|ὅς, ἥ|R-ASM|nt-form|167										
 12006010	2Kgs.6.10	9	50	55	εἶπεν	G2036	ἔπω, ἐρῶ, εἶπον	V-2AAI-3S	0.9965	unique	inf	a	one reading	εἶπεν	1	G2036|ἔπω, ἐρῶ, εἶπον|V-2AAI-3S|nt-form|626										
 12006010	2Kgs.6.10	10	56	60	αὐτῷ	G846	αὐτός	P-DSM	0.9513	model	36.96	b	several parses	αὐτῷ	2	G846|αὐτός|P-DSM|nt-form|875 ; G846|αὐτός|P-DSN|nt-form|22	G846|αὐτός|P-DSN|nt-form|22									
-12006010	2Kgs.6.10	11	61	68	Ἐλισαιὲ	H477	Ἑλισαιέ		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἐλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
+12006010	2Kgs.6.10	11	61	68	Ἐλισαιὲ	H477	Ἑλισαιέ		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἐλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
 12006010	2Kgs.6.10	12	70	73	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 12006010	2Kgs.6.10	13	74	83	ἐφυλάξατο	G5442	φυλάσσω	V-AMI-3S	0.9208	model	21.21	b	several parses	ἐφυλάξατο	2	G5442|φυλάσσω|V-AMI-3S|analyser|1 ; G5442|φυλάσσω|V-ADI-3S|analyser|0.06	G5442|φυλάσσω|V-ADI-3S|analyser|0.06									
 12006010	2Kgs.6.10	14	84	91	ἐκεῖθεν	G1564	ἐκεῖθεν	ADV	0.9965	unique	inf	a	one reading	ἐκεῖθεν	1	G1564|ἐκεῖθεν|ADV|nt-form|28										
@@ -4095,7 +4095,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 12006015	2Kgs.6.15	1	4	12	ὤρθρισεν	G3719	ὀρθρίζω	V-AAI-3S	0.9744	unique	inf	a	one reading	ὤρθρισεν	1	G3719|ὀρθρίζω|V-AAI-3S|analyser|1										
 12006015	2Kgs.6.15	2	13	14	ὁ	G3588	ὁ	T-NSM	0.9982	model	187.8	b	several parses	ὁ	2	G3588|ὁ|T-NSM|nt-form|3129 ; G3588|ὁ|T-VSM|nt-form|43	G3588|ὁ|T-VSM|nt-form|43									
 12006015	2Kgs.6.15	3	15	25	λειτουργὸς	G3011	λειτουργός	N-NSM	0.9965	unique	inf	a	one reading	λειτουργόσ	1	G3011|λειτουργός|N-NSM|nt-form|1										
-12006015	2Kgs.6.15	4	26	33	Ἐλισαιὲ	H477	Ἑλισαιέ		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἐλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
+12006015	2Kgs.6.15	4	26	33	Ἐλισαιὲ	H477	Ἑλισαιέ		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἐλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
 12006015	2Kgs.6.15	5	34	43	ἀναστῆναι	G450	ἀνίστημι	V-2AAN	0.9965	unique	inf	a	one reading	ἀναστῆναι	1	G450|ἀνίστημι|V-2AAN|nt-form|7										
 12006015	2Kgs.6.15	6	45	48	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 12006015	2Kgs.6.15	7	49	55	ἐξῆλθε	G1831	ἐξέρχομαι	V-2AAI-3S	0.9965	unique	inf	a	one reading	ἐξῆλθε	1	G1831|ἐξέρχομαι|V-2AAI-3S|nt-form:movable-nu|68										
@@ -4121,7 +4121,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 12006015	2Kgs.6.15	27	161	170	ποιήσομεν	G4160	ποιέω	V-FAI-1P	0.9965	unique	inf	a	one reading	ποιήσομεν	1	G4160|ποιέω|V-FAI-1P|nt-form|4										
 12006016	2Kgs.6.16	0	0	3	Καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 12006016	2Kgs.6.16	1	4	9	εἶπεν	G2036	ἔπω, ἐρῶ, εἶπον	V-2AAI-3S	0.9965	unique	inf	a	one reading	εἶπεν	1	G2036|ἔπω, ἐρῶ, εἶπον|V-2AAI-3S|nt-form|626										
-12006016	2Kgs.6.16	2	10	17	Ἐλισαιὲ	H477	Ἑλισαιέ		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἐλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
+12006016	2Kgs.6.16	2	10	17	Ἐλισαιὲ	H477	Ἑλισαιέ		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἐλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
 12006016	2Kgs.6.16	3	19	21	μὴ	G3361	μή	PRT-N	0.9965	unique	inf	a	one reading	μή	1	G3361|μή|PRT-N|nt-form|1060										
 12006016	2Kgs.6.16	4	22	27	φοβοῦ	G5399	φοβέω	V-PNM-2S	0.9965	unique	inf	a	one reading	φοβοῦ	1	G5399|φοβέω|V-PNM-2S|nt-form|13										
 12006016	2Kgs.6.16	5	29	32	ὅτι	G3754	ὅτι	CONJ	0.9965	unique	inf	a	one reading	ὅτι	1	G3754|ὅτι|CONJ|nt-form|1331										
@@ -4645,7 +4645,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 12007002	2Kgs.7.2	11	63	68	χεῖρα	G5495	χείρ	N-ASF	0.9965	unique	inf	a	one reading	χεῖρα	1	G5495|χείρ|N-ASF|nt-form|31										
 12007002	2Kgs.7.2	12	69	74	αὐτοῦ	G846	αὐτός	P-GSM	0.9420	model	27.15	c	several words	αὐτοῦ	5	G846|αὐτός|P-GSM|nt-form|1456 ; G846|αὐτός|P-GSN|nt-form|52 ; G847|αὐτοῦ|ADV|nt-form|5 ; G1438|ἑαυτοῦ|F-3GSM|nt-form|1 ; G1438|ἑαυτοῦ|F-3GSN|nt-form+paradigm|0	G846|αὐτός|P-GSN|nt-form|52									
 12007002	2Kgs.7.2	13	75	77	τῷ	G3588	ὁ	T-DSM	0.8944	model	27.44	b	several parses	τῷ	2	G3588|ὁ|T-DSM|nt-form|863 ; G3588|ὁ|T-DSN|nt-form|424	G3588|ὁ|T-DSN|nt-form|424									
-12007002	2Kgs.7.2	14	78	85	Ἑλισαιὲ	H477	Ἑλισαιέ		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἑλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-DSM-P	tahot			transliterates
+12007002	2Kgs.7.2	14	78	85	Ἑλισαιὲ	H477	Ἑλισαιέ		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἑλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-DSM-P	tahot			transliterates
 12007002	2Kgs.7.2	15	87	90	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 12007002	2Kgs.7.2	16	91	96	εἶπεν	G2036	ἔπω, ἐρῶ, εἶπον	V-2AAI-3S	0.9965	unique	inf	a	one reading	εἶπεν	1	G2036|ἔπω, ἐρῶ, εἶπον|V-2AAI-3S|nt-form|626										
 12007002	2Kgs.7.2	17	98	102	ἰδοὺ	G2400	ἰδού	INJ	0.9965	unique	inf	a	one reading	ἰδού	1	G2400|ἰδού|INJ|nt-form|208										
@@ -4660,7 +4660,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 12007002	2Kgs.7.2	26	152	156	ῥῆμα	G4487	ῥῆμα	N-NSN	0.8828	model	50.56	b	several parses	ρῆμα	3	G4487|ῥῆμα|N-ASN|nt-form|14 ; G4487|ῥῆμα|N-NSN|nt-form|10 ; G4487|ῥῆμα|N-VSN|nt-form+paradigm|0	G4487|ῥῆμα|N-ASN|nt-form|14									
 12007002	2Kgs.7.2	27	157	162	τοῦτο	G3778	οὗτος	D-NSN	0.7052	model	2.637	b	several parses	τοῦτο	2	G3778|οὗτος|D-ASN|nt-form|242 ; G3778|οὗτος|D-NSN|nt-form|83	G3778|οὗτος|D-ASN|nt-form|242									
 12007002	2Kgs.7.2	28	164	167	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
-12007002	2Kgs.7.2	29	168	175	Ἑλισαιὲ	H477	Ἑλισαιέ		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἑλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
+12007002	2Kgs.7.2	29	168	175	Ἑλισαιὲ	H477	Ἑλισαιέ		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἑλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
 12007002	2Kgs.7.2	30	176	181	εἶπεν	G2036	ἔπω, ἐρῶ, εἶπον	V-2AAI-3S	0.9965	unique	inf	a	one reading	εἶπεν	1	G2036|ἔπω, ἐρῶ, εἶπον|V-2AAI-3S|nt-form|626										
 12007002	2Kgs.7.2	31	183	187	ἰδοὺ	G2400	ἰδού	INJ	0.9965	unique	inf	a	one reading	ἰδού	1	G2400|ἰδού|INJ|nt-form|208										
 12007002	2Kgs.7.2	32	188	190	σὺ	G4771	σύ	P-2NS	0.9965	unique	inf	a	one reading	σύ	1	G4771|σύ|P-2NS|nt-form|178										
@@ -5162,7 +5162,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 12007018	2Kgs.7.18	1	4	11	ἐγένετο	G1096	γίνομαι	V-2ADI-3S	0.9965	unique	inf	a	one reading	ἐγένετο	1	G1096|γίνομαι|V-2ADI-3S|nt-form|206										
 12007018	2Kgs.7.18	2	12	16	καθὰ	G2505	καθά	CONJ	0.9965	unique	inf	a	one reading	καθά	1	G2505|καθά|CONJ|nt-form|1										
 12007018	2Kgs.7.18	3	17	25	ἐλάλησεν	G2980	λαλέω	V-AAI-3S	0.9965	unique	inf	a	one reading	ἐλάλησεν	1	G2980|λαλέω|V-AAI-3S|nt-form|31										
-12007018	2Kgs.7.18	4	26	33	Ἑλισαιὲ	H477	Ἑλισαιέ		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἑλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
+12007018	2Kgs.7.18	4	26	33	Ἑλισαιὲ	H477	Ἑλισαιέ		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἑλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
 12007018	2Kgs.7.18	5	34	38	πρὸς	G4314	πρός	PREP	0.9965	unique	inf	a	one reading	πρόσ	1	G4314|πρός|PREP|nt-form|734										
 12007018	2Kgs.7.18	6	39	42	τὸν	G3588	ὁ	T-ASM	0.9982	model	169.3	b	several parses	τόν	2	G3588|ὁ|T-ASM|nt-form|1638 ; G3588|ὁ|T-DSF|nt-form|1	G3588|ὁ|T-DSF|nt-form|1									
 12007018	2Kgs.7.18	7	43	50	βασιλέα	G935	βασιλεύς	N-ASM	0.9965	unique	inf	a	one reading	βασιλέα	1	G935|βασιλεύς|N-ASM|nt-form|11		G935|βασιλεύς|N-ASM-T|nt-form|4|lower case: not a title								
@@ -5189,7 +5189,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 12007019	2Kgs.7.19	2	13	14	ὁ	G3588	ὁ	T-NSM	0.9982	model	184.1	b	several parses	ὁ	2	G3588|ὁ|T-NSM|nt-form|3129 ; G3588|ὁ|T-VSM|nt-form|43	G3588|ὁ|T-VSM|nt-form|43									
 12007019	2Kgs.7.19	3	15	24	τριστάτης	G9496	τριστάτης	N-NSM	0.9854	model	233.7	b	several parses	τριστάτησ	2	G9496|τριστάτης|N-NSM|analyser|1 ; G9496|τριστάτης|N-VSM|analyser|0.3	G9496|τριστάτης|N-VSM|analyser|0.3									
 12007019	2Kgs.7.19	4	25	27	τῷ	G3588	ὁ	T-DSM	0.8944	model	29.54	b	several parses	τῷ	2	G3588|ὁ|T-DSM|nt-form|863 ; G3588|ὁ|T-DSN|nt-form|424	G3588|ὁ|T-DSN|nt-form|424									
-12007019	2Kgs.7.19	5	28	35	Ἑλισαιὲ	H477	Ἑλισαιέ		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἑλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-DSM-P	tahot			transliterates
+12007019	2Kgs.7.19	5	28	35	Ἑλισαιὲ	H477	Ἑλισαιέ		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἑλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-DSM-P	tahot			transliterates
 12007019	2Kgs.7.19	6	37	40	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 12007019	2Kgs.7.19	7	41	46	εἶπεν	G2036	ἔπω, ἐρῶ, εἶπον	V-2AAI-3S	0.9965	unique	inf	a	one reading	εἶπεν	1	G2036|ἔπω, ἐρῶ, εἶπον|V-2AAI-3S|nt-form|626										
 12007019	2Kgs.7.19	8	48	52	ἰδοὺ	G2400	ἰδού	INJ	0.9965	unique	inf	a	one reading	ἰδού	1	G2400|ἰδού|INJ|nt-form|208										
@@ -5206,7 +5206,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 12007019	2Kgs.7.19	19	108	113	τοῦτο	G3778	οὗτος	D-NSN	0.7052	model	1.219	b	several parses	τοῦτο	2	G3778|οὗτος|D-ASN|nt-form|242 ; G3778|οὗτος|D-NSN|nt-form|83	G3778|οὗτος|D-ASN|nt-form|242									
 12007019	2Kgs.7.19	20	115	118	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 12007019	2Kgs.7.19	21	119	124	εἶπεν	G2036	ἔπω, ἐρῶ, εἶπον	V-2AAI-3S	0.9965	unique	inf	a	one reading	εἶπεν	1	G2036|ἔπω, ἐρῶ, εἶπον|V-2AAI-3S|nt-form|626										
-12007019	2Kgs.7.19	22	125	132	Ἑλισαιὲ	H477	Ἑλισαιέ		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἑλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
+12007019	2Kgs.7.19	22	125	132	Ἑλισαιὲ	H477	Ἑλισαιέ		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἑλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
 12007019	2Kgs.7.19	23	134	138	ἰδοὺ	G2400	ἰδού	INJ	0.9965	unique	inf	a	one reading	ἰδού	1	G2400|ἰδού|INJ|nt-form|208										
 12007019	2Kgs.7.19	24	139	143	ὄψει	G3708	ὁράω	V-FAI-3S	0.8505	model	17.64	c	several words	ὄψει	6	G3708|ὁράω|V-FAI-3S|analyser|1 ; G3799|ὄψις|N-DSF|analyser|0.8108 ; G3708|ὁράω|V-FDI-2S|analyser|0.5 ; G3700|ὁράω|V-FDI-2S|analyser|0.4959 ; G20861|ὄψος|N-DSN|analyser|0.143 ; G3708|ὁράω|V-FMI-2S|analyser|0.075	G3700|ὁράω|V-FDI-2S|analyser|0.4959									
 12007019	2Kgs.7.19	25	144	148	τοῖς	G3588	ὁ	T-DPM	0.9835	model	76.71	b	several parses	τοῖσ	2	G3588|ὁ|T-DPM|nt-form|472 ; G3588|ὁ|T-DPN|nt-form|167	G3588|ὁ|T-DPN|nt-form|167									
@@ -5520,7 +5520,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 12008009	2Kgs.8.9	27	163	166	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 12008009	2Kgs.8.9	28	167	171	εἶπε	G2036	ἔπω, ἐρῶ, εἶπον	V-2AAI-3S	0.9780	model	59.15	b	several parses	εἶπε	2	G2036|ἔπω, ἐρῶ, εἶπον|V-2AAI-3S|nt-form|2 ; G2036|ἔπω, ἐρῶ, εἶπον|V-2AAM-2S|nt-form|1	G2036|ἔπω, ἐρῶ, εἶπον|V-2AAM-2S|nt-form|1									
 12008009	2Kgs.8.9	29	172	176	πρὸς	G4314	πρός	PREP	0.9965	unique	inf	a	one reading	πρόσ	1	G4314|πρός|PREP|nt-form|734										
-12008009	2Kgs.8.9	30	177	184	Ἑλισαιὲ	H477	Ἑλισαιέ		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἑλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
+12008009	2Kgs.8.9	30	177	184	Ἑλισαιὲ	H477	Ἑλισαιέ		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἑλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
 12008009	2Kgs.8.9	31	186	190	υἱός	G5207	υἱός	N-NSM	0.9965	unique	inf	a	one reading	υἱόσ	1	G5207|υἱός|N-NSM|nt-form|114		G5207|υἱός|N-NSM-T|nt-form|50|lower case: not a title								
 12008009	2Kgs.8.9	32	191	194	σου	G4771	σύ	P-2GS	0.9965	unique	inf	a	one reading	σου	1	G4771|σύ|P-2GS|nt-form|443										
 12008009	2Kgs.8.9	33	195	199	υἱὸς	G5207	υἱός	N-NSM	0.9965	unique	inf	a	one reading	υἱόσ	1	G5207|υἱός|N-NSM|nt-form|114		G5207|υἱός|N-NSM-T|nt-form|50|lower case: not a title								
@@ -6446,12 +6446,12 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 12009016	2Kgs.9.16	24	151	157	Ἀραμὶν	H3141	Ἀραμίν		0.8406	hebrew-verse	6.91782	d	name-like: no candidate	ἀραμίν	0					12009016#6 H3141H יוֹרָ֖ם Joram	6.92	N-NPM-P	tahot			transliterates
 12009016	2Kgs.9.16	25	158	160	ἐν	G1722	ἐν	PREP	0.9965	unique	inf	a	one reading	ἐν	1	G1722|ἐν|PREP|nt-form|2829										
 12009016	2Kgs.9.16	26	161	163	τῇ	G3588	ὁ	T-DSF	0.9965	unique	inf	a	one reading	τῇ	1	G3588|ὁ|T-DSF|nt-form|904										
-12009016	2Kgs.9.16	27	164	170	Ῥαμμὰθ	H7418	Ῥαμμάθ		0.9895	hebrew-nearby	8.06323	d	name-like: no candidate	ραμμάθ	0		H761			12009014#12 H7418G רָמֹ֣ת Ramoth	11.24	N-DSF-L	tahot			transliterates
+12009016	2Kgs.9.16	27	164	170	Ῥαμμὰθ	H7418	Ῥαμμάθ		0.9855	hebrew-nearby	8.06323	d	name-like: no candidate	ραμμάθ	0		H761			12009014#12 H7418G רָמֹ֣ת Ramoth	11.24	N-DSF-L	tahot			transliterates
 12009016	2Kgs.9.16	28	171	173	ἐν	G1722	ἐν	PREP	0.9965	unique	inf	a	one reading	ἐν	1	G1722|ἐν|PREP|nt-form|2829										
 12009016	2Kgs.9.16	29	174	176	τῷ	G3588	ὁ	T-DSM	0.9780	model	62.55	b	several parses	τῷ	2	G3588|ὁ|T-DSM|nt-form|863 ; G3588|ὁ|T-DSN|nt-form|424	G3588|ὁ|T-DSN|nt-form|424									
 12009016	2Kgs.9.16	30	177	183	πολέμῳ	G4171	πόλεμος	N-DSM	0.9965	unique	inf	a	one reading	πολέμῳ	1	G4171|πόλεμος|N-DSM|nt-form|1										
 12009016	2Kgs.9.16	31	184	188	μετὰ	G3326	μετά	PREP	0.9965	unique	inf	a	one reading	μετά	1	G3326|μετά|PREP|nt-form|301										
-12009016	2Kgs.9.16	32	189	194	Ἁζαὴλ	H2371	Ἀζαήλ		0.9895	hebrew-nearby	13.1904	d	name-like: no candidate	ἁζαήλ	0					12009015#13 H2371 חֲזָאֵ֖ל Hazael	13.19	N-?SM-P	tahot			transliterates
+12009016	2Kgs.9.16	32	189	194	Ἁζαὴλ	H2371	Ἀζαήλ		0.9855	hebrew-nearby	13.1904	d	name-like: no candidate	ἁζαήλ	0					12009015#13 H2371 חֲזָאֵ֖ל Hazael	13.19	N-?SM-P	tahot			transliterates
 12009016	2Kgs.9.16	33	195	203	βασιλέως	G935	βασιλεύς	N-GSM	0.9965	unique	inf	a	one reading	βασιλέωσ	1	G935|βασιλεύς|N-GSM|nt-form|8		G935|βασιλεύς|N-GSM-T|nt-form|1|lower case: not a title								
 12009016	2Kgs.9.16	34	204	210	Συρίας	G4947	Συρία	N-GSF-L	0.9637	model	54.76	b	several parses	συρίασ	2	G4947|Συρία|N-GSF-L|nt-form|2 ; G4947|Συρία|N-APF-L|nt-form+paradigm|0	G4947|Συρία|N-APF-L|nt-form+paradigm|0									
 12009016	2Kgs.9.16	35	212	215	ὅτι	G3754	ὅτι	CONJ	0.9965	unique	inf	a	one reading	ὅτι	1	G3754|ὅτι|CONJ|nt-form|1331										
@@ -9603,7 +9603,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 12013018	2Kgs.13.18	0	0	3	Καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 12013018	2Kgs.13.18	1	4	9	εἶπεν	G2036	ἔπω, ἐρῶ, εἶπον	V-2AAI-3S	0.9965	unique	inf	a	one reading	εἶπεν	1	G2036|ἔπω, ἐρῶ, εἶπον|V-2AAI-3S|nt-form|626										
 12013018	2Kgs.13.18	2	10	14	αὐτῷ	G846	αὐτός	P-DSM	0.9513	model	37.63	b	several parses	αὐτῷ	2	G846|αὐτός|P-DSM|nt-form|875 ; G846|αὐτός|P-DSN|nt-form|22	G846|αὐτός|P-DSN|nt-form|22									
-12013018	2Kgs.13.18	3	15	22	Ἑλισαιὲ	H477	Ἑλισαιέ		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἑλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
+12013018	2Kgs.13.18	3	15	22	Ἑλισαιὲ	H477	Ἑλισαιέ		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἑλισαιέ	0					11019016#10 H0477 אֱלִישָׁ֤ע Elisha	9.75	N-?SM-P	tahot			transliterates
 12013018	2Kgs.13.18	4	24	28	λάβε	G2983	λαμβάνω	V-2AAM-2S	0.9965	unique	inf	a	one reading	λάβε	1	G2983|λαμβάνω|V-2AAM-2S|nt-form|2										
 12013018	2Kgs.13.18	5	29	33	τόξα	G5115	τόξον	N-APN	0.9188	model	45.98	b	several parses	τόξα	3	G5115|τόξον|N-APN|analyser|1 ; G5115|τόξον|N-NPN|analyser|1 ; G5115|τόξον|N-VPN|analyser|1	G5115|τόξον|N-VPN|analyser|1									
 12013018	2Kgs.13.18	6	35	38	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
@@ -16903,7 +16903,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 12023016	2Kgs.23.16	39	216	218	ἐν	G1722	ἐν	PREP	0.9965	unique	inf	a	one reading	ἐν	1	G1722|ἐν|PREP|nt-form|2829										
 12023016	2Kgs.23.16	40	219	221	τῷ	G3588	ὁ	T-DSN	0.9513	model	34.69	b	several parses	τῷ	2	G3588|ὁ|T-DSM|nt-form|863 ; G3588|ὁ|T-DSN|nt-form|424	G3588|ὁ|T-DSM|nt-form|863									
 12023016	2Kgs.23.16	41	222	229	ἑστᾶναι	G2476	ἵστημι	V-RAN	0.9744	unique	inf	a	one reading	ἑστᾶναι	1	G2476|ἵστημι|V-RAN|analyser|0.3										
-12023016	2Kgs.23.16	42	230	238	Ἱεροβοὰμ	H3379	Ἱεροβοάμ		0.9895	hebrew-nearby	14.3153	d	name-like: no candidate	ἱεροβοάμ	0					12023015#10 H3379G יָרָבְעָ֤ם Jeroboam	14.32	N-?SM-P	tahot			transliterates
+12023016	2Kgs.23.16	42	230	238	Ἱεροβοὰμ	H3379	Ἱεροβοάμ		0.9855	hebrew-nearby	14.3153	d	name-like: no candidate	ἱεροβοάμ	0					12023015#10 H3379G יָרָבְעָ֤ם Jeroboam	14.32	N-?SM-P	tahot			transliterates
 12023016	2Kgs.23.16	43	239	241	ἐν	G1722	ἐν	PREP	0.9965	unique	inf	a	one reading	ἐν	1	G1722|ἐν|PREP|nt-form|2829										
 12023016	2Kgs.23.16	44	242	244	τῇ	G3588	ὁ	T-DSF	0.9965	unique	inf	a	one reading	τῇ	1	G3588|ὁ|T-DSF|nt-form|904										
 12023016	2Kgs.23.16	45	245	250	ἑορτῇ	G1859	ἑορτή	N-DSF	0.9965	unique	inf	a	one reading	ἑορτῇ	1	G1859|ἑορτή|N-DSF|nt-form|7										

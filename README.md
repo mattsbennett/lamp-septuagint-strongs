@@ -23,8 +23,8 @@ wrong dictionary form. Each tag carries a confidence so you can set your own thr
 | | |
 |---|---|
 | Text | Brenton's Greek (1851), the 39 books of the Hebrew canon, public domain |
-| Words | 479,567 |
-| Tagged | 476,414 (99.34%) |
+| Words | 479,261 |
+| Tagged | 476,112 (99.34%) |
 | Numbers | STEPBible's extended Strong's numbers, the same scheme as its Greek New Testament |
 | Names | Proper names the New Testament lacks carry the Strong's number of the Hebrew name they render |
 | Parses | The morphology codes STEPBible's Greek New Testament uses |
@@ -69,6 +69,8 @@ Things to know before you rely on it:
 
 - Verses are numbered as the Septuagint numbers them. The Psalms follow the Greek count, and
   Nehemiah is chapters 11–23 of `15-Ezra`.
+- A psalm's title that the source sets before verse 1 is a heading in `LXX.json` and has no tags;
+  one he numbers as a verse is tagged like any other.
 - A key beginning `H` is a Hebrew Strong's number on a proper name, and has no parse.
 - The books outside the Hebrew canon (Tobit, Maccabees and the rest) are not included.
 - [docs/GAPS.md](docs/GAPS.md) lists what is missing and what is least reliable.

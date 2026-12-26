@@ -6201,7 +6201,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 23014032	Isa.14.32	19	121	123	ΤΟ	G3588	ὁ	T-NSN	0.8828	model	53.62	b	several parses	το	3	G3588|ὁ|T-ASN|nt-caps|1135 ; G3588|ὁ|T-NSN|nt-caps|614 ; G3588|ὁ|T-VSN|nt-caps|6	G3588|ὁ|T-ASN|nt-caps|1135									
 23014032	Isa.14.32	20	124	128	ΚΑΤΑ	G2596	κατά	PREP	0.9965	unique	inf	a	one reading	κατα	1	G2596|κατά|PREP|nt-caps|338 ; G2596|κατά|PREP|tbesg|1										
 23014032	Isa.14.32	21	129	132	ΤΗΣ	G3588	ὁ	T-GSF	0.9965	unique	inf	a	one reading	τησ	1	G3588|ὁ|T-GSF|nt-caps|1354										
-23014032	Isa.14.32	22	133	143	ΜΩΑΒΙΤΙΔΟΣ	H4124	Μωαβίτιδος		0.9895	hebrew-nearby	12.1566	e	no candidate	μωαβιτιδοσ	0					23015001#2 H4124G מוֹאָ֑ב Moab	12.16	N-NSM-L	tahot			transliterates
+23014032	Isa.14.32	22	133	143	ΜΩΑΒΙΤΙΔΟΣ	H4124	Μωαβίτιδος		0.9855	hebrew-nearby	12.1566	e	no candidate	μωαβιτιδοσ	0					23015001#2 H4124G מוֹאָ֑ב Moab	12.16	N-NSM-L	tahot			transliterates
 23015001	Isa.15.1	0	0	6	Νυκτὸς	G3571	νύξ	N-GSF	0.9965	unique	inf	a	one reading	νυκτόσ	1	G3571|νύξ|N-GSF|nt-form|35										
 23015001	Isa.15.1	1	7	16	ἀπολεῖται	G622	ἀπολλύω	V-2FMI-3S	0.9965	unique	inf	a	one reading	ἀπολεῖται	1	G622|ἀπολλύω|V-2FMI-3S|nt-form|1										
 23015001	Isa.15.1	2	17	18	ἡ	G3588	ὁ	T-NSF	0.9835	model	77.7	b	several parses	ἡ	2	G3588|ὁ|T-NSF|nt-form|1000 ; G3588|ὁ|T-VSF|nt-form|13	G3588|ὁ|T-VSF|nt-form|13									
@@ -6370,7 +6370,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 23015009	Isa.15.9	8	48	51	γὰρ	G1063	γάρ	CONJ	0.9965	unique	inf	a	one reading	γάρ	1	G1063|γάρ|CONJ|nt-form|1085										
 23015009	Isa.15.9	9	52	55	ἐπὶ	G1909	ἐπί	PREP	0.9965	unique	inf	a	one reading	ἐπί	1	G1909|ἐπί|PREP|nt-form|675										
 23015009	Isa.15.9	10	56	62	Δειμὼν	H1775	Δειμών		0.9320	hebrew-verse	10.891	d	name-like: no candidate	δειμών	0					23015009#3 H1775 דִימוֹן֙ Dibon	11.21	N-???-L	tahot			transliterates
-23015009	Isa.15.9	11	63	69	Ἄραβας	H6163	Ἄραβας		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἄραβασ	0					14021016#8 H6163B עַרְבִ֔ים Arabian	8.03	N-???-LG	tahot			transliterates
+23015009	Isa.15.9	11	63	69	Ἄραβας	H6163	Ἄραβας		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἄραβασ	0					14021016#8 H6163B עַרְבִ֔ים Arabian	8.03	N-???-LG	tahot			transliterates
 23015009	Isa.15.9	12	71	74	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 23015009	Isa.15.9	13	75	78	ἀρῶ	G142	αἴρω	V-FAI-1S	0.9965	unique	inf	a	one reading	ἀρῶ	1	G142|αἴρω|V-FAI-1S|nt-form|1										
 23015009	Isa.15.9	14	79	81	τὸ	G3588	ὁ	T-ASN	0.9585	model	172.2	b	several parses	τό	3	G3588|ὁ|T-ASN|nt-form|1135 ; G3588|ὁ|T-NSN|nt-form|614 ; G3588|ὁ|T-VSN|nt-form|6	G3588|ὁ|T-NSN|nt-form|614									
@@ -6667,7 +6667,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 23016014	Isa.16.14	24	148	152	ῬΗΜΑ	G4487	ῥῆμα	N-NSN	0.8462	model	43.19	b	several parses	ρημα	3	G4487|ῥῆμα|N-ASN|nt-caps|14 ; G4487|ῥῆμα|N-NSN|nt-caps|10 ; G4487|ῥῆμα|N-VSN|nt-caps+paradigm|0	G4487|ῥῆμα|N-ASN|nt-caps|14									
 23016014	Isa.16.14	25	153	155	ΤΟ	G3588	ὁ	T-NSN	0.8462	model	43.19	b	several parses	το	3	G3588|ὁ|T-ASN|nt-caps|1135 ; G3588|ὁ|T-NSN|nt-caps|614 ; G3588|ὁ|T-VSN|nt-caps|6	G3588|ὁ|T-ASN|nt-caps|1135									
 23016014	Isa.16.14	26	156	160	ΚΑΤΑ	G2596	κατά	PREP	0.9965	unique	inf	a	one reading	κατα	1	G2596|κατά|PREP|nt-caps|338 ; G2596|κατά|PREP|tbesg|1										
-23016014	Isa.16.14	27	161	169	ΔΑΜΑΣΚΟΥ	G1154	Δαμασκός		0.9895	hebrew-nearby	18.3579	e	no candidate	δαμασκου	0		H1775			23017001#2 H1834 דַּמָּ֑שֶׂק Damascus	20.00	N-???-L	tbesg			transliterates
+23016014	Isa.16.14	27	161	169	ΔΑΜΑΣΚΟΥ	G1154	Δαμασκός		0.9855	hebrew-nearby	18.3579	e	no candidate	δαμασκου	0		H1775			23017001#2 H1834 דַּמָּ֑שֶׂק Damascus	20.00	N-???-L	tbesg			transliterates
 23017001	Isa.17.1	0	0	4	Ἰδοὺ	G2400	ἰδού	INJ	0.9965	unique	inf	a	one reading	ἰδού	1	G2400|ἰδού|INJ|nt-form|208										
 23017001	Isa.17.1	1	5	13	Δαμασκὸς	G1154	Δαμασκός		0.9305	unique	inf	a	one reading	δαμασκόσ	1	G1154|Δαμασκός||tbesg|1										
 23017001	Isa.17.1	2	14	23	ἀρθήσεται	G142	αἴρω	V-FPI-3S	0.9965	unique	inf	a	one reading	ἀρθήσεται	1	G142|αἴρω|V-FPI-3S|nt-form|6										
@@ -10828,7 +10828,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 23029001	Isa.29.1	12	91	98	φάγεσθε	G20463	ἔσθω	V-2AMM-2P	0.4742	model	0.8975	c	several words	φάγεσθε	13	G5315|φαγεῖν|V-AMI-2P|analyser|1 ; G5315|φαγεῖν|V-FMI-2P|analyser|1 ; G2068|ἐσθίω|V-2AMM-2P|analyser|0.8762 ; G2068|ἐσθίω|V-FDI-2P|analyser|0.8762 ; G5315|φαγεῖν|V-AMM-2P|analyser|0.7143 ; G20463|ἔσθω|V-2AMM-2P|analyser|0.6239 ; G20463|ἔσθω|V-FDI-2P|analyser|0.6239 ; G20463|ἔσθω|V-FMI-2P|analyser|0.6239 ; G5315|φαγεῖν|V-ADI-2P|analyser|0.4 ; G5315|φαγεῖν|V-2AMM-2P|analyser|0.2857 ; G5315|φαγεῖν|V-ADM-2P|analyser|0.2857 ; G5315|φαγεῖν|V-FDI-2P|analyser|0.15 ; G2068|ἐσθίω|V-FMI-2P|analyser|0.1314	G5315|φαγεῖν|V-FMI-2P|analyser|1									
 23029001	Isa.29.1	13	99	102	γὰρ	G1063	γάρ	CONJ	0.9965	unique	inf	a	one reading	γάρ	1	G1063|γάρ|CONJ|nt-form|1085										
 23029001	Isa.29.1	14	103	106	σὺν	G4862	σύν	PREP	0.9965	unique	inf	a	one reading	σύν	1	G4862|σύν|PREP|nt-form|131										
-23029001	Isa.29.1	15	107	111	Μωάβ	H4124	Μωάβ		0.9395	hebrew-consistency	0	d	name-like: no candidate	μωάβ	0					1019037#6 H4124H מוֹאָ֑ב Moab	12.86	N-DSM-P	tahot			transliterates
+23029001	Isa.29.1	15	107	111	Μωάβ	H4124	Μωάβ		0.9355	hebrew-consistency	0	d	name-like: no candidate	μωάβ	0					1019037#6 H4124H מוֹאָ֑ב Moab	12.86	N-DSM-P	tahot			transliterates
 23029002	Isa.29.2	0	0	7	ἐκθλίψω	G7095	ἐκθλίβω	V-FAI-1S	0.9441	model	33	b	several parses	ἐκθλίψω	2	G7095|ἐκθλίβω|V-AAS-1S|analyser|1 ; G7095|ἐκθλίβω|V-FAI-1S|analyser|1	G7095|ἐκθλίβω|V-AAS-1S|analyser|1									
 23029002	Isa.29.2	1	8	11	γὰρ	G1063	γάρ	CONJ	0.9965	unique	inf	a	one reading	γάρ	1	G1063|γάρ|CONJ|nt-form|1085										
 23029002	Isa.29.2	2	12	17	Ἀριήλ	H740	Ἀριήλ		0.9950	hebrew-verse	12.988	d	name-like: only common readings	ἀριήλ	0			G6529|αριήλ||tbesg|1|capitalised mid-sentence: a name or title		23029002#2 H0740H אֲרִיאֵ֑ל Ariel	12.99	N-???-L	tahot			transliterates
@@ -10950,7 +10950,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 23029007	Isa.29.7	12	77	81	ὅσοι	G3745	ὅσος	K-NPM	0.9965	unique	inf	a	one reading	ὅσοι	1	G3745|ὅσος|K-NPM|nt-form|29										
 23029007	Isa.29.7	13	82	95	ἐπεστράτευσαν	G7457	ἐπιστρατεύω	V-AAI-3P	0.9744	unique	inf	a	one reading	ἐπεστράτευσαν	1	G7457|ἐπιστρατεύω|V-AAI-3P|analyser|1										
 23029007	Isa.29.7	14	96	99	ἐπὶ	G1909	ἐπί	PREP	0.9965	unique	inf	a	one reading	ἐπί	1	G1909|ἐπί|PREP|nt-form|675										
-23029007	Isa.29.7	15	100	105	Ἀριὴλ	H740	Ἀριήλ		0.9895	hebrew-nearby	12.988	d	name-like: only common readings	ἀριήλ	0			G6529|αριήλ||tbesg|1|capitalised mid-sentence: a name or title		23029001#3 H0740H אֲרִיאֵ֔ל Ariel	12.99	N-???-L	tahot			transliterates
+23029007	Isa.29.7	15	100	105	Ἀριὴλ	H740	Ἀριήλ		0.9855	hebrew-nearby	12.988	d	name-like: only common readings	ἀριήλ	0			G6529|αριήλ||tbesg|1|capitalised mid-sentence: a name or title		23029001#3 H0740H אֲרִיאֵ֔ל Ariel	12.99	N-???-L	tahot			transliterates
 23029007	Isa.29.7	16	107	110	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 23029007	Isa.29.7	17	111	117	πάντες	G3956	πᾶς	A-NPM	0.9899	model	133.7	b	several parses	πάντεσ	2	G3956|πᾶς|A-NPM|nt-form|173 ; G3956|πᾶς|A-VPM|nt-form|7	G3956|πᾶς|A-VPM|nt-form|7									
 23029007	Isa.29.7	18	118	120	οἱ	G3588	ὁ	T-NPM	0.9982	model	222.3	b	several parses	οἱ	2	G3588|ὁ|T-NPM|nt-form|1123 ; G3588|ὁ|T-VPM|nt-form|35	G3588|ὁ|T-VPM|nt-form|35									

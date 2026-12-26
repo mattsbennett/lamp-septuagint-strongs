@@ -1408,7 +1408,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 6003016	Josh.3.16	13	80	87	σφοδρῶς	G4971	σφοδρῶς	ADV	0.9965	unique	inf	a	one reading	σφοδρῶσ	1	G4971|σφοδρῶς|ADV|nt-form|1										
 6003016	Josh.3.16	14	88	91	ἕως	G2193	ἕως	PREP	0.9965	unique	inf	a	one reading	ἕωσ	1	G2193|ἕως|PREP|nt-form|148										
 6003016	Josh.3.16	15	92	98	μέρους	G3313	μέρος	N-GSN	0.9965	unique	inf	a	one reading	μέρουσ	1	G3313|μέρος|N-GSN|nt-form|12										
-6003016	Josh.3.16	16	99	110	Καριαθιαρίμ	H7157	Καριαθιαρίμ		0.9395	hebrew-consistency	0	d	name-like: no candidate	καριαθιαρίμ	0					7018012#3 H7157 קִרְיַ֥ת יְעָרִ֖ים Kiriath-jearim	26.56	N-???-L	tahot			transliterates
+6003016	Josh.3.16	16	99	110	Καριαθιαρίμ	H7157	Καριαθιαρίμ		0.9355	hebrew-consistency	0	d	name-like: no candidate	καριαθιαρίμ	0					7018012#3 H7157 קִרְיַ֥ת יְעָרִ֖ים Kiriath-jearim	26.56	N-???-L	tahot			transliterates
 6003016	Josh.3.16	17	112	114	τὸ	G3588	ὁ	T-NSN	0.5960	model	8.145	b	several parses	τό	3	G3588|ὁ|T-ASN|nt-form|1135 ; G3588|ὁ|T-NSN|nt-form|614 ; G3588|ὁ|T-VSN|nt-form|6	G3588|ὁ|T-ASN|nt-form|1135									
 6003016	Josh.3.16	18	115	117	δὲ	G1161	δέ	CONJ	0.9965	unique	inf	a	one reading	δέ	1	G1161|δέ|CONJ|nt-form|2920										
 6003016	Josh.3.16	19	118	128	καταβαῖνον	G2597	καταβαίνω	V-PAP-NSN	0.7052	model	11.14	b	several parses	καταβαῖνον	2	G2597|καταβαίνω|V-PAP-ASN|nt-form|6 ; G2597|καταβαίνω|V-PAP-NSN|nt-form|1	G2597|καταβαίνω|V-PAP-ASN|nt-form|6									
@@ -2983,7 +2983,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 6006026	Josh.6.26	36	232	236	Ὁζᾶν	G21469	Οζαν		0.9744	unique	inf	a	one reading	ὁζᾶν	1	G21469|Οζαν||analyser|0.2										
 6006026	Josh.6.26	37	237	238	ὁ	G3588	ὁ	T-NSM	0.9899	model	129.3	b	several parses	ὁ	2	G3588|ὁ|T-NSM|nt-form|3129 ; G3588|ὁ|T-VSM|nt-form|43	G3588|ὁ|T-VSM|nt-form|43									
 6006026	Josh.6.26	38	239	241	ἐκ	G1537	ἐκ	PREP	0.9965	unique	inf	a	one reading	ἐκ	1	G1537|ἐκ|PREP|nt-form|697										
-6006026	Josh.6.26	39	242	248	Βαιθήλ	H1008	Βαιθήλ		0.9895	hebrew-nearby	12.431	d	name-like: no candidate	βαιθήλ	0					6007002#11 H1008G בֵֽית אֵ֔ל Bethel	12.43	N-G??-L	tahot			transliterates
+6006026	Josh.6.26	39	242	248	Βαιθήλ	H1008	Βαιθήλ		0.9855	hebrew-nearby	12.431	d	name-like: no candidate	βαιθήλ	0					6007002#11 H1008G בֵֽית אֵ֔ל Bethel	12.43	N-G??-L	tahot			transliterates
 6006026	Josh.6.26	40	250	252	ἐν	G1722	ἐν	PREP	0.9965	unique	inf	a	one reading	ἐν	1	G1722|ἐν|PREP|nt-form|2829										
 6006026	Josh.6.26	41	253	255	τῷ	G3588	ὁ	T-DSM	0.7052	model	11.77	b	several parses	τῷ	2	G3588|ὁ|T-DSM|nt-form|863 ; G3588|ὁ|T-DSN|nt-form|424	G3588|ὁ|T-DSN|nt-form|424									
 6006026	Josh.6.26	42	256	262	Ἀβιρὼν							d	name-like: no candidate	ἀβιρών	0									no matching Hebrew name		
@@ -4455,7 +4455,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 6009002	Josh.9.2	89	584	590	ἱερεῖς	G2409	ἱερεύς	N-NPM	0.9585	model	150.7	b	several parses	ἱερεῖσ	3	G2409|ἱερεύς|N-NPM|nt-form|6 ; G2409|ἱερεύς|N-APM|nt-form|5 ; G2409|ἱερεύς|N-VPM|nt-form+paradigm|0	G2409|ἱερεύς|N-APM|nt-form|5									
 6009002	Josh.9.2	90	591	594	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 6009002	Josh.9.2	91	595	597	οἱ	G3588	ὁ	T-NPM	0.9982	model	170.5	b	several parses	οἱ	2	G3588|ὁ|T-NPM|nt-form|1123 ; G3588|ὁ|T-VPM|nt-form|35	G3588|ὁ|T-VPM|nt-form|35									
-6009002	Josh.9.2	92	598	605	Λευῖται	G3019	Λευΐτης	N-NPM-PG	0.9895	hebrew-nearby	16.7527	d	name-like: no candidate	λευῖται	0		H2340			6008033#12 H3881 לְוִיִּ֜ם Levi	20.00	N-NPM-PG	tbesg			transliterates
+6009002	Josh.9.2	92	598	605	Λευῖται	G3019	Λευΐτης	N-NPM-PG	0.9855	hebrew-nearby	16.7527	d	name-like: no candidate	λευῖται	0		H2340			6008033#12 H3881 לְוִיִּ֜ם Levi	20.00	N-NPM-PG	tbesg			transliterates
 6009002	Josh.9.2	93	606	609	ᾖρν							e	no candidate	ᾖρν	0											
 6009002	Josh.9.2	94	610	613	τὴν	G3588	ὁ	T-ASF	0.9965	unique	inf	a	one reading	τήν	1	G3588|ὁ|T-ASF|nt-form|1579										
 6009002	Josh.9.2	95	614	621	κιβωτὸν	G2787	κιβωτός	N-ASF	0.9965	unique	inf	a	one reading	κιβωτόν	1	G2787|κιβωτός|N-ASF|nt-form|4										
@@ -4473,7 +4473,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 6009002	Josh.9.2	107	684	689	ἥμισυ	G2255	ἥμισυς	A-ASN	0.7607	model	16.69	b	several parses	ἥμισυ	3	G2255|ἥμισυς|A-ASN|nt-form|3 ; G2255|ἥμισυς|A-NSN|nt-form+paradigm|0 ; G2255|ἥμισυς|A-VSN|nt-form+paradigm|0	G2255|ἥμισυς|A-NSN|nt-form+paradigm|0									
 6009002	Josh.9.2	108	690	697	πλησίον	G4139	πλησίον	ADV	0.7052	model	6.246	b	several parses	πλησίον	2	G4139|πλησίον|ADV|nt-form|16 ; G4139|πλησίον|N-NSF|nt-form|1	G4139|πλησίον|N-NSF|nt-form|1									
 6009002	Josh.9.2	109	698	703	ὄρους	G3735	ὄρος	N-GSN	0.9965	unique	inf	a	one reading	ὄρουσ	1	G3735|ὄρος|N-GSN|nt-form|8		G3735|ὄρος||nt-form|4|lower case: not a name								
-6009002	Josh.9.2	110	704	711	Γαριζὶν	H1630	Γαριζίν		0.9895	hebrew-nearby	14.3994	d	name-like: no candidate	γαριζίν	0		H7157			6008033#23 H1630 גְּרִזִ֔ים (Mount )Gerizim	15.37	N-???-L	tahot			transliterates
+6009002	Josh.9.2	110	704	711	Γαριζὶν	H1630	Γαριζίν		0.9855	hebrew-nearby	14.3994	d	name-like: no candidate	γαριζίν	0		H7157			6008033#23 H1630 גְּרִזִ֔ים (Mount )Gerizim	15.37	N-???-L	tahot			transliterates
 6009002	Josh.9.2	111	713	716	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 6009002	Josh.9.2	112	717	719	οἳ	G3739	ὅς, ἥ	R-NPM	0.9602	model	53.07	c	several words	οἵ	3	G3739|ὅς, ἥ|R-NPM|nt-form|36 ; G3588|ὁ|T-NPM|nt-form|6 ; G3588|ὁ|T-VPM|nt-form+paradigm|0	G3588|ὁ|T-NPM|nt-form|6									
 6009002	Josh.9.2	113	720	724	ἦσαν	G1510	εἰμί	V-IAI-3P	0.9965	unique	inf	a	one reading	ἦσαν	1	G1510|εἰμί|V-IAI-3P|nt-form|97										
@@ -4744,7 +4744,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 6009010	Josh.9.10	26	148	155	Ἀσταρὼθ	H6252	Ἀσταρώθ		0.9950	hebrew-verse	18.143	d	name-like: no candidate	ἀσταρώθ	0					6009010#18 H6252H עַשְׁתָּרֽוֹת Ashtaroth	18.14	N-D??-L	tahot			transliterates
 6009010	Josh.9.10	27	156	159	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 6009010	Josh.9.10	28	160	162	ἐν	G1722	ἐν	PREP	0.9965	unique	inf	a	one reading	ἐν	1	G1722|ἐν|PREP|nt-form|2829										
-6009010	Josh.9.10	29	163	169	Ἐδραΐν	H154	Ἐδραίν		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἐδραίν	0					6012004#9 H0154 אֶדְרֶֽעִי Edrei	8.95	N-D??-L	tahot			transliterates
+6009010	Josh.9.10	29	163	169	Ἐδραΐν	H154	Ἐδραίν		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἐδραίν	0					6012004#9 H0154 אֶדְרֶֽעִי Edrei	8.95	N-D??-L	tahot			transliterates
 6009011	Josh.9.11	0	0	3	Καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 6009011	Josh.9.11	1	4	14	ἀκούσαντες	G191	ἀκούω	V-AAP-NPM	0.9965	unique	inf	a	one reading	ἀκούσαντεσ	1	G191|ἀκούω|V-AAP-NPM|nt-form|52										
 6009011	Josh.9.11	2	15	20	εἶπαν	G2036	ἔπω, ἐρῶ, εἶπον	V-2AAI-3P	0.9965	unique	inf	a	one reading	εἶπαν	1	G2036|ἔπω, ἐρῶ, εἶπον|V-2AAI-3P|nt-form|95										
@@ -5137,7 +5137,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 6009027	Josh.9.27	21	131	139	ἐγένοντο	G1096	γίνομαι	V-2ADI-3P	0.9965	unique	inf	a	one reading	ἐγένοντο	1	G1096|γίνομαι|V-2ADI-3P|nt-form|14										
 6009027	Josh.9.27	22	140	142	οἱ	G3588	ὁ	T-NPM	0.9982	model	192.7	b	several parses	οἱ	2	G3588|ὁ|T-NPM|nt-form|1123 ; G3588|ὁ|T-VPM|nt-form|35	G3588|ὁ|T-VPM|nt-form|35									
 6009027	Josh.9.27	23	143	155	κατοικοῦντες	G2730	κατοικέω	V-PAP-NPM	0.9982	model	183.7	b	several parses	κατοικοῦντεσ	2	G2730|κατοικέω|V-PAP-NPM|nt-form|8 ; G2730|κατοικέω|V-PAP-VPM|nt-form|1	G2730|κατοικέω|V-PAP-VPM|nt-form|1									
-6009027	Josh.9.27	24	156	162	Γαβαὼν	H1391	Γαβαών		0.9895	hebrew-nearby	7.28561	d	name-like: no candidate	γαβαών	0		H3844			6009003#2 H1391 גִבְע֜וֹן Gibeon	12.82	N-???-L	tahot			transliterates
+6009027	Josh.9.27	24	156	162	Γαβαὼν	H1391	Γαβαών		0.9855	hebrew-nearby	7.28561	d	name-like: no candidate	γαβαών	0		H3844			6009003#2 H1391 גִבְע֜וֹן Gibeon	12.82	N-???-L	tahot			transliterates
 6009027	Josh.9.27	25	163	172	ξυλοκόποι	G8428	ξυλοκόπος	N-NPM	0.9735	model	135.5	b	several parses	ξυλοκόποι	2	G8428|ξυλοκόπος|N-NPM|analyser|1 ; G8428|ξυλοκόπος|N-VPM|analyser|1	G8428|ξυλοκόπος|N-VPM|analyser|1									
 6009027	Josh.9.27	26	173	176	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 6009027	Josh.9.27	27	177	186	ὑδροφόροι	G9530	ὑδροφόρος	N-NPM	0.9735	model	119	b	several parses	ὑδροφόροι	2	G9530|ὑδροφόρος|N-NPM|analyser|1 ; G9530|ὑδροφόρος|N-VPM|analyser|1	G9530|ὑδροφόρος|N-VPM|analyser|1									
@@ -5244,7 +5244,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 6010003	Josh.10.3	20	139	143	πρὸς	G4314	πρός	PREP	0.9965	unique	inf	a	one reading	πρόσ	1	G4314|πρός|PREP|nt-form|734										
 6010003	Josh.10.3	21	144	150	Δαβεὶν							d	name-like: no candidate	δαβείν	0									no matching Hebrew name; a Hebrew name of the verse may be its counterpart		
 6010003	Josh.10.3	22	151	158	βασιλέα	G935	βασιλεύς	N-ASM	0.9965	unique	inf	a	one reading	βασιλέα	1	G935|βασιλεύς|N-ASM|nt-form|11		G935|βασιλεύς|N-ASM-T|nt-form|4|lower case: not a title								
-6010003	Josh.10.3	23	159	166	Ὀδολλὰμ	H5725	Ὀδολλάμ		0.9395	hebrew-consistency	0	d	name-like: no candidate	ὀδολλάμ	0					6012015#5 H5725 עֲדֻלָּ֖ם Adullam	13.68	N-???-L	tahot			transliterates
+6010003	Josh.10.3	23	159	166	Ὀδολλὰμ	H5725	Ὀδολλάμ		0.9355	hebrew-consistency	0	d	name-like: no candidate	ὀδολλάμ	0					6012015#5 H5725 עֲדֻלָּ֖ם Adullam	13.68	N-???-L	tahot			transliterates
 6010003	Josh.10.3	24	168	173	λέγων	G3004	λέγω	V-PAP-NSM	0.9862	model	119.1	b	several parses	λέγων	2	G3004|λέγω|V-PAP-NSM|nt-form|189 ; G3004|λέγω|V-PAP-VSM|nt-form|1	G3004|λέγω|V-PAP-VSM|nt-form|1									
 6010004	Josh.10.4	0	0	5	δεῦτε	G1205	δεῦτε	INJ	0.9965	unique	inf	a	one reading	δεῦτε	1	G1205|δεῦτε|INJ|nt-form|13										
 6010004	Josh.10.4	1	7	14	ἀνάβητε	G305	ἀναβαίνω	V-2AAM-2P	0.9965	unique	inf	a	one reading	ἀνάβητε	1	G305|ἀναβαίνω|V-2AAM-2P|nt-form|1										
@@ -5271,7 +5271,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 6010005	Josh.10.5	3	16	21	πέντε	G4002	πέντε	A-NUI	0.9965	unique	inf	a	one reading	πέντε	1	G4002|πέντε|A-NUI|nt-form|38										
 6010005	Josh.10.5	4	22	30	βασιλεῖς	G935	βασιλεύς	N-NPM	0.9203	model	65.37	b	several parses	βασιλεῖσ	3	G935|βασιλεύς|N-NPM|nt-form|12 ; G935|βασιλεύς|N-APM|nt-form|4 ; G935|βασιλεύς|N-VPM|nt-form+paradigm|0	G935|βασιλεύς|N-APM|nt-form|4									
 6010005	Josh.10.5	5	31	34	τῶν	G3588	ὁ	T-GPM	0.8233	model	24.22	b	several parses	τῶν	3	G3588|ὁ|T-GPM|nt-form|848 ; G3588|ὁ|T-GPN|nt-form|264 ; G3588|ὁ|T-GPF|nt-form|147	G3588|ὁ|T-GPN|nt-form|264									
-6010005	Josh.10.5	6	35	45	Ἰεβουσαίων	H2983	Ἰεβουσαῖος		0.9895	hebrew-nearby	14.6831	d	name-like: no candidate	ἰεβουσαίων	0					6009001#22 H2983G יְבוּסִֽי Jebusite	14.68	N-GPM-LG	tahot			transliterates
+6010005	Josh.10.5	6	35	45	Ἰεβουσαίων	H2983	Ἰεβουσαῖος		0.9855	hebrew-nearby	14.6831	d	name-like: no candidate	ἰεβουσαίων	0					6009001#22 H2983G יְבוּסִֽי Jebusite	14.68	N-GPM-LG	tahot			transliterates
 6010005	Josh.10.5	7	47	55	βασιλεὺς	G935	βασιλεύς	N-NSM	0.9965	unique	inf	a	one reading	βασιλεύσ	1	G935|βασιλεύς|N-NSM|nt-form|21		G935|βασιλεύς|N-NSM-T|nt-form|27|lower case: not a title ; G935|βασιλεύς|N-VSM-T|nt-form|1|lower case: not a title								
 6010005	Josh.10.5	8	56	66	Ἱερουσαλὴμ	G2419	Ἱεροσόλυμα		0.9965	unique	inf	a	one reading	ἱερουσαλήμ	1	G2419|Ἱεροσόλυμα||nt-form|1										
 6010005	Josh.10.5	9	68	71	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
@@ -5285,7 +5285,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 6010005	Josh.10.5	17	125	130	Λαχὶς	H3923	Λαχίς		0.9950	hebrew-verse	12.8691	d	name-like: no candidate	λαχίσ	0					6010005#13 H3923 לָכִ֣ישׁ Lachish	12.87	N-???-L	tahot			transliterates
 6010005	Josh.10.5	18	132	135	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 6010005	Josh.10.5	19	136	144	βασιλεὺς	G935	βασιλεύς	N-NSM	0.9965	unique	inf	a	one reading	βασιλεύσ	1	G935|βασιλεύς|N-NSM|nt-form|21		G935|βασιλεύς|N-NSM-T|nt-form|27|lower case: not a title ; G935|βασιλεύς|N-VSM-T|nt-form|1|lower case: not a title								
-6010005	Josh.10.5	20	145	152	Ὀδολλάμ	H5725	Ὀδολλάμ		0.9395	hebrew-consistency	0	d	name-like: no candidate	ὀδολλάμ	0					6012015#5 H5725 עֲדֻלָּ֖ם Adullam	13.68	N-???-L	tahot			transliterates
+6010005	Josh.10.5	20	145	152	Ὀδολλάμ	H5725	Ὀδολλάμ		0.9355	hebrew-consistency	0	d	name-like: no candidate	ὀδολλάμ	0					6012015#5 H5725 עֲדֻלָּ֖ם Adullam	13.68	N-???-L	tahot			transliterates
 6010005	Josh.10.5	21	154	159	αὐτοὶ	G846	αὐτός	P-NPM	0.9965	unique	inf	a	one reading	αὐτοί	1	G846|αὐτός|P-NPM|nt-form|87										
 6010005	Josh.10.5	22	160	163	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 6010005	Josh.10.5	23	164	167	πᾶς	G3956	πᾶς	A-NSM	0.9940	model	162.2	b	several parses	πᾶσ	2	G3956|πᾶς|A-NSM|nt-form|98 ; G3956|πᾶς|A-VSM|nt-form|1	G3956|πᾶς|A-VSM|nt-form|1									
@@ -5733,7 +5733,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 6010023	Josh.10.23	23	149	152	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 6010023	Josh.10.23	24	153	156	τὸν	G3588	ὁ	T-ASM	0.9940	model	157.3	b	several parses	τόν	2	G3588|ὁ|T-ASM|nt-form|1638 ; G3588|ὁ|T-DSF|nt-form|1	G3588|ὁ|T-DSF|nt-form|1									
 6010023	Josh.10.23	25	157	164	βασιλέα	G935	βασιλεύς	N-ASM	0.9965	unique	inf	a	one reading	βασιλέα	1	G935|βασιλεύς|N-ASM|nt-form|11		G935|βασιλεύς|N-ASM-T|nt-form|4|lower case: not a title								
-6010023	Josh.10.23	26	165	172	Ὀδολλάμ	H5725	Ὀδολλάμ		0.9395	hebrew-consistency	0	d	name-like: no candidate	ὀδολλάμ	0					6012015#5 H5725 עֲדֻלָּ֖ם Adullam	13.68	N-???-L	tahot			transliterates
+6010023	Josh.10.23	26	165	172	Ὀδολλάμ	H5725	Ὀδολλάμ		0.9355	hebrew-consistency	0	d	name-like: no candidate	ὀδολλάμ	0					6012015#5 H5725 עֲדֻלָּ֖ם Adullam	13.68	N-???-L	tahot			transliterates
 6010024	Josh.10.24	0	0	3	Καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 6010024	Josh.10.24	1	4	8	ἐπεὶ	G1893	ἐπεί	CONJ	0.9965	unique	inf	a	one reading	ἐπεί	1	G1893|ἐπεί|CONJ|nt-form|27										
 6010024	Josh.10.24	2	9	17	ἐξήγαγον	G1806	ἐξάγω	V-2AAI-3P	0.7353	model	11.14	b	several parses	ἐξήγαγον	2	G1806|ἐξάγω|V-2AAI-1S|analyser|1 ; G1806|ἐξάγω|V-2AAI-3P|analyser|1	G1806|ἐξάγω|V-2AAI-1S|analyser|1									
@@ -6039,7 +6039,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 6010034	Josh.10.34	8	45	47	ἐκ	G1537	ἐκ	PREP	0.9965	unique	inf	a	one reading	ἐκ	1	G1537|ἐκ|PREP|nt-form|697										
 6010034	Josh.10.34	9	48	53	Λαχὶς	H3923	Λαχίς		0.9950	hebrew-verse	12.8691	d	name-like: no candidate	λαχίσ	0					6010034#6 H3923 לָּכִ֖ישׁ Lachish	12.87	N-G??-L	tahot			transliterates
 6010034	Josh.10.34	10	54	57	εἰς	G1519	εἰς	PREP	0.9965	unique	inf	a	one reading	εἰσ	1	G1519|εἰς|PREP|nt-form|1802										
-6010034	Josh.10.34	11	58	65	Ὀδολλὰμ	H5725	Ὀδολλάμ		0.9395	hebrew-consistency	0	d	name-like: no candidate	ὀδολλάμ	0					6012015#5 H5725 עֲדֻלָּ֖ם Adullam	13.68	N-???-L	tahot			transliterates
+6010034	Josh.10.34	11	58	65	Ὀδολλὰμ	H5725	Ὀδολλάμ		0.9355	hebrew-consistency	0	d	name-like: no candidate	ὀδολλάμ	0					6012015#5 H5725 עֲדֻלָּ֖ם Adullam	13.68	N-???-L	tahot			transliterates
 6010034	Josh.10.34	12	67	70	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 6010034	Josh.10.34	13	71	83	περιεκάθισεν	G8731	περικαθίζω	V-AAI-3S	0.9744	unique	inf	a	one reading	περιεκάθισεν	1	G8731|περικαθίζω|V-AAI-3S|analyser|1										
 6010034	Josh.10.34	14	84	89	αὐτὴν	G846	αὐτός	P-ASF	0.9735	model	53.8	c	several words	αὐτήν	2	G846|αὐτός|P-ASF|nt-form|142 ; G1438|ἑαυτοῦ|F-3ASF|nt-form|1	G1438|ἑαυτοῦ|F-3ASF|nt-form|1									
@@ -6111,7 +6111,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 6010037	Josh.10.37	18	98	104	τρόπον	G5158	τρόπος	N-ASM	0.9965	unique	inf	a	one reading	τρόπον	1	G5158|τρόπος|N-ASM|nt-form|10										
 6010037	Josh.10.37	19	105	113	ἐποίησαν	G4160	ποιέω	V-AAI-3P	0.9965	unique	inf	a	one reading	ἐποίησαν	1	G4160|ποιέω|V-AAI-3P|nt-form|15										
 6010037	Josh.10.37	20	114	117	τὴν	G3588	ὁ	T-ASF	0.9965	unique	inf	a	one reading	τήν	1	G3588|ὁ|T-ASF|nt-form|1579										
-6010037	Josh.10.37	21	118	125	Ὀδολλὰμ	H5725	Ὀδολλάμ		0.9395	hebrew-consistency	0	d	name-like: no candidate	ὀδολλάμ	0					6012015#5 H5725 עֲדֻלָּ֖ם Adullam	13.68	N-ASF-L	tahot			transliterates
+6010037	Josh.10.37	21	118	125	Ὀδολλὰμ	H5725	Ὀδολλάμ		0.9355	hebrew-consistency	0	d	name-like: no candidate	ὀδολλάμ	0					6012015#5 H5725 עֲדֻלָּ֖ם Adullam	13.68	N-ASF-L	tahot			transliterates
 6010037	Josh.10.37	22	127	139	ἐξωλόθρευσαν	G1842	ἐξολοθρεύω	V-AAI-3P	0.9744	unique	inf	a	one reading	ἐξωλόθρευσαν	1	G1842|ἐξολοθρεύω|V-AAI-3P|analyser|1										
 6010037	Josh.10.37	23	140	145	αὐτὴν	G846	αὐτός	P-ASF	0.9735	model	50.59	c	several words	αὐτήν	2	G846|αὐτός|P-ASF|nt-form|142 ; G1438|ἑαυτοῦ|F-3ASF|nt-form|1	G1438|ἑαυτοῦ|F-3ASF|nt-form|1									
 6010037	Josh.10.37	24	147	150	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
@@ -6978,7 +6978,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 6012007	Josh.12.7	2	10	12	οἱ	G3588	ὁ	T-NPM	0.9899	model	137.6	b	several parses	οἱ	2	G3588|ὁ|T-NPM|nt-form|1123 ; G3588|ὁ|T-VPM|nt-form|35	G3588|ὁ|T-VPM|nt-form|35									
 6012007	Josh.12.7	3	13	21	βασιλεῖς	G935	βασιλεύς	N-NPM	0.9203	model	90.06	b	several parses	βασιλεῖσ	3	G935|βασιλεύς|N-NPM|nt-form|12 ; G935|βασιλεύς|N-APM|nt-form|4 ; G935|βασιλεύς|N-VPM|nt-form+paradigm|0	G935|βασιλεύς|N-APM|nt-form|4									
 6012007	Josh.12.7	4	22	25	τῶν	G3588	ὁ	T-GPM	0.8233	model	24.22	b	several parses	τῶν	3	G3588|ὁ|T-GPM|nt-form|848 ; G3588|ὁ|T-GPN|nt-form|264 ; G3588|ὁ|T-GPF|nt-form|147	G3588|ὁ|T-GPN|nt-form|264									
-6012007	Josh.12.7	5	26	35	Ἀμοῤῥαίων	H567	Ἀμορραῖος		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἀμορραίων	0					1015016#9 H0567 אֱמֹרִ֖י Amorite	8.65	N-GPM-LG	tahot			transliterates
+6012007	Josh.12.7	5	26	35	Ἀμοῤῥαίων	H567	Ἀμορραῖος		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἀμορραίων	0					1015016#9 H0567 אֱמֹרִ֖י Amorite	8.65	N-GPM-LG	tahot			transliterates
 6012007	Josh.12.7	6	37	40	οὓς	G3739	ὅς, ἥ	R-APM	0.9965	unique	inf	a	one reading	οὕσ	1	G3739|ὅς, ἥ|R-APM|nt-form|53										
 6012007	Josh.12.7	7	41	48	ἀνεῖλεν	G337	ἀναιρέω	V-2AAI-3S	0.9965	unique	inf	a	one reading	ἀνεῖλεν	1	G337|ἀναιρέω|V-2AAI-3S|nt-form|2										
 6012007	Josh.12.7	8	49	55	Ἰησοῦς	G2424	Ἰησοῦς		0.9965	unique	inf	a	one reading	ἰησοῦσ	1	G2424|Ἰησοῦς||nt-form|511										
@@ -7118,7 +7118,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 6012022	Josh.12.22	4	31	34	τοῦ	G3588	ὁ	T-GSM	0.9420	model	25.29	c	several words	τοῦ	4	G3588|ὁ|T-GSM|nt-form|2028 ; G3588|ὁ|T-GSN|nt-form|622 ; G846|αὐτός|P-GSN|nt-form|1 ; G846|αὐτός|P-GSM|nt-form+paradigm|0	G3588|ὁ|T-GSN|nt-form|622									
 6012022	Josh.12.22	5	35	41	Χερμὲλ	H3760	Χερμέλ		0.9950	hebrew-verse	16.2479	d	name-like: no candidate	χερμέλ	0					6012022#6 H3760G כַּרְמֶ֖ל Carmel	16.25	N-GSM-L	tahot			transliterates
 6012023	Josh.12.23	0	0	7	βασιλέα	G935	βασιλεύς	N-ASM	0.9965	unique	inf	a	one reading	βασιλέα	1	G935|βασιλεύς|N-ASM|nt-form|11		G935|βασιλεύς|N-ASM-T|nt-form|4|lower case: not a title								
-6012023	Josh.12.23	1	8	15	Ὀδολλὰμ	H5725	Ὀδολλάμ		0.9895	hebrew-nearby	10.9386	d	name-like: no candidate	ὀδολλάμ	0		H3389			6012015#5 H5725 עֲדֻלָּ֖ם Adullam	13.68	N-???-L	tahot			transliterates
+6012023	Josh.12.23	1	8	15	Ὀδολλὰμ	H5725	Ὀδολλάμ		0.9855	hebrew-nearby	10.9386	d	name-like: no candidate	ὀδολλάμ	0		H3389			6012015#5 H5725 עֲדֻלָּ֖ם Adullam	13.68	N-???-L	tahot			transliterates
 6012023	Josh.12.23	2	16	19	τοῦ	G3588	ὁ	T-GSM	0.9420	model	23.8	c	several words	τοῦ	4	G3588|ὁ|T-GSM|nt-form|2028 ; G3588|ὁ|T-GSN|nt-form|622 ; G846|αὐτός|P-GSN|nt-form|1 ; G846|αὐτός|P-GSM|nt-form+paradigm|0	G3588|ὁ|T-GSN|nt-form|622									
 6012023	Josh.12.23	3	20	29	Φεννεαδὼρ							d	name-like: no candidate	φεννεαδώρ	0									no matching Hebrew name		
 6012023	Josh.12.23	4	31	38	βασιλέα	G935	βασιλεύς	N-ASM	0.9965	unique	inf	a	one reading	βασιλέα	1	G935|βασιλεύς|N-ASM|nt-form|11		G935|βασιλεύς|N-ASM-T|nt-form|4|lower case: not a title								
@@ -7164,7 +7164,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 6013002	Josh.13.2	8	49	55	Γεσιρὶ	H1651	Γεσιρί		0.9950	hebrew-verse	13.2958	d	name-like: no candidate	γεσιρί	0					6013002#8 H1651 גְּשׁוּרִֽי Geshurite	13.30	N-NSM-LG	tahot			transliterates
 6013002	Josh.13.2	9	57	60	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 6013002	Josh.13.2	10	61	62	ὁ	G3588	ὁ	T-NSM	0.9835	model	92.76	b	several parses	ὁ	2	G3588|ὁ|T-NSM|nt-form|3129 ; G3588|ὁ|T-VSM|nt-form|43	G3588|ὁ|T-VSM|nt-form|43									
-6013002	Josh.13.2	11	63	72	Χαναναῖος	H3669	Χαναναῖος		0.9895	hebrew-nearby	10.8698	d	name-like: no candidate	χαναναῖοσ	0		H5761			6013003#11 H3669A כְּנַעֲנִ֖י Canaanite	11.02	N-NSM-LG	tahot			transliterates
+6013002	Josh.13.2	11	63	72	Χαναναῖος	H3669	Χαναναῖος		0.9855	hebrew-nearby	10.8698	d	name-like: no candidate	χαναναῖοσ	0		H5761			6013003#11 H3669A כְּנַעֲנִ֖י Canaanite	11.02	N-NSM-LG	tahot			transliterates
 6013003	Josh.13.3	0	0	3	ἀπὸ	G575	ἀπό	PREP	0.9965	unique	inf	a	one reading	ἀπό	1	G575|ἀπό|PREP|nt-form|507										
 6013003	Josh.13.3	1	4	7	τῆς	G3588	ὁ	T-GSF	0.9965	unique	inf	a	one reading	τῆσ	1	G3588|ὁ|T-GSF|nt-form|1350										
 6013003	Josh.13.3	2	8	16	ἀοικήτου	G6384	ἀοίκητος	A-GSF	0.9188	model	55.81	b	several parses	ἀοικήτου	3	G6384|ἀοίκητος|A-GSM|analyser|1 ; G6384|ἀοίκητος|A-GSN|analyser|1 ; G6384|ἀοίκητος|A-GSF|analyser|0.6	G6384|ἀοίκητος|A-GSN|analyser|1									
@@ -7226,7 +7226,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 6013005	Josh.13.5	2	10	13	τὴν	G3588	ὁ	T-ASF	0.9965	unique	inf	a	one reading	τήν	1	G3588|ὁ|T-ASF|nt-form|1579										
 6013005	Josh.13.5	3	14	17	γῆν	G1093	γῆ	N-ASF	0.9965	unique	inf	a	one reading	γῆν	1	G1093|γῆ|N-ASF|nt-form|79										
 6013005	Josh.13.5	4	18	24	Γαλιὰθ							d	name-like: no candidate	γαλιάθ	0									no matching Hebrew name		
-6013005	Josh.13.5	5	25	35	Φυλιστιεὶμ	H6430	Φυλιστιείμ		0.9395	hebrew-consistency	0	d	name-like: no candidate	φυλιστιείμ	0					1010014#8 H6430H פְּלִשְׁתִּ֖ים Philistine	6.59	N-???-PG	tahot			transliterates
+6013005	Josh.13.5	5	25	35	Φυλιστιεὶμ	H6430	Φυλιστιείμ		0.9355	hebrew-consistency	0	d	name-like: no candidate	φυλιστιείμ	0					1010014#8 H6430H פְּלִשְׁתִּ֖ים Philistine	6.59	N-???-PG	tahot			transliterates
 6013005	Josh.13.5	6	37	40	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 6013005	Josh.13.5	7	41	46	πάντα	G3956	πᾶς	A-ASM	0.9096	model	38.17	b	several parses	πάντα	4	G3956|πᾶς|A-APN|nt-form|164 ; G3956|πᾶς|A-NPN|nt-form|87 ; G3956|πᾶς|A-ASM|nt-form|20 ; G3956|πᾶς|A-VPN|nt-form|1	G3956|πᾶς|A-APN|nt-form|164									
 6013005	Josh.13.5	8	47	50	τὸν	G3588	ὁ	T-ASM	0.9862	model	104.1	b	several parses	τόν	2	G3588|ὁ|T-ASM|nt-form|1638 ; G3588|ὁ|T-DSF|nt-form|1	G3588|ὁ|T-DSF|nt-form|1									
@@ -7435,7 +7435,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 6013013	Josh.13.13	10	56	62	Μαχατὶ	H4602	Μαχατί		0.9950	hebrew-verse	6.73551	d	name-like: no candidate	μαχατί	0		H4601			6013013#8 H4602 מַּעֲכָתִ֑י Maacathite	13.18	N-ASM-LG	tahot			transliterates
 6013013	Josh.13.13	11	64	67	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 6013013	Josh.13.13	12	68	71	τὸν	G3588	ὁ	T-ASM	0.9862	model	102.7	b	several parses	τόν	2	G3588|ὁ|T-ASM|nt-form|1638 ; G3588|ὁ|T-DSF|nt-form|1	G3588|ὁ|T-DSF|nt-form|1									
-6013013	Josh.13.13	13	72	81	Χαναναῖον	H3669	Χαναναῖος		0.9395	hebrew-consistency	0	d	name-like: no candidate	χαναναῖον	0					2023023#10 H3669A כְּנַעֲנִ֔י Canaanite	12.02	N-ASM-LG	tahot			transliterates
+6013013	Josh.13.13	13	72	81	Χαναναῖον	H3669	Χαναναῖος		0.9355	hebrew-consistency	0	d	name-like: no candidate	χαναναῖον	0					2023023#10 H3669A כְּנַעֲנִ֔י Canaanite	12.02	N-ASM-LG	tahot			transliterates
 6013013	Josh.13.13	14	83	86	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 6013013	Josh.13.13	15	87	94	κατῷκει	G2730	κατοικέω	V-IAI-3S	0.9744	unique	inf	a	one reading	κατῷκει	1	G2730|κατοικέω|V-IAI-3S|analyser|0.3										
 6013013	Josh.13.13	16	95	103	βασιλεὺς	G935	βασιλεύς	N-NSM	0.9965	unique	inf	a	one reading	βασιλεύσ	1	G935|βασιλεύς|N-NSM|nt-form|21		G935|βασιλεύς|N-NSM-T|nt-form|27|lower case: not a title ; G935|βασιλεύς|N-VSM-T|nt-form|1|lower case: not a title								
@@ -7481,7 +7481,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 6013014	Josh.13.14	27	172	178	Ἰσραὴλ	G2474	Ἰσραήλ		0.9965	unique	inf	a	one reading	ἰσραήλ	1	G2474|Ἰσραήλ||nt-form|69										
 6013014	Josh.13.14	28	179	181	ἐν	G1722	ἐν	PREP	0.9965	unique	inf	a	one reading	ἐν	1	G1722|ἐν|PREP|nt-form|2829										
 6013014	Josh.13.14	29	182	188	Ἀραβὼθ	G6521	Ἀραβώθ		0.9305	unique	inf	a	one reading	ἀραβώθ	1	G6521|Ἀραβώθ||tbesg|1										
-6013014	Josh.13.14	30	189	193	Μωὰβ	H4124	Μωάβ		0.9895	hebrew-nearby	12.0248	d	name-like: no candidate	μωάβ	0		H4956			6013032#6 H4124I מוֹאָ֑ב of Moab	12.86	N-???-L	tahot			transliterates
+6013014	Josh.13.14	30	189	193	Μωὰβ	H4124	Μωάβ		0.9855	hebrew-nearby	12.0248	d	name-like: no candidate	μωάβ	0		H4956			6013032#6 H4124I מוֹאָ֑ב of Moab	12.86	N-???-L	tahot			transliterates
 6013014	Josh.13.14	31	194	196	ἐν	G1722	ἐν	PREP	0.9965	unique	inf	a	one reading	ἐν	1	G1722|ἐν|PREP|nt-form|2829										
 6013014	Josh.13.14	32	197	199	τῷ	G3588	ὁ	T-DSN	0.7052	model	13.3	b	several parses	τῷ	2	G3588|ὁ|T-DSM|nt-form|863 ; G3588|ὁ|T-DSN|nt-form|424	G3588|ὁ|T-DSM|nt-form|863									
 6013014	Josh.13.14	33	200	205	πέραν	G4008	πέραν	PREP	0.9965	unique	inf	a	one reading	πέραν	1	G4008|πέραν|PREP|nt-form|23										
@@ -7543,13 +7543,13 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 6013017	Josh.13.17	17	89	94	οἴκου	G3624	οἶκος	N-GSM	0.9965	unique	inf	a	one reading	οἴκου	1	G3624|οἶκος|N-GSM|nt-form|12										
 6013017	Josh.13.17	18	95	102	Μεελβὼθ							d	name-like: no candidate	μεελβώθ	0									ambiguous between Hebrew names; a Hebrew name of the verse may be its counterpart		
 6013018	Josh.13.18	0	0	3	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
-6013018	Josh.13.18	1	4	9	Βασὰν	H1316	Βασάν		0.9395	hebrew-consistency	0	d	name-like: only common readings	βασάν	0			G6647|βαίνω|V-2AAP-ASF|analyser|0.3|capitalised mid-sentence: a name or title		4021033#4 H1316 בָּשָׁ֑ן Bashan	11.98	N-???-L	tahot			transliterates
+6013018	Josh.13.18	1	4	9	Βασὰν	H1316	Βασάν		0.9355	hebrew-consistency	0	d	name-like: only common readings	βασάν	0			G6647|βαίνω|V-2AAP-ASF|analyser|0.3|capitalised mid-sentence: a name or title		4021033#4 H1316 בָּשָׁ֑ן Bashan	11.98	N-???-L	tahot			transliterates
 6013018	Josh.13.18	2	11	14	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 6013018	Josh.13.18	3	15	23	Βακεδμὼθ	H6932	Βακεδμώθ		0.8406	hebrew-verse	8.7685	d	name-like: no candidate	βακεδμώθ	0					6013018#2 H6932 קְדֵמֹ֖ת Kedemoth	8.77	N-???-L	tahot			transliterates
 6013018	Josh.13.18	4	25	28	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 6013018	Josh.13.18	5	29	36	Μαιφαὰδ	H4158	Μαιφαάδ		0.9320	hebrew-verse	9.39631	d	name-like: no candidate	μαιφαάδ	0					6013018#3 H4158 מֵפָֽעַת Mephaath	9.40	N-???-L	tahot			transliterates
 6013018	Josh.13.18	6	38	41	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
-6013018	Josh.13.18	7	43	51	Καριθαὶμ	H7156	Καριθαίμ		0.9895	hebrew-nearby	16.138	e	no candidate	καριθαίμ	0					6013019#1 H7156G קִרְיָתַ֣יִם Kiriathaim	16.14	N-???-L	tahot			transliterates
+6013018	Josh.13.18	7	43	51	Καριθαὶμ	H7156	Καριθαίμ		0.9855	hebrew-nearby	16.138	e	no candidate	καριθαίμ	0					6013019#1 H7156G קִרְיָתַ֣יִם Kiriathaim	16.14	N-???-L	tahot			transliterates
 6013019	Josh.13.19	0	0	3	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 6013019	Josh.13.19	1	4	10	Σεβαμὰ	H7643	Σεβαμά		0.9320	hebrew-verse	11.5837	d	name-like: no candidate	σεβαμά	0					6013019#2 H7643H שִׂבְמָ֔ה Sibmah	11.58	N-???-L	tahot			transliterates
 6013019	Josh.13.19	2	12	15	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
@@ -7684,7 +7684,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 6013026	Josh.13.26	4	19	25	Ἀραβὼθ	G6521	Ἀραβώθ		0.9305	unique	inf	a	one reading	ἀραβώθ	1	G6521|Ἀραβώθ||tbesg|1										
 6013026	Josh.13.26	5	26	30	κατὰ	G2596	κατά	PREP	0.9965	unique	inf	a	one reading	κατά	1	G2596|κατά|PREP|nt-form|338										
 6013026	Josh.13.26	6	31	34	τὴν	G3588	ὁ	T-ASF	0.9965	unique	inf	a	one reading	τήν	1	G3588|ὁ|T-ASF|nt-form|1579										
-6013026	Josh.13.26	7	35	42	Μασσηφὰ	H4709	Μασσηφά		0.9395	hebrew-consistency	0	d	name-like: no candidate	μασσηφά	0					7011011#19 H4709H מִּצְפָּֽה Mizpah	11.87	N-ASF-L	tahot			transliterates
+6013026	Josh.13.26	7	35	42	Μασσηφὰ	H4709	Μασσηφά		0.9355	hebrew-consistency	0	d	name-like: no candidate	μασσηφά	0					7011011#19 H4709H מִּצְפָּֽה Mizpah	11.87	N-ASF-L	tahot			transliterates
 6013026	Josh.13.26	8	44	47	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 6013026	Josh.13.26	9	48	55	Βοτανὶμ	H993	Βοτανίμ		0.9950	hebrew-verse	12.4693	d	name-like: no candidate	βοτανίμ	0		H4266			6013026#5 H0993 בְטֹנִ֑ים Betonim	16.64	N-???-L	tahot			transliterates
 6013026	Josh.13.26	10	57	60	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
@@ -7692,7 +7692,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 6013026	Josh.13.26	12	66	69	ἕως	G2193	ἕως	PREP	0.9965	unique	inf	a	one reading	ἕωσ	1	G2193|ἕως|PREP|nt-form|148										
 6013026	Josh.13.26	13	70	73	τῶν	G3588	ὁ	T-GPN	0.8828	model	60.89	b	several parses	τῶν	3	G3588|ὁ|T-GPM|nt-form|848 ; G3588|ὁ|T-GPN|nt-form|264 ; G3588|ὁ|T-GPF|nt-form|147	G3588|ὁ|T-GPM|nt-form|848									
 6013026	Josh.13.26	14	74	79	ὁρίων	G3725	ὅριον	N-GPN	0.9965	unique	inf	a	one reading	ὁρίων	1	G3725|ὅριον|N-GPN|nt-form|6										
-6013026	Josh.13.26	15	80	86	Δαιβὼν	H1769	Δαιβών		0.9395	hebrew-consistency	0	d	name-like: no candidate	δαιβών	0					4021030#5 H1769G דִּיב֑וֹן Dibon	9.53	N-???-L	tahot			transliterates
+6013026	Josh.13.26	15	80	86	Δαιβὼν	H1769	Δαιβών		0.9355	hebrew-consistency	0	d	name-like: no candidate	δαιβών	0					4021030#5 H1769G דִּיב֑וֹן Dibon	9.53	N-???-L	tahot			transliterates
 6013027	Josh.13.27	0	0	3	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 6013027	Josh.13.27	1	4	10	Ἐναδὼμ							d	name-like: no candidate	ἐναδώμ	0									no matching Hebrew name		
 6013027	Josh.13.27	2	11	14	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
@@ -8185,7 +8185,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 6014013	Josh.14.13	9	54	57	υἱῷ	G5207	υἱός	N-DSM	0.9965	unique	inf	a	one reading	υἱῷ	1	G5207|υἱός|N-DSM|nt-form|14		G5207|υἱός|N-DSM-T|nt-form|1|lower case: not a title								
 6014013	Josh.14.13	10	58	64	Ἰεφονῆ	H3312	Ἰεφονῆ		0.9950	hebrew-verse	15.3622	d	name-like: no candidate	ἰεφονῆ	0					6014013#8 H3312G יְפֻנֶּ֖ה Jephunneh	15.36	N-?SM-P	tahot			transliterates
 6014013	Josh.14.13	11	65	68	υἱῷ	G5207	υἱός	N-DSM	0.9965	unique	inf	a	one reading	υἱῷ	1	G5207|υἱός|N-DSM|nt-form|14		G5207|υἱός|N-DSM-T|nt-form|1|lower case: not a title								
-6014013	Josh.14.13	12	69	74	Κενὲζ	H7073	Κενέζ		0.9395	hebrew-consistency	0	d	name-like: no candidate	κενέζ	0					1036011#8 H7073G קְנַֽז Kenaz	15.25	N-?SM-P	tahot			transliterates
+6014013	Josh.14.13	12	69	74	Κενὲζ	H7073	Κενέζ		0.9355	hebrew-consistency	0	d	name-like: no candidate	κενέζ	0					1036011#8 H7073G קְנַֽז Kenaz	15.25	N-?SM-P	tahot			transliterates
 6014013	Josh.14.13	13	75	77	ἐν	G1722	ἐν	PREP	0.9965	unique	inf	a	one reading	ἐν	1	G1722|ἐν|PREP|nt-form|2829										
 6014013	Josh.14.13	14	78	83	κλήρῳ	G2819	κλῆρος	N-DSM	0.9744	unique	inf	a	one reading	κλήρῳ	1	G2819|κλῆρος|N-DSM|analyser|1										
 6014014	Josh.14.14	0	0	3	Διὰ	G1223	διά	PREP	0.9965	unique	inf	a	one reading	διά	1	G1223|διά|PREP|nt-form|535										
@@ -8224,7 +8224,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 6014015	Josh.14.15	6	26	28	τὸ	G3588	ὁ	T-ASN	0.8462	model	38.93	b	several parses	τό	3	G3588|ὁ|T-ASN|nt-form|1135 ; G3588|ὁ|T-NSN|nt-form|614 ; G3588|ὁ|T-VSN|nt-form|6	G3588|ὁ|T-NSN|nt-form|614									
 6014015	Josh.14.15	7	29	37	πρότερον	G4387	πρότερος	A-ASN-C	0.9435	model	26.82	c	several words	πρότερον	3	G4386|πρότερον|ADV-C|nt-form|5 ; G4387|πρότερος|A-ASN-C|nt-form|5 ; G4387|πρότερος|A-NSN-C|nt-form+paradigm|0	G4386|πρότερον|ADV-C|nt-form|5									
 6014015	Josh.14.15	8	38	43	πόλις	G4172	πόλις	N-NSF	0.9862	model	119	b	several parses	πόλισ	2	G4172|πόλις|N-NSF|nt-form|20 ; G4172|πόλις|N-VSF|nt-form|3	G4172|πόλις|N-VSF|nt-form|3									
-6014015	Josh.14.15	9	44	49	Ἀργὸβ	H709	Ἀργόβ		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἀργόβ	0					5003004#18 H0709G אַרְגֹּ֔ב Argob	14.57	N-???-L	tahot			transliterates
+6014015	Josh.14.15	9	44	49	Ἀργὸβ	H709	Ἀργόβ		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἀργόβ	0					5003004#18 H0709G אַרְגֹּ֔ב Argob	14.57	N-???-L	tahot			transliterates
 6014015	Josh.14.15	10	51	61	μητρόπολις	G3390	μητρόπολις	N-NSF	0.9965	unique	inf	a	one reading	μητρόπολισ	1	G3390|μητρόπολις|N-NSF|nt-form|1										
 6014015	Josh.14.15	11	62	65	τῶν	G3588	ὁ	T-GPM	0.5960	model	6.63	b	several parses	τῶν	3	G3588|ὁ|T-GPM|nt-form|848 ; G3588|ὁ|T-GPN|nt-form|264 ; G3588|ὁ|T-GPF|nt-form|147	G3588|ὁ|T-GPN|nt-form|264									
 6014015	Josh.14.15	12	66	72	Ἐνακὶμ	H6062	Ἐνακίμ		0.8406	hebrew-verse	8.89334	d	name-like: no candidate	ἐνακίμ	0					6014015#8 H6062 עֲנָקִ֖ים Anakim	8.89	N-GPM-PG	tahot			transliterates
@@ -8254,7 +8254,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 6015001	Josh.15.1	16	86	92	ἐρήμου	G2048	ἔρημος	A-GSF	0.9965	unique	inf	a	one reading	ἐρήμου	1	G2048|ἔρημος|A-GSF|nt-form|2										
 6015001	Josh.15.1	17	93	96	Σὶν	H6790	Σίν		0.8406	hebrew-verse	8.46925	d	name-like: only common readings	σίν	0			G20490|ζῶ|V-FAN|analyser|0.24|capitalised mid-sentence: a name or title		6015001#11 H6790 צִ֛ן Zin	8.47	N-???-L	tahot			transliterates
 6015001	Josh.15.1	18	97	100	ἕως	G2193	ἕως	PREP	0.9965	unique	inf	a	one reading	ἕωσ	1	G2193|ἕως|PREP|nt-form|148										
-6015001	Josh.15.1	19	101	106	Κάδης	H6947	Κάδης		0.9895	hebrew-nearby	11.0545	d	name-like: no candidate	κάδησ	0					6015003#10 H6947 קָדֵ֣שׁ בַּרְנֵ֑עַ Kadesh-barnea (the word קָדֵשׁ)	11.05	N-???-L	tahot			transliterates
+6015001	Josh.15.1	19	101	106	Κάδης	H6947	Κάδης		0.9855	hebrew-nearby	11.0545	d	name-like: no candidate	κάδησ	0					6015003#10 H6947 קָדֵ֣שׁ בַּרְנֵ֑עַ Kadesh-barnea (the word קָדֵשׁ)	11.05	N-???-L	tahot			transliterates
 6015001	Josh.15.1	20	107	111	πρὸς	G4314	πρός	PREP	0.9965	unique	inf	a	one reading	πρόσ	1	G4314|πρός|PREP|nt-form|734										
 6015001	Josh.15.1	21	112	116	Λίβα	G3047	λίψ	N-ASM	0.9965	unique	inf	a	capitalised common word	λίβα	1	G3047|λίψ|N-ASM|nt-form|1		G3047|λίψ|N-ASM|nt-form|1|capitalised mid-sentence: a name or title ; G3047|λίψ|N-ASM|analyser|1|capitalised mid-sentence: a name or title ; G3047|λίψ|N-ASM|nt-tolerant|1|capitalised mid-sentence: a name or title						a common word Brenton capitalises: tagged from its lower-case readings (no Hebrew name for it)		
 6015002	Josh.15.2	0	0	3	Καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
@@ -8543,7 +8543,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 6015011	Josh.15.11	20	121	124	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 6015011	Josh.15.11	21	125	134	διεκβαλεῖ	G6913	διεκβάλλω	V-FAI-3S	0.9188	model	56.21	b	several parses	διεκβαλεῖ	3	G6913|διεκβάλλω|V-FAI-3S|analyser|1 ; G6913|διεκβάλλω|V-FMI-2S|analyser|0.5 ; G6913|διεκβάλλω|V-FDI-2S|analyser|0.3333	G6913|διεκβάλλω|V-FDI-2S|analyser|0.3333									
 6015011	Josh.15.11	22	135	138	ἐπὶ	G1909	ἐπί	PREP	0.9965	unique	inf	a	one reading	ἐπί	1	G1909|ἐπί|PREP|nt-form|675										
-6015011	Josh.15.11	23	139	144	Λεβνὰ	H3841	Λεβνά		0.9895	hebrew-nearby	8.56644	d	name-like: no candidate	λεβνά	0		H8553			6015042#1 H3841H לִבְנָ֥ה Libnah	13.36	N-???-L	tahot			transliterates
+6015011	Josh.15.11	23	139	144	Λεβνὰ	H3841	Λεβνά		0.9855	hebrew-nearby	8.56644	d	name-like: no candidate	λεβνά	0		H8553			6015042#1 H3841H לִבְנָ֥ה Libnah	13.36	N-???-L	tahot			transliterates
 6015011	Josh.15.11	24	146	149	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 6015011	Josh.15.11	25	150	155	ἔσται	G1510	εἰμί	V-FDI-3S	0.9965	unique	inf	a	one reading	ἔσται	1	G1510|εἰμί|V-FDI-3S|nt-form|119										
 6015011	Josh.15.11	26	156	157	ἡ	G3588	ὁ	T-NSF	0.9940	model	158.6	b	several parses	ἡ	2	G3588|ὁ|T-NSF|nt-form|1000 ; G3588|ὁ|T-VSF|nt-form|13	G3588|ὁ|T-VSF|nt-form|13									
@@ -8604,7 +8604,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 6015014	Josh.15.14	2	17	24	ἐκεῖθεν	G1564	ἐκεῖθεν	ADV	0.9965	unique	inf	a	one reading	ἐκεῖθεν	1	G1564|ἐκεῖθεν|ADV|nt-form|28										
 6015014	Josh.15.14	3	25	30	Χάλεβ	H3612	Χάλεβ		0.9950	hebrew-verse	15.5969	d	name-like: no candidate	χάλεβ	0					6015014#3 H3612G כָּלֵ֔ב Caleb	15.60	N-?SM-P	tahot			transliterates
 6015014	Josh.15.14	4	31	35	υἱὸς	G5207	υἱός	N-NSM	0.9965	unique	inf	a	one reading	υἱόσ	1	G5207|υἱός|N-NSM|nt-form|114		G5207|υἱός|N-NSM-T|nt-form|50|lower case: not a title								
-6015014	Josh.15.14	5	36	42	Ἰεφονὴ	H3312	Ἰεφονῆ		0.9895	hebrew-nearby	14.3622	d	name-like: no candidate	ἰεφονή	0					6015013#3 H3312G יְפֻנֶּ֗ה Jephunneh	14.36	N-?SM-P	tahot			transliterates
+6015014	Josh.15.14	5	36	42	Ἰεφονὴ	H3312	Ἰεφονῆ		0.9855	hebrew-nearby	14.3622	d	name-like: no candidate	ἰεφονή	0					6015013#3 H3312G יְפֻנֶּ֗ה Jephunneh	14.36	N-?SM-P	tahot			transliterates
 6015014	Josh.15.14	6	43	47	τοὺς	G3588	ὁ	T-APM	0.9965	unique	inf	a	one reading	τούσ	1	G3588|ὁ|T-APM|nt-form|747										
 6015014	Josh.15.14	7	48	53	τρεῖς	G5140	τρεῖς, τρία	A-APM	0.9521	model	100.3	b	several parses	τρεῖσ	7	G5140|τρεῖς, τρία|A-APF|nt-form|19 ; G5140|τρεῖς, τρία|A-NPM|nt-form|12 ; G5140|τρεῖς, τρία|A-APM|nt-form|9 ; G5140|τρεῖς, τρία|A-NPF|nt-form|4 ; G5140|τρεῖς, τρία|A-NUI|nt-form|1 ; G5140|τρεῖς, τρία|A-VPF|nt-form+paradigm|0 ; G5140|τρεῖς, τρία|A-VPM|nt-form+paradigm|0	G5140|τρεῖς, τρία|A-APF|nt-form|19									
 6015014	Josh.15.14	8	54	59	υἱοὺς	G5207	υἱός	N-APM	0.9965	unique	inf	a	one reading	υἱούσ	1	G5207|υἱός|N-APM|nt-form|14										
@@ -8619,7 +8619,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 6015015	Josh.15.15	0	0	3	Καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 6015015	Josh.15.15	1	4	9	ἀνέβη	G305	ἀναβαίνω	V-2AAI-3S	0.9965	unique	inf	a	one reading	ἀνέβη	1	G305|ἀναβαίνω|V-2AAI-3S|nt-form|22										
 6015015	Josh.15.15	2	10	17	ἐκεῖθεν	G1564	ἐκεῖθεν	ADV	0.9965	unique	inf	a	one reading	ἐκεῖθεν	1	G1564|ἐκεῖθεν|ADV|nt-form|28										
-6015015	Josh.15.15	3	18	23	Χάλεβ	H3612	Χάλεβ		0.9895	hebrew-nearby	14.5969	d	name-like: no candidate	χάλεβ	0					6015014#3 H3612G כָּלֵ֔ב Caleb	14.60	N-?SM-P	tahot			transliterates
+6015015	Josh.15.15	3	18	23	Χάλεβ	H3612	Χάλεβ		0.9855	hebrew-nearby	14.5969	d	name-like: no candidate	χάλεβ	0					6015014#3 H3612G כָּלֵ֔ב Caleb	14.60	N-?SM-P	tahot			transliterates
 6015015	Josh.15.15	4	24	27	ἐπὶ	G1909	ἐπί	PREP	0.9965	unique	inf	a	one reading	ἐπί	1	G1909|ἐπί|PREP|nt-form|675										
 6015015	Josh.15.15	5	28	32	τοὺς	G3588	ὁ	T-APM	0.9965	unique	inf	a	one reading	τούσ	1	G3588|ὁ|T-APM|nt-form|747										
 6015015	Josh.15.15	6	33	45	κατοικοῦντας	G2730	κατοικέω	V-PAP-APM	0.9965	unique	inf	a	one reading	κατοικοῦντασ	1	G2730|κατοικέω|V-PAP-APM|nt-form|9										
@@ -8754,11 +8754,11 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 6015021	Josh.15.21	18	104	107	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 6015021	Josh.15.21	19	108	111	Ἀρὰ	G685	ἀρά	N-NSF	0.9677	model	68.34	b	capitalised common word	ἀρά	2	G685|ἀρά|N-NSF|analyser|1 ; G685|ἀρά|N-VSF|analyser|1	G685|ἀρά|N-VSF|analyser|1	G685|ἀρά|N-NSF|analyser|1|capitalised mid-sentence: a name or title ; G685|ἀρά|N-VSF|analyser|1|capitalised mid-sentence: a name or title ; G686|ἄρα|CONJ|nt-tolerant|50|capitalised mid-sentence: a name or title ; G687|ἆρα|PRT-N|nt-tolerant|3|capitalised mid-sentence: a name or title						a common word Brenton capitalises: tagged from its lower-case readings (no Hebrew name for it)		
 6015021	Josh.15.21	20	113	116	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
-6015021	Josh.15.21	21	117	121	Ἀσὼρ	H2674	Ἀσώρ		0.9895	hebrew-nearby	9.18393	d	name-like: no candidate	ἀσώρ	0					6015023#2 H2674H חָצ֖וֹר Hazor	9.18	N-???-L	tahot			transliterates
+6015021	Josh.15.21	21	117	121	Ἀσὼρ	H2674	Ἀσώρ		0.9855	hebrew-nearby	9.18393	d	name-like: no candidate	ἀσώρ	0					6015023#2 H2674H חָצ֖וֹר Hazor	9.18	N-???-L	tahot			transliterates
 6015022	Josh.15.22	0	0	3	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 6015022	Josh.15.22	1	4	8	Ἰκὰμ							d	name-like: no candidate	ἰκάμ	0									no matching Hebrew name; a Hebrew name of the verse may be its counterpart		
 6015022	Josh.15.22	2	10	13	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
-6015022	Josh.15.22	3	14	19	Ῥεγμὰ	H7484	Ῥεγμά		0.9395	hebrew-consistency	0	d	name-like: no candidate	ρεγμά	0					1010007#6 H7484G רַעְמָ֖ה Raamah	10.64	N-?SM-P	tahot			transliterates
+6015022	Josh.15.22	3	14	19	Ῥεγμὰ	H7484	Ῥεγμά		0.9355	hebrew-consistency	0	d	name-like: no candidate	ρεγμά	0					1010007#6 H7484G רַעְמָ֖ה Raamah	10.64	N-?SM-P	tahot			transliterates
 6015022	Josh.15.22	4	21	24	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 6015022	Josh.15.22	5	25	31	Ἀρουὴλ							d	name-like: no candidate	ἀρουήλ	0									no matching Hebrew name		
 6015023	Josh.15.23	0	0	3	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
@@ -8809,7 +8809,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 6015030	Josh.15.30	0	0	3	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 6015030	Josh.15.30	1	4	12	Ἐλβωϋδὰδ	H513	Ἐλβωυδάδ		0.8406	hebrew-verse	4.28776	d	name-like: no candidate	ἐλβωυδάδ	0					6015030#1 H0513 אֶלְתּוֹלַ֥ד Eltolad	4.29	N-???-L	tahot			transliterates
 6015030	Josh.15.30	2	14	17	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
-6015030	Josh.15.30	3	18	24	Βαιθὴλ	H1008	Βαιθήλ		0.9895	hebrew-nearby	6.52906	d	name-like: no candidate	βαιθήλ	0		H7154			6016001#14 H1008G בֵּֽית אֵֽל Bethel	12.43	N-???-L	tahot			transliterates
+6015030	Josh.15.30	3	18	24	Βαιθὴλ	H1008	Βαιθήλ		0.9855	hebrew-nearby	6.52906	d	name-like: no candidate	βαιθήλ	0		H7154			6016001#14 H1008G בֵּֽית אֵֽל Bethel	12.43	N-???-L	tahot			transliterates
 6015030	Josh.15.30	4	26	29	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 6015030	Josh.15.30	5	30	34	Ἑρμὰ	H2767	Ἑρμά		0.8406	hebrew-verse	7.61636	d	name-like: no candidate	ἑρμά	0					6015030#3 H2767 חָרְמָֽה Hormah	7.62	N-NSF-L	tahot			transliterates
 6015031	Josh.15.31	0	0	3	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
@@ -9198,7 +9198,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 6016001	Josh.16.1	22	125	131	ἔρημον	G2048	ἔρημος	A-ASF	0.9637	model	50.73	b	several parses	ἔρημον	2	G2048|ἔρημος|A-ASF|nt-form|8 ; G2048|ἔρημος|A-ASM|nt-form|6	G2048|ἔρημος|A-ASM|nt-form|6									
 6016001	Josh.16.1	23	133	136	εἰς	G1519	εἰς	PREP	0.9965	unique	inf	a	one reading	εἰσ	1	G1519|εἰς|PREP|nt-form|1802										
 6016001	Josh.16.1	24	137	143	Βαιθὴλ	H1008	Βαιθήλ		0.9950	hebrew-verse	12.431	d	name-like: no candidate	βαιθήλ	0					6016001#14 H1008G בֵּֽית אֵֽל Bethel	12.43	N-???-L	tahot			transliterates
-6016001	Josh.16.1	25	144	149	Λουζά	H3870	Λουζά		0.9895	hebrew-nearby	10.4549	d	name-like: no candidate	λουζά	0					6016002#4 H3870H ל֑וּזָ Luz	10.45	N-???-L	tahot			transliterates
+6016001	Josh.16.1	25	144	149	Λουζά	H3870	Λουζά		0.9855	hebrew-nearby	10.4549	d	name-like: no candidate	λουζά	0					6016002#4 H3870H ל֑וּזָ Luz	10.45	N-???-L	tahot			transliterates
 6016002	Josh.16.2	0	0	3	Καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 6016002	Josh.16.2	1	4	15	ἐξελεύσεται	G1831	ἐξέρχομαι	V-FDI-3S	0.9965	unique	inf	a	one reading	ἐξελεύσεται	1	G1831|ἐξέρχομαι|V-FDI-3S|nt-form|3										
 6016002	Josh.16.2	2	16	19	εἰς	G1519	εἰς	PREP	0.9965	unique	inf	a	one reading	εἰσ	1	G1519|εἰς|PREP|nt-form|1802										
@@ -9395,7 +9395,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 6016010	Josh.16.10	36	215	225	Χαναναίους	H3669	Χαναναῖος		0.9950	hebrew-verse	12.0239	d	name-like: no candidate	χαναναίουσ	0					6016010#4 H3669A כְּנַעֲנִ֖י Canaanite	12.02	N-APM-LG	tahot			transliterates
 6016010	Josh.16.10	37	227	230	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 6016010	Josh.16.10	38	231	235	τοὺς	G3588	ὁ	T-APM	0.9965	unique	inf	a	one reading	τούσ	1	G3588|ὁ|T-APM|nt-form|747										
-6016010	Josh.16.10	39	236	246	Φερεζαίους	H6522	Φερεζαῖος		0.9895	hebrew-nearby	16.136	d	name-like: no candidate	φερεζαίουσ	0		H1046			6017015#15 H6522 פְּרִזִּ֖י Perizzite	16.56	N-APM-LG	tahot			transliterates
+6016010	Josh.16.10	39	236	246	Φερεζαίους	H6522	Φερεζαῖος		0.9855	hebrew-nearby	16.136	d	name-like: no candidate	φερεζαίουσ	0		H1046			6017015#15 H6522 פְּרִזִּ֖י Perizzite	16.56	N-APM-LG	tahot			transliterates
 6016010	Josh.16.10	40	248	251	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 6016010	Josh.16.10	41	252	256	τοὺς	G3588	ὁ	T-APM	0.9965	unique	inf	a	one reading	τούσ	1	G3588|ὁ|T-APM|nt-form|747										
 6016010	Josh.16.10	42	257	269	κατοικοῦντας	G2730	κατοικέω	V-PAP-APM	0.9965	unique	inf	a	one reading	κατοικοῦντασ	1	G2730|κατοικέω|V-PAP-APM|nt-form|9										
@@ -9460,7 +9460,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 6017002	Josh.17.2	17	102	105	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 6017002	Josh.17.2	18	106	110	τοῖς	G3588	ὁ	T-DPM	0.9835	model	90.36	b	several parses	τοῖσ	2	G3588|ὁ|T-DPM|nt-form|472 ; G3588|ὁ|T-DPN|nt-form|167	G3588|ὁ|T-DPN|nt-form|167									
 6017002	Josh.17.2	19	111	116	υἱοῖς	G5207	υἱός	N-DPM	0.9965	unique	inf	a	one reading	υἱοῖσ	1	G5207|υἱός|N-DPM|nt-form|7										
-6017002	Josh.17.2	20	117	123	Ἰεζιὴλ	H3166	Ἰεζιήλ		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἰεζιήλ	0					13012004#2 H3166G יַחֲזִיאֵל֙ Jahaziel	14.02	N-?SM-P	tahot			transliterates
+6017002	Josh.17.2	20	117	123	Ἰεζιὴλ	H3166	Ἰεζιήλ		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἰεζιήλ	0					13012004#2 H3166G יַחֲזִיאֵל֙ Jahaziel	14.02	N-?SM-P	tahot			transliterates
 6017002	Josh.17.2	21	125	128	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 6017002	Josh.17.2	22	129	133	τοῖς	G3588	ὁ	T-DPM	0.9835	model	90.36	b	several parses	τοῖσ	2	G3588|ὁ|T-DPM|nt-form|472 ; G3588|ὁ|T-DPN|nt-form|167	G3588|ὁ|T-DPN|nt-form|167									
 6017002	Josh.17.2	23	134	139	υἱοῖς	G5207	υἱός	N-DPM	0.9965	unique	inf	a	one reading	υἱοῖσ	1	G5207|υἱός|N-DPM|nt-form|7										
@@ -10291,7 +10291,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 6018017	Josh.18.17	1	4	15	διελεύσεται	G1330	διέρχομαι	V-FDI-3S	0.9965	unique	inf	a	one reading	διελεύσεται	1	G1330|διέρχομαι|V-FDI-3S|nt-form|1										
 6018017	Josh.18.17	2	16	19	ἐπὶ	G1909	ἐπί	PREP	0.9965	unique	inf	a	one reading	ἐπί	1	G1909|ἐπί|PREP|nt-form|675										
 6018017	Josh.18.17	3	20	25	πηγὴν	G4077	πηγή	N-ASF	0.9744	unique	inf	a	one reading	πηγήν	1	G4077|πηγή|N-ASF|analyser|1										
-6018017	Josh.18.17	4	26	35	Βαιθσαμύς	H1053	Βαιθσαμύς		0.9395	hebrew-consistency	0	d	name-like: no candidate	βαιθσαμύσ	0					6019022#5 H1053H בֵ֣ית שֶׁ֔מֶשׁ Beth-shemesh	14.08	N-???-L	tahot			transliterates
+6018017	Josh.18.17	4	26	35	Βαιθσαμύς	H1053	Βαιθσαμύς		0.9355	hebrew-consistency	0	d	name-like: no candidate	βαιθσαμύσ	0					6019022#5 H1053H בֵ֣ית שֶׁ֔מֶשׁ Beth-shemesh	14.08	N-???-L	tahot			transliterates
 6018017	Josh.18.17	5	37	40	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 6018017	Josh.18.17	6	41	53	παρελεύσεται	G3928	παρέρχομαι	V-FDI-3S	0.9965	unique	inf	a	one reading	παρελεύσεται	1	G3928|παρέρχομαι|V-FDI-3S|nt-form|2										
 6018017	Josh.18.17	7	54	57	ἐπὶ	G1909	ἐπί	PREP	0.9965	unique	inf	a	one reading	ἐπί	1	G1909|ἐπί|PREP|nt-form|675										
@@ -10313,7 +10313,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 6018018	Josh.18.18	1	4	15	διελεύσεται	G1330	διέρχομαι	V-FDI-3S	0.9965	unique	inf	a	one reading	διελεύσεται	1	G1330|διέρχομαι|V-FDI-3S|nt-form|1										
 6018018	Josh.18.18	2	16	20	κατὰ	G2596	κατά	PREP	0.9965	unique	inf	a	one reading	κατά	1	G2596|κατά|PREP|nt-form|338										
 6018018	Josh.18.18	3	21	26	νώτου	G3577	νῶτον	N-GSM	0.9441	model	30.3	b	several parses	νώτου	2	G3577|νῶτον|N-GSM|analyser|1 ; G3577|νῶτον|N-GSN|analyser|0.3	G3577|νῶτον|N-GSN|analyser|0.3									
-6018018	Josh.18.18	4	27	36	Βαιθάραβα	H1026	Βαιθάραβα		0.9895	hebrew-nearby	8.92815	d	name-like: no candidate	βαιθάραβα	0		H884			6018022#1 H1026 בֵ֧ית עֲרָבָ֛ה Beth-arabah	17.00	N-???-L	tahot			transliterates
+6018018	Josh.18.18	4	27	36	Βαιθάραβα	H1026	Βαιθάραβα		0.9855	hebrew-nearby	8.92815	d	name-like: no candidate	βαιθάραβα	0		H884			6018022#1 H1026 בֵ֧ית עֲרָבָ֛ה Beth-arabah	17.00	N-???-L	tahot			transliterates
 6018018	Josh.18.18	5	37	40	ἀπὸ	G575	ἀπό	PREP	0.9965	unique	inf	a	one reading	ἀπό	1	G575|ἀπό|PREP|nt-form|507										
 6018018	Josh.18.18	6	41	46	Βοῤῥᾶ	G1005	βορρᾶς	N-GSM	0.9965	unique	inf	a	capitalised common word	βορρᾶ	1	G1005|βορρᾶς|N-GSM|nt-form|2		G1005|βορρᾶς|N-GSM|nt-form|2|capitalised mid-sentence: a name or title ; G1005|βορρᾶς|N-VSM|analyser|1|capitalised mid-sentence: a name or title ; G1005|βορρᾶς|N-DSM|analyser|0.8|capitalised mid-sentence: a name or title ; G1005|βορρᾶς|N-GSM|nt-tolerant|2|capitalised mid-sentence: a name or title						a common word Brenton capitalises: tagged from its lower-case readings (no Hebrew name for it)		
 6018018	Josh.18.18	7	48	51	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
@@ -10400,7 +10400,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 6018024	Josh.18.24	0	0	3	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 6018024	Josh.18.24	1	4	10	Καραφὰ							d	name-like: no candidate	καραφά	0									no matching Hebrew name		
 6018024	Josh.18.24	2	12	15	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
-6018024	Josh.18.24	3	16	22	Κεφιρὰ	H3716	Κεφιρά		0.9895	hebrew-nearby	7.04626	d	name-like: no candidate	κεφιρά	0		H6084			6018026#2 H3716 כְּפִירָ֖ה Chephirah	13.78	N-???-L	tahot			transliterates
+6018024	Josh.18.24	3	16	22	Κεφιρὰ	H3716	Κεφιρά		0.9855	hebrew-nearby	7.04626	d	name-like: no candidate	κεφιρά	0		H6084			6018026#2 H3716 כְּפִירָ֖ה Chephirah	13.78	N-???-L	tahot			transliterates
 6018024	Josh.18.24	4	24	27	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 6018024	Josh.18.24	5	28	32	Μονὶ							d	name-like: no candidate	μονί	0									transliterates a common Hebrew word; a Hebrew name of the verse may be its counterpart		
 6018024	Josh.18.24	6	34	37	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
@@ -10600,7 +10600,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 6019011	Josh.19.11	4	23	26	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 6019011	Josh.19.11	5	27	34	συνάψει	G9297	συνάπτω	V-FAI-3S	0.8505	model	68.49	c	several words	συνάψει	4	G9300|σύναψις|N-DSF|analyser|1 ; G9297|συνάπτω|V-FAI-3S|analyser|0.9 ; G9297|συνάπτω|V-FDI-2S|analyser|0.45 ; G9297|συνάπτω|V-FMI-2S|analyser|0.45	G9300|σύναψις|N-DSF|analyser|1									
 6019011	Josh.19.11	6	35	38	ἐπὶ	G1909	ἐπί	PREP	0.9965	unique	inf	a	one reading	ἐπί	1	G1909|ἐπί|PREP|nt-form|675										
-6019011	Josh.19.11	7	39	48	Βαιθάραβὰ	H1026	Βαιθάραβα		0.9895	hebrew-nearby	8.92815	d	name-like: no candidate	βαιθάραβα	0		H884			6018022#1 H1026 בֵ֧ית עֲרָבָ֛ה Beth-arabah	17.00	N-???-L	tahot			transliterates
+6019011	Josh.19.11	7	39	48	Βαιθάραβὰ	H1026	Βαιθάραβα		0.9855	hebrew-nearby	8.92815	d	name-like: no candidate	βαιθάραβα	0		H884			6018022#1 H1026 בֵ֧ית עֲרָבָ֛ה Beth-arabah	17.00	N-???-L	tahot			transliterates
 6019011	Josh.19.11	8	49	52	εἰς	G1519	εἰς	PREP	0.9965	unique	inf	a	one reading	εἰσ	1	G1519|εἰς|PREP|nt-form|1802										
 6019011	Josh.19.11	9	53	56	τὴν	G3588	ὁ	T-ASF	0.9965	unique	inf	a	one reading	τήν	1	G3588|ὁ|T-ASF|nt-form|1579										
 6019011	Josh.19.11	10	57	64	φάραγγα	G5327	φάραγξ	N-ASF	0.9744	unique	inf	a	one reading	φάραγγα	1	G5327|φάραγξ|N-ASF|analyser|1										
@@ -10617,7 +10617,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 6019012	Josh.19.12	5	30	38	ἐναντίας	G1727	ἐναντίος	A-GSF	0.9780	model	61.15	b	several parses	ἐναντίασ	2	G1727|ἐναντίος|A-GSF|nt-form|2 ; G1727|ἐναντίος|A-APF|nt-form+paradigm|0	G1727|ἐναντίος|A-APF|nt-form+paradigm|0									
 6019012	Josh.19.12	6	39	42	ἀπὸ	G575	ἀπό	PREP	0.9965	unique	inf	a	one reading	ἀπό	1	G575|ἀπό|PREP|nt-form|507										
 6019012	Josh.19.12	7	43	51	ἀνατολῶν	G395	ἀνατολή	N-GPF	0.9965	unique	inf	a	one reading	ἀνατολῶν	1	G395|ἀνατολή|N-GPF|nt-form|4										
-6019012	Josh.19.12	8	52	61	Βαιθσαμὺς	H1053	Βαιθσαμύς		0.9895	hebrew-nearby	13.1698	d	name-like: no candidate	βαιθσαμύσ	0		H5885			6019022#5 H1053H בֵ֣ית שֶׁ֔מֶשׁ Beth-shemesh	14.08	N-???-L	tahot			transliterates
+6019012	Josh.19.12	8	52	61	Βαιθσαμὺς	H1053	Βαιθσαμύς		0.9855	hebrew-nearby	13.1698	d	name-like: no candidate	βαιθσαμύσ	0		H5885			6019022#5 H1053H בֵ֣ית שֶׁ֔מֶשׁ Beth-shemesh	14.08	N-???-L	tahot			transliterates
 6019012	Josh.19.12	9	62	65	ἐπὶ	G1909	ἐπί	PREP	0.9965	unique	inf	a	one reading	ἐπί	1	G1909|ἐπί|PREP|nt-form|675										
 6019012	Josh.19.12	10	66	68	τὰ	G3588	ὁ	T-APN	0.9941	model	1105	b	several parses	τά	3	G3588|ὁ|T-APN|nt-form|637 ; G3588|ὁ|T-NPN|nt-form|230 ; G3588|ὁ|T-VPN|nt-form|3	G3588|ὁ|T-NPN|nt-form|230									
 6019012	Josh.19.12	11	69	73	ὅρια	G3725	ὅριον	N-APN	0.9585	model	133.7	b	several parses	ὅρια	3	G3725|ὅριον|N-APN|nt-form|4 ; G3725|ὅριον|N-NPN|nt-form+paradigm|0 ; G3725|ὅριον|N-VPN|nt-form+paradigm|0	G3725|ὅριον|N-NPN|nt-form+paradigm|0									
@@ -10959,7 +10959,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 6019035	Josh.19.35	2	7	13	πόλεις	G4172	πόλις	N-NPF	0.9203	model	81.99	b	several parses	πόλεισ	3	G4172|πόλις|N-APF|nt-form|10 ; G4172|πόλις|N-NPF|nt-form|2 ; G4172|πόλις|N-VPF|nt-form+paradigm|0	G4172|πόλις|N-APF|nt-form|10									
 6019035	Josh.19.35	3	14	23	τειχήρεις	G9408	τειχήρης	A-NPF	0.8563	model	29.7	b	several parses	τειχήρεισ	6	G9408|τειχήρης|A-APF|analyser|1 ; G9408|τειχήρης|A-APM|analyser|1 ; G9408|τειχήρης|A-NPF|analyser|1 ; G9408|τειχήρης|A-NPM|analyser|1 ; G9408|τειχήρης|A-VPF|analyser|1 ; G9408|τειχήρης|A-VPM|analyser|1	G9408|τειχήρης|A-NPM|analyser|1									
 6019035	Josh.19.35	4	24	27	τῶν	G3588	ὁ	T-GPM	0.5960	model	9.721	b	several parses	τῶν	3	G3588|ὁ|T-GPM|nt-form|848 ; G3588|ὁ|T-GPN|nt-form|264 ; G3588|ὁ|T-GPF|nt-form|147	G3588|ὁ|T-GPN|nt-form|264									
-6019035	Josh.19.35	5	28	34	Τυρίων	G5183	Τύριος	N-GPM-L	0.9895	hebrew-nearby	20	d	name-like: no candidate	τυρίων	0					6019029#7 H6865 צֹ֑ר Tyre	20.00	N-GPM-L	tbesg			transliterates
+6019035	Josh.19.35	5	28	34	Τυρίων	G5183	Τύριος	N-GPM-L	0.9855	hebrew-nearby	20	d	name-like: no candidate	τυρίων	0					6019029#7 H6865 צֹ֑ר Tyre	20.00	N-GPM-L	tbesg			transliterates
 6019035	Josh.19.35	6	36	41	Τυρὸς	G9845	τυρός		0.9305	unique	inf	a	one reading	τυρόσ	1	G9845|τυρός||tbesg|1										
 6019035	Josh.19.35	7	43	46	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 6019035	Josh.19.35	8	47	57	Ὠμαθαδακὲθ							d	name-like: no candidate	ὠμαθαδακέθ	0									no matching Hebrew name		
@@ -11065,7 +11065,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 6019047	Josh.19.47	20	109	113	υἱοὶ	G5207	υἱός	N-NPM	0.9982	model	179.9	b	several parses	υἱοί	2	G5207|υἱός|N-NPM|nt-form|32 ; G5207|υἱός|N-VPM|nt-form|1	G5207|υἱός|N-VPM|nt-form|1									
 6019047	Josh.19.47	21	114	117	Δὰν	H1835	Δάν		0.9320	hebrew-verse	9.55181	d	name-like: no candidate	δάν	0					6019047#4 H1835G דָ֖ן Dan	9.55	N-???-L	tahot			transliterates
 6019047	Josh.19.47	22	118	121	τὸν	G3588	ὁ	T-ASM	0.9862	model	94.31	b	several parses	τόν	2	G3588|ὁ|T-ASM|nt-form|1638 ; G3588|ὁ|T-DSF|nt-form|1	G3588|ὁ|T-DSF|nt-form|1									
-6019047	Josh.19.47	23	122	131	Ἀμοῤῥαῖον	H567	Ἀμορραῖος		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἀμορραῖον	0					1010016#4 H0567 אֱמֹרִ֔י Amorite	8.64	N-ASM-LG	tahot			transliterates
+6019047	Josh.19.47	23	122	131	Ἀμοῤῥαῖον	H567	Ἀμορραῖος		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἀμορραῖον	0					1010016#4 H0567 אֱמֹרִ֔י Amorite	8.64	N-ASM-LG	tahot			transliterates
 6019047	Josh.19.47	24	132	135	τὸν	G3588	ὁ	T-ASM	0.9899	model	135.4	b	several parses	τόν	2	G3588|ὁ|T-ASM|nt-form|1638 ; G3588|ὁ|T-DSF|nt-form|1	G3588|ὁ|T-DSF|nt-form|1									
 6019047	Josh.19.47	25	136	144	θλίβοντα	G2346	θλίβω	V-PAP-ASM	0.9298	model	100.2	b	several parses	θλίβοντα	3	G2346|θλίβω|V-PAP-APN|analyser|1 ; G2346|θλίβω|V-PAP-ASM|analyser|1 ; G2346|θλίβω|V-PAP-NPN|analyser|1	G2346|θλίβω|V-PAP-APN|analyser|1									
 6019047	Josh.19.47	26	145	151	αὐτοὺς	G846	αὐτός	P-APM	0.9965	unique	inf	a	one reading	αὐτούσ	1	G846|αὐτός|P-APM|nt-form|365										
@@ -11099,7 +11099,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 6019048	Josh.19.48	5	28	31	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 6019048	Josh.19.48	6	32	42	ἐπολέμησαν	G4170	πολεμέω	V-AAI-3P	0.9744	unique	inf	a	one reading	ἐπολέμησαν	1	G4170|πολεμέω|V-AAI-3P|analyser|1										
 6019048	Josh.19.48	7	43	46	τὴν	G3588	ὁ	T-ASF	0.9965	unique	inf	a	one reading	τήν	1	G3588|ὁ|T-ASF|nt-form|1579										
-6019048	Josh.19.48	8	47	52	Λαχὶς	H3923	Λαχίς		0.9395	hebrew-consistency	0	d	name-like: no candidate	λαχίσ	0					6010003#17 H3923 לָכִ֛ישׁ Lachish	12.87	N-ASF-L	tahot			transliterates
+6019048	Josh.19.48	8	47	52	Λαχὶς	H3923	Λαχίς		0.9355	hebrew-consistency	0	d	name-like: no candidate	λαχίσ	0					6010003#17 H3923 לָכִ֛ישׁ Lachish	12.87	N-ASF-L	tahot			transliterates
 6019048	Josh.19.48	9	54	57	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 6019048	Josh.19.48	10	58	69	κατελάβοντο	G2638	καταλαμβάνω	V-2AMI-3P	0.5324	model	6.927	b	several parses	κατελάβοντο	2	G2638|καταλαμβάνω|V-2AMI-3P|analyser|1 ; G2638|καταλαμβάνω|V-2ADI-3P|analyser|0.8261	G2638|καταλαμβάνω|V-2ADI-3P|analyser|0.8261									
 6019048	Josh.19.48	11	70	75	αὐτὴν	G846	αὐτός	P-ASF	0.9735	model	54.86	c	several words	αὐτήν	2	G846|αὐτός|P-ASF|nt-form|142 ; G1438|ἑαυτοῦ|F-3ASF|nt-form|1	G1438|ἑαυτοῦ|F-3ASF|nt-form|1									
@@ -11120,7 +11120,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 6019048	Josh.19.48	26	165	173	Λασενδάν							d	name-like: no candidate	λασενδάν	0									no matching Hebrew name		
 6019048	Josh.19.48	27	175	178	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 6019048	Josh.19.48	28	179	180	ὁ	G3588	ὁ	T-NSM	0.9835	model	89.8	b	several parses	ὁ	2	G3588|ὁ|T-NSM|nt-form|3129 ; G3588|ὁ|T-VSM|nt-form|43	G3588|ὁ|T-VSM|nt-form|43									
-6019048	Josh.19.48	29	181	190	Ἀμοῤῥαῖος	H567	Ἀμορραῖος		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἀμορραῖοσ	0					4013029#7 H0567 אֱמֹרִי֙ Amorite	8.64	N-NSM-LG	tahot			transliterates
+6019048	Josh.19.48	29	181	190	Ἀμοῤῥαῖος	H567	Ἀμορραῖος		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἀμορραῖοσ	0					4013029#7 H0567 אֱמֹרִי֙ Amorite	8.64	N-NSM-LG	tahot			transliterates
 6019048	Josh.19.48	30	191	199	ὑπέμεινε	G5278	ὑπομένω	V-AAI-3S	0.9965	unique	inf	a	one reading	ὑπέμεινε	1	G5278|ὑπομένω|V-AAI-3S|nt-form:movable-nu|2										
 6019048	Josh.19.48	31	200	203	τοῦ	G3588	ὁ	T-GSN	0.9420	model	27.77	c	several words	τοῦ	4	G3588|ὁ|T-GSM|nt-form|2028 ; G3588|ὁ|T-GSN|nt-form|622 ; G846|αὐτός|P-GSN|nt-form|1 ; G846|αὐτός|P-GSM|nt-form+paradigm|0	G3588|ὁ|T-GSM|nt-form|2028									
 6019048	Josh.19.48	32	204	213	κατοικεῖν	G2730	κατοικέω	V-PAN	0.9965	unique	inf	a	one reading	κατοικεῖν	1	G2730|κατοικέω|V-PAN|nt-form|1										
@@ -12079,7 +12079,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 6021034	Josh.21.34	24	131	141	περισπόρια	G8756	περισπόρια	N-APN	0.8563	model	21.47	b	several parses	περισπόρια	6	G8756|περισπόρια|N-APN|analyser|1 ; G8756|περισπόρια|N-NPN|analyser|1 ; G8756|περισπόρια|N-VPN|analyser|1 ; G8756|περισπόρια|N-ASN|analyser|0.5 ; G8756|περισπόρια|N-NSN|analyser|0.5 ; G8756|περισπόρια|N-VSN|analyser|0.5	G8756|περισπόρια|N-NPN|analyser|1									
 6021034	Josh.21.34	25	142	147	αὐτῆς	G846	αὐτός	P-GSF	0.9965	unique	inf	a	one reading	αὐτῆσ	1	G846|αὐτός|P-GSF|nt-form|176										
 6021035	Josh.21.35	0	0	3	Καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
-6021035	Josh.21.35	1	4	9	Σελλὰ	H6741	Σελλά		0.9395	hebrew-consistency	0	d	name-like: no candidate	σελλά	0					1004019#11 H6741 צִלָּֽה Zillah	10.16	N-?SF-P	tahot			transliterates
+6021035	Josh.21.35	1	4	9	Σελλὰ	H6741	Σελλά		0.9355	hebrew-consistency	0	d	name-like: no candidate	σελλά	0					1004019#11 H6741 צִלָּֽה Zillah	10.16	N-?SF-P	tahot			transliterates
 6021035	Josh.21.35	2	11	14	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 6021035	Josh.21.35	3	15	17	τὰ	G3588	ὁ	T-NPN	0.8828	model	50.85	b	several parses	τά	3	G3588|ὁ|T-APN|nt-form|637 ; G3588|ὁ|T-NPN|nt-form|230 ; G3588|ὁ|T-VPN|nt-form|3	G3588|ὁ|T-APN|nt-form|637									
 6021035	Josh.21.35	4	18	28	περισπόρια	G8756	περισπόρια	N-NPN	0.8727	model	50.85	b	several parses	περισπόρια	6	G8756|περισπόρια|N-APN|analyser|1 ; G8756|περισπόρια|N-NPN|analyser|1 ; G8756|περισπόρια|N-VPN|analyser|1 ; G8756|περισπόρια|N-ASN|analyser|0.5 ; G8756|περισπόρια|N-NSN|analyser|0.5 ; G8756|περισπόρια|N-VSN|analyser|0.5	G8756|περισπόρια|N-APN|analyser|1									
@@ -14677,7 +14677,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 6024031	Josh.24.31	7	38	44	κλήρου	G2819	κλῆρος	N-GSM	0.9965	unique	inf	a	one reading	κλήρου	1	G2819|κλῆρος|N-GSM|nt-form|1										
 6024031	Josh.24.31	8	45	50	αὐτοῦ	G846	αὐτός	P-GSM	0.9420	model	33.79	c	several words	αὐτοῦ	5	G846|αὐτός|P-GSM|nt-form|1456 ; G846|αὐτός|P-GSN|nt-form|52 ; G847|αὐτοῦ|ADV|nt-form|5 ; G1438|ἑαυτοῦ|F-3GSM|nt-form|1 ; G1438|ἑαυτοῦ|F-3GSN|nt-form+paradigm|0	G846|αὐτός|P-GSN|nt-form|52									
 6024031	Josh.24.31	9	51	53	ἐν	G1722	ἐν	PREP	0.9965	unique	inf	a	one reading	ἐν	1	G1722|ἐν|PREP|nt-form|2829										
-6024031	Josh.24.31	10	54	64	Θαμνασαρὰχ	H8556	Θαμνασαράχ		0.9895	hebrew-nearby	18.142	d	name-like: no candidate	θαμνασαράχ	0					6024030#5 H8556B תִמְנַת סֶ֖רַח Timnath-serah	18.14	N-D??-L	tahot			transliterates
+6024031	Josh.24.31	10	54	64	Θαμνασαρὰχ	H8556	Θαμνασαράχ		0.9855	hebrew-nearby	18.142	d	name-like: no candidate	θαμνασαράχ	0					6024030#5 H8556B תִמְנַת סֶ֖רַח Timnath-serah	18.14	N-D??-L	tahot			transliterates
 6024031	Josh.24.31	11	65	67	ἐν	G1722	ἐν	PREP	0.9965	unique	inf	a	one reading	ἐν	1	G1722|ἐν|PREP|nt-form|2829										
 6024031	Josh.24.31	12	68	70	τῷ	G3588	ὁ	T-DSN	0.9835	model	81.65	b	several parses	τῷ	2	G3588|ὁ|T-DSM|nt-form|863 ; G3588|ὁ|T-DSN|nt-form|424	G3588|ὁ|T-DSM|nt-form|863									
 6024031	Josh.24.31	13	71	75	ὄρει	G3735	ὄρος	N-DSN	0.9965	unique	inf	a	one reading	ὄρει	1	G3735|ὄρος|N-DSN|nt-form|10		G3735|ὄρος||nt-form|2|lower case: not a name								
@@ -14712,7 +14712,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 6024031	Josh.24.31	42	227	232	υἱοὺς	G5207	υἱός	N-APM	0.9965	unique	inf	a	one reading	υἱούσ	1	G5207|υἱός|N-APM|nt-form|14										
 6024031	Josh.24.31	43	233	239	Ἰσραὴλ	G2474	Ἰσραήλ		0.9965	unique	inf	a	one reading	ἰσραήλ	1	G2474|Ἰσραήλ||nt-form|69										
 6024031	Josh.24.31	44	240	242	ἐν	G1722	ἐν	PREP	0.9965	unique	inf	a	one reading	ἐν	1	G1722|ἐν|PREP|nt-form|2829										
-6024031	Josh.24.31	45	243	252	Γαλγάλοις	H1537	Γάλγαλα		0.9395	hebrew-consistency	0	d	name-like: no candidate	γαλγάλοισ	0					6004019#9 H1537G גִּלְגָּ֔ל Gilgal	17.10	N-DPN-L	tahot			transliterates
+6024031	Josh.24.31	45	243	252	Γαλγάλοις	H1537	Γάλγαλα		0.9355	hebrew-consistency	0	d	name-like: no candidate	γαλγάλοισ	0					6004019#9 H1537G גִּלְגָּ֔ל Gilgal	17.10	N-DPN-L	tahot			transliterates
 6024031	Josh.24.31	46	254	257	ὅτε	G3753	ὅτε	CONJ	0.7052	model	14.4	b	several parses	ὅτε	2	G3753|ὅτε|CONJ|nt-form|91 ; G3753|ὅτε|PREP|nt-form|15	G3753|ὅτε|PREP|nt-form|15									
 6024031	Josh.24.31	47	258	266	ἐξήγαγεν	G1806	ἐξάγω	V-2AAI-3S	0.9965	unique	inf	a	one reading	ἐξήγαγεν	1	G1806|ἐξάγω|V-2AAI-3S|nt-form|5										
 6024031	Josh.24.31	48	267	273	αὐτοὺς	G846	αὐτός	P-APM	0.9965	unique	inf	a	one reading	αὐτούσ	1	G846|αὐτός|P-APM|nt-form|365										
@@ -14847,7 +14847,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 6024033	Josh.24.33	78	450	453	τὴν	G3588	ὁ	T-ASF	0.9965	unique	inf	a	one reading	τήν	1	G3588|ὁ|T-ASF|nt-form|1579										
 6024033	Josh.24.33	79	454	462	Ἀστάρτην							d	name-like: no candidate	ἀστάρτην	0									no matching Hebrew name; it may read a common Hebrew word of the verse as a name		
 6024033	Josh.24.33	80	464	467	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
-6024033	Josh.24.33	81	468	475	Ἀσταρὼθ	H6252	Ἀσταρώθ		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἀσταρώθ	0					5001004#16 H6252H עַשְׁתָּרֹ֖ת Ashtaroth	18.14	N-???-L	tahot			transliterates
+6024033	Josh.24.33	81	468	475	Ἀσταρὼθ	H6252	Ἀσταρώθ		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἀσταρώθ	0					5001004#16 H6252H עַשְׁתָּרֹ֖ת Ashtaroth	18.14	N-???-L	tahot			transliterates
 6024033	Josh.24.33	82	477	480	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 6024033	Josh.24.33	83	481	485	τοὺς	G3588	ὁ	T-APM	0.9965	unique	inf	a	one reading	τούσ	1	G3588|ὁ|T-APM|nt-form|747										
 6024033	Josh.24.33	84	486	491	θεοὺς	G2316	θεός	N-APM	0.9965	unique	inf	a	one reading	θεούσ	1	G2316|θεός|N-APM|nt-form|2										
@@ -14862,10 +14862,10 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 6024033	Josh.24.33	93	540	546	Κύριος	G2962	κύριος	N-NSM-T	0.9899	model	130.2	b	several parses	κύριοσ	2	G2962|κύριος|N-NSM-T|nt-form|153 ; G2962|κύριος|N-VSM-T|nt-form|2	G2962|κύριος|N-VSM-T|nt-form|2	G2962|κύριος|N-NSM|nt-form|31|capitalised mid-sentence: a name or title								
 6024033	Josh.24.33	94	547	550	εἰς	G1519	εἰς	PREP	0.9965	unique	inf	a	one reading	εἰσ	1	G1519|εἰς|PREP|nt-form|1802										
 6024033	Josh.24.33	95	551	557	χεῖρας	G5495	χείρ	N-APF	0.9965	unique	inf	a	one reading	χεῖρασ	1	G5495|χείρ|N-APF|nt-form|60										
-6024033	Josh.24.33	96	558	563	Ἐγλὼμ	H5700	Ἐγλώμ		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἐγλώμ	0					7003012#11 H5700H עֶגְל֤וֹן Eglon	13.17	N-?SM-P	tahot			transliterates
+6024033	Josh.24.33	96	558	563	Ἐγλὼμ	H5700	Ἐγλώμ		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἐγλώμ	0					7003012#11 H5700H עֶגְל֤וֹן Eglon	13.17	N-?SM-P	tahot			transliterates
 6024033	Josh.24.33	97	564	566	τῷ	G3588	ὁ	T-DSM	0.9835	model	77.76	b	several parses	τῷ	2	G3588|ὁ|T-DSM|nt-form|863 ; G3588|ὁ|T-DSN|nt-form|424	G3588|ὁ|T-DSN|nt-form|424									
 6024033	Josh.24.33	98	567	574	βασιλεῖ	G935	βασιλεύς	N-DSM	0.9965	unique	inf	a	one reading	βασιλεῖ	1	G935|βασιλεύς|N-DSM|nt-form|5		G935|βασιλεύς|N-DSM-T|nt-form|1|lower case: not a title								
-6024033	Josh.24.33	99	575	579	Μωὰβ	H4124	Μωάβ		0.9895	hebrew-nearby	12.8605	d	name-like: no candidate	μωάβ	0					6024009#6 H4124G מוֹאָ֔ב Moab	12.86	N-???-L	tahot			transliterates
+6024033	Josh.24.33	99	575	579	Μωὰβ	H4124	Μωάβ		0.9855	hebrew-nearby	12.8605	d	name-like: no candidate	μωάβ	0					6024009#6 H4124G מוֹאָ֔ב Moab	12.86	N-???-L	tahot			transliterates
 6024033	Josh.24.33	100	581	584	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 6024033	Josh.24.33	101	585	595	ἐκυρίευσεν	G2961	κυριεύω	V-AAI-3S	0.9744	unique	inf	a	one reading	ἐκυρίευσεν	1	G2961|κυριεύω|V-AAI-3S|analyser|1										
 6024033	Josh.24.33	102	596	601	αὐτῶν	G846	αὐτός	P-GPM	0.8233	model	26.13	b	several parses	αὐτῶν	3	G846|αὐτός|P-GPM|nt-form|543 ; G846|αὐτός|P-GPN|nt-form|35 ; G846|αὐτός|P-GPF|nt-form|22	G846|αὐτός|P-GPF|nt-form|22									

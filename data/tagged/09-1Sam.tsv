@@ -56,7 +56,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 9001003	1Sam.1.3	9	49	55	πόλεως	G4172	πόλις	N-GSF	0.9965	unique	inf	a	one reading	πόλεωσ	1	G4172|πόλις|N-GSF|nt-form|36										
 9001003	1Sam.1.3	10	56	61	αὐτοῦ	G846	αὐτός	P-GSM	0.9505	model	38.23	c	several words	αὐτοῦ	5	G846|αὐτός|P-GSM|nt-form|1456 ; G846|αὐτός|P-GSN|nt-form|52 ; G847|αὐτοῦ|ADV|nt-form|5 ; G1438|ἑαυτοῦ|F-3GSM|nt-form|1 ; G1438|ἑαυτοῦ|F-3GSN|nt-form+paradigm|0	G846|αὐτός|P-GSN|nt-form|52									
 9001003	1Sam.1.3	11	62	64	ἐξ	G1537	ἐκ	PREP	0.9965	unique	inf	a	one reading	ἐξ	1	G1537|ἐκ|PREP|nt-form|240										
-9001003	1Sam.1.3	12	65	73	Ἀρμαθαὶμ	H7436	Ἀρμαθαίμ		0.9895	hebrew-nearby	10.3187	d	name-like: no candidate	ἀρμαθαίμ	0		H3395			9001001#5 H7436 רָמָתַ֛יִם צוֹפִ֖ים Ramathaim-zophim (the word רָמָתַיִם)	10.36	N-G??-L	tahot			transliterates
+9001003	1Sam.1.3	12	65	73	Ἀρμαθαὶμ	H7436	Ἀρμαθαίμ		0.9855	hebrew-nearby	10.3187	d	name-like: no candidate	ἀρμαθαίμ	0		H3395			9001001#5 H7436 רָמָתַ֛יִם צוֹפִ֖ים Ramathaim-zophim (the word רָמָתַיִם)	10.36	N-G??-L	tahot			transliterates
 9001003	1Sam.1.3	13	74	84	προσκυνεῖν	G4352	προσκυνέω	V-PAN	0.9965	unique	inf	a	one reading	προσκυνεῖν	1	G4352|προσκυνέω|V-PAN|nt-form|3										
 9001003	1Sam.1.3	14	85	88	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 9001003	1Sam.1.3	15	89	94	θύειν	G2380	θύω	V-PAN	0.9965	unique	inf	a	one reading	θύειν	1	G2380|θύω|V-PAN|nt-form|2										
@@ -113,7 +113,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 9001005	1Sam.1.5	13	65	68	τὴν	G3588	ὁ	T-ASF	0.9965	unique	inf	a	one reading	τήν	1	G3588|ὁ|T-ASF|nt-form|1579										
 9001005	1Sam.1.5	14	69	74	Ἄνναν	G452	Ἄννας	N-ASF-P	0.9800	tolerant	inf	u	tolerant match only	ἄνναν	1	G452|Ἄννας|N-ASM-P|nt-tolerant|1				9001005#1 H2584 חַנָּ֕ה Hannah	4.90			the Hebrew suggests H2584 Hannah; TBESG gives the tolerant match no Hebrew name to contradict, so it is kept; parse: case, number and gender from the article before it		
 9001005	1Sam.1.5	15	75	80	ἠγάπα	G25	ἀγαπάω	V-IAI-3S	0.9965	unique	inf	a	one reading	ἠγάπα	1	G25|ἀγαπάω|V-IAI-3S|nt-form|5										
-9001005	1Sam.1.5	16	81	87	Ἑλκανὰ	H511	Ἑλκανά		0.9895	hebrew-nearby	14.592	d	name-like: no candidate	ἑλκανά	0					9001004#4 H0511H אֶלְקָנָ֑ה Elkanah	14.59	N-?SM-P	tahot			transliterates
+9001005	1Sam.1.5	16	81	87	Ἑλκανὰ	H511	Ἑλκανά		0.9855	hebrew-nearby	14.592	d	name-like: no candidate	ἑλκανά	0					9001004#4 H0511H אֶלְקָנָ֑ה Elkanah	14.59	N-?SM-P	tahot			transliterates
 9001005	1Sam.1.5	17	88	92	ὑπὲρ	G5228	ὑπέρ	PREP	0.9965	unique	inf	a	one reading	ὑπέρ	1	G5228|ὑπέρ|PREP|nt-form|153										
 9001005	1Sam.1.5	18	93	99	ταύτην	G3778	οὗτος	D-ASF	0.9965	unique	inf	a	one reading	ταύτην	1	G3778|οὗτος|D-ASF|nt-form|55										
 9001005	1Sam.1.5	19	101	104	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
@@ -485,7 +485,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 9001019	1Sam.1.19	17	103	106	τὸν	G3588	ὁ	T-ASM	0.9982	model	179.6	b	several parses	τόν	2	G3588|ὁ|T-ASM|nt-form|1638 ; G3588|ὁ|T-DSF|nt-form|1	G3588|ὁ|T-DSF|nt-form|1									
 9001019	1Sam.1.19	18	107	112	οἴκον	G3624	οἶκος	N-ASM	0.9744	unique	inf	a	one reading	οἴκον	1	G3624|οἶκος|N-ASM|analyser|0.3										
 9001019	1Sam.1.19	19	113	118	αὐτοῦ	G846	αὐτός	P-GSM	0.9420	model	25.4	c	several words	αὐτοῦ	5	G846|αὐτός|P-GSM|nt-form|1456 ; G846|αὐτός|P-GSN|nt-form|52 ; G847|αὐτοῦ|ADV|nt-form|5 ; G1438|ἑαυτοῦ|F-3GSM|nt-form|1 ; G1438|ἑαυτοῦ|F-3GSN|nt-form+paradigm|0	G846|αὐτός|P-GSN|nt-form|52									
-9001019	1Sam.1.19	20	119	127	Ἀρμαθαὶμ	H7436	Ἀρμαθαίμ		0.9895	hebrew-nearby	10.3187	d	name-like: no candidate	ἀρμαθαίμ	0		H3395			9001001#5 H7436 רָמָתַ֛יִם צוֹפִ֖ים Ramathaim-zophim (the word רָמָתַיִם)	12.36	N-???-L	tahot			transliterates
+9001019	1Sam.1.19	20	119	127	Ἀρμαθαὶμ	H7436	Ἀρμαθαίμ		0.9855	hebrew-nearby	10.3187	d	name-like: no candidate	ἀρμαθαίμ	0		H3395			9001001#5 H7436 רָמָתַ֛יִם צוֹפִ֖ים Ramathaim-zophim (the word רָמָתַיִם)	12.36	N-???-L	tahot			transliterates
 9001019	1Sam.1.19	21	129	132	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 9001019	1Sam.1.19	22	133	137	ἔγνω	G1097	γινώσκω	V-2AAI-3S	0.9965	unique	inf	a	one reading	ἔγνω	1	G1097|γινώσκω|V-2AAI-3S|nt-form|16										
 9001019	1Sam.1.19	23	138	141	τὴν	G3588	ὁ	T-ASF	0.9965	unique	inf	a	one reading	τήν	1	G3588|ὁ|T-ASF|nt-form|1579										
@@ -959,7 +959,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 9002011	1Sam.2.11	6	41	44	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 9002011	1Sam.2.11	7	45	52	ἀπῆλθεν	G565	ἀπέρχομαι	V-2AAI-3S	0.9965	unique	inf	a	one reading	ἀπῆλθεν	1	G565|ἀπέρχομαι|V-2AAI-3S|nt-form|41										
 9002011	1Sam.2.11	8	53	56	εἰς	G1519	εἰς	PREP	0.9965	unique	inf	a	one reading	εἰσ	1	G1519|εἰς|PREP|nt-form|1802										
-9002011	1Sam.2.11	9	57	65	Ἀρμαθαίμ	H7436	Ἀρμαθαίμ		0.9895	hebrew-nearby	10.3187	d	name-like: no candidate	ἀρμαθαίμ	0		H3395			9001001#5 H7436 רָמָתַ֛יִם צוֹפִ֖ים Ramathaim-zophim (the word רָמָתַיִם)	12.36	N-???-L	tahot			transliterates
+9002011	1Sam.2.11	9	57	65	Ἀρμαθαίμ	H7436	Ἀρμαθαίμ		0.9855	hebrew-nearby	10.3187	d	name-like: no candidate	ἀρμαθαίμ	0		H3395			9001001#5 H7436 רָמָתַ֛יִם צוֹפִ֖ים Ramathaim-zophim (the word רָמָתַיִם)	12.36	N-???-L	tahot			transliterates
 9002011	1Sam.2.11	10	67	70	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 9002011	1Sam.2.11	11	71	73	τὸ	G3588	ὁ	T-NSN	0.9585	model	145.3	b	several parses	τό	3	G3588|ὁ|T-ASN|nt-form|1135 ; G3588|ὁ|T-NSN|nt-form|614 ; G3588|ὁ|T-VSN|nt-form|6	G3588|ὁ|T-ASN|nt-form|1135									
 9002011	1Sam.2.11	12	74	83	παιδάριον	G3808	παιδάριον	N-NSN	0.9585	model	148.8	b	several parses	παιδάριον	3	G3808|παιδάριον|N-NSN|nt-form|1 ; G3808|παιδάριον|N-ASN|nt-form+paradigm|0 ; G3808|παιδάριον|N-VSN|nt-form+paradigm|0	G3808|παιδάριον|N-ASN|nt-form+paradigm|0									
@@ -2947,7 +2947,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 9005009	1Sam.5.9	32	193	196	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 9005009	1Sam.5.9	33	197	205	ἐποίησαν	G4160	ποιέω	V-AAI-3P	0.9965	unique	inf	a	one reading	ἐποίησαν	1	G4160|ποιέω|V-AAI-3P|nt-form|15										
 9005009	1Sam.5.9	34	206	208	οἱ	G3588	ὁ	T-NPM	0.9899	model	130.2	b	several parses	οἱ	2	G3588|ὁ|T-NPM|nt-form|1123 ; G3588|ὁ|T-VPM|nt-form|35	G3588|ὁ|T-VPM|nt-form|35									
-9005009	1Sam.5.9	35	209	216	Γεθαῖοι	H1661	Γεθαῖος		0.9895	hebrew-nearby	9.32802	d	name-like: no candidate	γεθαῖοι	0					9005008#15 H1661 גַּ֣ת Gath	9.33	N-NPM-L	tahot			transliterates
+9005009	1Sam.5.9	35	209	216	Γεθαῖοι	H1661	Γεθαῖος		0.9855	hebrew-nearby	9.32802	d	name-like: no candidate	γεθαῖοι	0					9005008#15 H1661 גַּ֣ת Gath	9.33	N-NPM-L	tahot			transliterates
 9005009	1Sam.5.9	36	217	224	ἑαυτοῖς	G1438	ἑαυτοῦ	F-3DPM	0.8233	model	22.2	b	several parses	ἑαυτοῖσ	3	G1438|ἑαυτοῦ|F-3DPM|nt-form|27 ; G1438|ἑαυτοῦ|F-2DPM|nt-form|21 ; G1438|ἑαυτοῦ|F-1DPM|nt-form|4	G1438|ἑαυτοῦ|F-2DPM|nt-form|21									
 9005009	1Sam.5.9	37	225	230	ἕδρας	G7045	ἕδρα	N-APF	0.9208	model	20.81	b	several parses	ἕδρασ	2	G7045|ἕδρα|N-APF|analyser|1 ; G7045|ἕδρα|N-GSF|analyser|1	G7045|ἕδρα|N-GSF|analyser|1									
 9005010	1Sam.5.10	0	0	3	Καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
@@ -6296,7 +6296,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 9011010	1Sam.11.10	3	13	19	ἄνδρες	G435	ἀνήρ	N-NPM	0.9835	model	76.26	b	several parses	ἄνδρεσ	2	G435|ἀνήρ|N-VPM|nt-form|32 ; G435|ἀνήρ|N-NPM|nt-form|31	G435|ἀνήρ|N-VPM|nt-form|32									
 9011010	1Sam.11.10	4	20	25	Ἰαβὶς	H3003	Ἰαβίς		0.8406	hebrew-verse	8.91477	d	name-like: no candidate	ἰαβίσ	0					9011010#3 H3003G יָבֵ֔ישׁ Jabesh	8.91	N-???-L	tahot			transliterates
 9011010	1Sam.11.10	5	26	30	πρὸς	G4314	πρός	PREP	0.9965	unique	inf	a	one reading	πρόσ	1	G4314|πρός|PREP|nt-form|734										
-9011010	1Sam.11.10	6	31	35	Νάας	H5176	Νάας		0.9395	hebrew-consistency	0	d	name-like: no candidate	νάασ	0					9011001#2 H5176G נָחָשׁ֙ Nahash	8.68	N-?SM-P	tahot			transliterates
+9011010	1Sam.11.10	6	31	35	Νάας	H5176	Νάας		0.9355	hebrew-consistency	0	d	name-like: no candidate	νάασ	0					9011001#2 H5176G נָחָשׁ֙ Nahash	8.68	N-?SM-P	tahot			transliterates
 9011010	1Sam.11.10	7	36	39	τὸν	G3588	ὁ	T-ASM	0.9780	model	61.19	b	several parses	τόν	2	G3588|ὁ|T-ASM|nt-form|1638 ; G3588|ὁ|T-DSF|nt-form|1	G3588|ὁ|T-DSF|nt-form|1									
 9011010	1Sam.11.10	8	40	50	ʼΑμμανίτην							d	name-like: no candidate	ἀμμανίτην	0									no matching Hebrew name		
 9011010	1Sam.11.10	9	52	58	αὔριον	G839	αὔριον	ADV	0.9965	unique	inf	a	one reading	αὔριον	1	G839|αὔριον|ADV|nt-form|15										
@@ -7541,7 +7541,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 9013018	1Sam.13.18	12	57	60	μία	G1520	εἷς	A-NSF	0.9965	unique	inf	a	one reading	μία	1	G1520|εἷς|A-NSF|nt-form|17										
 9013018	1Sam.13.18	13	61	72	ἐπιβλέπουσα	G1914	ἐπιβλέπω	V-PAP-NSF	0.9677	model	94.75	b	several parses	ἐπιβλέπουσα	2	G1914|ἐπιβλέπω|V-PAP-NSF|analyser|1 ; G1914|ἐπιβλέπω|V-PAP-VSF|analyser|1	G1914|ἐπιβλέπω|V-PAP-VSF|analyser|1									
 9013018	1Sam.13.18	14	73	77	ὁδὸν	G3598	ὁδός	N-ASF	0.9965	unique	inf	a	one reading	ὁδόν	1	G3598|ὁδός|N-ASF|nt-form|52										
-9013018	1Sam.13.18	15	78	83	Γαβαὲ	H1387	Γαβαέ		0.9895	hebrew-nearby	9.08978	d	name-like: no candidate	γαβαέ	0					9013016#8 H1387G גֶ֣בַע Geba	9.09	N-???-L	tahot			transliterates
+9013018	1Sam.13.18	15	78	83	Γαβαὲ	H1387	Γαβαέ		0.9855	hebrew-nearby	9.08978	d	name-like: no candidate	γαβαέ	0					9013016#8 H1387G גֶ֣בַע Geba	9.09	N-???-L	tahot			transliterates
 9013018	1Sam.13.18	16	84	87	τὴν	G3588	ὁ	T-ASF	0.9965	unique	inf	a	one reading	τήν	1	G3588|ὁ|T-ASF|nt-form|1579										
 9013018	1Sam.13.18	17	88	100	εἰσκύπτουσαν	G20292	εἰσκύπτω	V-PAP-ASF	0.9744	unique	inf	a	one reading	εἰσκύπτουσαν	1	G20292|εἰσκύπτω|V-PAP-ASF|analyser|1										
 9013018	1Sam.13.18	18	101	104	ἐπὶ	G1909	ἐπί	PREP	0.9965	unique	inf	a	one reading	ἐπί	1	G1909|ἐπί|PREP|nt-form|675										
@@ -7626,7 +7626,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 9013022	1Sam.13.22	4	20	27	ἡμέραις	G2250	ἡμέρα	N-DPF	0.9965	unique	inf	a	one reading	ἡμέραισ	1	G2250|ἡμέρα|N-DPF|nt-form|49										
 9013022	1Sam.13.22	5	28	31	τοῦ	G3588	ὁ	T-GSM	0.9890	model	67.55	c	several words	τοῦ	4	G3588|ὁ|T-GSM|nt-form|2028 ; G3588|ὁ|T-GSN|nt-form|622 ; G846|αὐτός|P-GSN|nt-form|1 ; G846|αὐτός|P-GSM|nt-form+paradigm|0	G3588|ὁ|T-GSN|nt-form|622									
 9013022	1Sam.13.22	6	32	39	πολέμου	G4171	πόλεμος	N-GSM	0.9371	model	124.2	c	several words	πολέμου	2	G4171|πόλεμος|N-GSM|analyser|1 ; G20978|πολεμόω|V-PAM-2S|analyser|0.4654	G20978|πολεμόω|V-PAM-2S|analyser|0.4654									
-9013022	1Sam.13.22	7	40	46	Μαχμὰς	H4363	Μαχμάς		0.9895	hebrew-nearby	12.7573	d	name-like: no candidate	μαχμάσ	0					9013023#6 H4363 מִכְמָֽשׂ Michmash	12.76	N-???-L	tahot			transliterates
+9013022	1Sam.13.22	7	40	46	Μαχμὰς	H4363	Μαχμάς		0.9855	hebrew-nearby	12.7573	d	name-like: no candidate	μαχμάσ	0					9013023#6 H4363 מִכְמָֽשׂ Michmash	12.76	N-???-L	tahot			transliterates
 9013022	1Sam.13.22	8	48	51	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 9013022	1Sam.13.22	9	52	55	οὐχ	G3756	οὐ	PRT-N	0.9965	unique	inf	a	one reading	οὐχ	1	G3756|οὐ|PRT-N|nt-form|108										
 9013022	1Sam.13.22	10	56	62	εὑρέθη	G2147	εὑρίσκω	V-API-3S	0.9965	unique	inf	a	one reading	εὑρέθη	1	G2147|εὑρίσκω|V-API-3S|nt-form|13										
@@ -8258,7 +8258,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 9014023	1Sam.14.23	11	54	61	πόλεμος	G4171	πόλεμος	N-NSM	0.9965	unique	inf	a	one reading	πόλεμοσ	1	G4171|πόλεμος|N-NSM|nt-form|1										
 9014023	1Sam.14.23	12	62	68	διῆλθε	G1330	διέρχομαι	V-2AAI-3S	0.9965	unique	inf	a	one reading	διῆλθε	1	G1330|διέρχομαι|V-2AAI-3S|nt-form:movable-nu|2										
 9014023	1Sam.14.23	13	69	72	τὴν	G3588	ὁ	T-ASF	0.9965	unique	inf	a	one reading	τήν	1	G3588|ὁ|T-ASF|nt-form|1579										
-9014023	1Sam.14.23	14	73	78	Βαμώθ	H1120	Βαμώθ		0.9395	hebrew-consistency	0	d	name-like: no candidate	βαμώθ	0					4021019#4 H1120G בָּמֽוֹת Bamoth	17.35	N-ASF-L	tahot			transliterates
+9014023	1Sam.14.23	14	73	78	Βαμώθ	H1120	Βαμώθ		0.9355	hebrew-consistency	0	d	name-like: no candidate	βαμώθ	0					4021019#4 H1120G בָּמֽוֹת Bamoth	17.35	N-ASF-L	tahot			transliterates
 9014023	1Sam.14.23	15	80	83	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 9014023	1Sam.14.23	16	84	87	πᾶς	G3956	πᾶς	A-NSM	0.9982	model	196.1	b	several parses	πᾶσ	2	G3956|πᾶς|A-NSM|nt-form|98 ; G3956|πᾶς|A-VSM|nt-form|1	G3956|πᾶς|A-VSM|nt-form|1									
 9014023	1Sam.14.23	17	88	89	ὁ	G3588	ὁ	T-NSM	0.9982	model	249.9	b	several parses	ὁ	2	G3588|ὁ|T-NSM|nt-form|3129 ; G3588|ὁ|T-VSM|nt-form|43	G3588|ὁ|T-VSM|nt-form|43									
@@ -9221,7 +9221,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 9015004	1Sam.15.4	6	33	45	ἐπισκέπτεται	G1980	ἐπισκέπτομαι	V-PNI-3S	0.9744	unique	inf	a	one reading	ἐπισκέπτεται	1	G1980|ἐπισκέπτομαι|V-PNI-3S|analyser|1										
 9015004	1Sam.15.4	7	46	52	αὐτοὺς	G846	αὐτός	P-APM	0.9965	unique	inf	a	one reading	αὐτούσ	1	G846|αὐτός|P-APM|nt-form|365										
 9015004	1Sam.15.4	8	53	55	ἐν	G1722	ἐν	PREP	0.9965	unique	inf	a	one reading	ἐν	1	G1722|ἐν|PREP|nt-form|2829										
-9015004	1Sam.15.4	9	56	65	Γαλγάλοις	H1537	Γάλγαλα		0.9895	hebrew-nearby	17.0978	d	name-like: no candidate	γαλγάλοισ	0					9015012#19 H1537G גִּלְגָּֽל Gilgal	17.10	N-DPN-L	tahot			transliterates
+9015004	1Sam.15.4	9	56	65	Γαλγάλοις	H1537	Γάλγαλα		0.9855	hebrew-nearby	17.0978	d	name-like: no candidate	γαλγάλοισ	0					9015012#19 H1537G גִּלְגָּֽל Gilgal	17.10	N-DPN-L	tahot			transliterates
 9015004	1Sam.15.4	10	66	77	τετρακοσίας	G5071	τετρακόσιοι	A-APF	0.9441	model	49.79	b	several parses	τετρακοσίασ	2	G5071|τετρακόσιοι|A-APF|analyser|1 ; G5071|τετρακόσιοι|A-GSF|analyser|0.5	G5071|τετρακόσιοι|A-GSF|analyser|0.5									
 9015004	1Sam.15.4	11	78	86	χιλιάδας	G5505	χιλιάς	N-APF	0.9744	unique	inf	a	one reading	χιλιάδασ	1	G5505|χιλιάς|N-APF|analyser|1										
 9015004	1Sam.15.4	12	87	95	ταγμάτων	G5001	τάγμα	N-GPN	0.9744	unique	inf	a	one reading	ταγμάτων	1	G5001|τάγμα|N-GPN|analyser|1										
@@ -11044,7 +11044,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 9017040	1Sam.17.40	44	246	255	ἀλλόφυλον	G246	ἀλλόφυλος	A-ASM	0.8727	model	55.71	b	several parses	ἀλλόφυλον	5	G246|ἀλλόφυλος|A-ASM|analyser|1 ; G246|ἀλλόφυλος|A-ASN|analyser|1 ; G246|ἀλλόφυλος|A-NSN|analyser|1 ; G246|ἀλλόφυλος|A-VSN|analyser|1 ; G246|ἀλλόφυλος|A-ASF|analyser|0.09	G246|ἀλλόφυλος|A-ASF|analyser|0.09									
 9017042	1Sam.17.42	0	0	3	Καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 9017042	1Sam.17.42	1	4	8	εἶδε	G1492	εἴδω	V-2AAI-3S	0.9965	unique	inf	a	one reading	εἶδε	1	G1492|εἴδω|V-2AAI-3S|nt-form:movable-nu|43										
-9017042	1Sam.17.42	2	9	15	Γολιὰθ	H1555	Γολιάθ		0.9895	hebrew-nearby	15.2324	d	name-like: no candidate	γολιάθ	0		H446			9017004#6 H1555 גָּלְיָ֥ת Goliath	17.92	N-?SM-P	tahot			transliterates
+9017042	1Sam.17.42	2	9	15	Γολιὰθ	H1555	Γολιάθ		0.9855	hebrew-nearby	15.2324	d	name-like: no candidate	γολιάθ	0		H446			9017004#6 H1555 גָּלְיָ֥ת Goliath	17.92	N-?SM-P	tahot			transliterates
 9017042	1Sam.17.42	3	16	19	τὸν	G3588	ὁ	T-ASM	0.9862	model	110.2	b	several parses	τόν	2	G3588|ὁ|T-ASM|nt-form|1638 ; G3588|ὁ|T-DSF|nt-form|1	G3588|ὁ|T-DSF|nt-form|1									
 9017042	1Sam.17.42	4	20	25	Δαυὶδ	G1138	Δαυείδ, Δαυίδ, Δαβίδ		0.9965	unique	inf	a	one reading	δαυίδ	1	G1138|Δαυείδ, Δαυίδ, Δαβίδ||nt-form|59										
 9017042	1Sam.17.42	5	27	30	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
@@ -11332,7 +11332,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 9017052	1Sam.17.52	16	102	105	ἕως	G2193	ἕως	PREP	0.9965	unique	inf	a	one reading	ἕωσ	1	G2193|ἕως|PREP|nt-form|148										
 9017052	1Sam.17.52	17	106	109	τῆς	G3588	ὁ	T-GSF	0.9965	unique	inf	a	one reading	τῆσ	1	G3588|ὁ|T-GSF|nt-form|1350										
 9017052	1Sam.17.52	18	110	115	πύλης	G4439	πύλη	N-GSF	0.9965	unique	inf	a	one reading	πύλησ	1	G4439|πύλη|N-GSF|nt-form|3										
-9017052	1Sam.17.52	19	116	126	ʼΑσκάλωνος	H831	Ἀσκάλωνος		0.9395	hebrew-consistency	0	d	name-like: no candidate	ἀσκάλωνοσ	0					9006017#13 H0831 אַשְׁקְל֣וֹן Ashkelon	18.21	N-NSM-L	tahot			transliterates
+9017052	1Sam.17.52	19	116	126	ʼΑσκάλωνος	H831	Ἀσκάλωνος		0.9355	hebrew-consistency	0	d	name-like: no candidate	ἀσκάλωνοσ	0					9006017#13 H0831 אַשְׁקְל֣וֹן Ashkelon	18.21	N-NSM-L	tahot			transliterates
 9017052	1Sam.17.52	20	128	131	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 9017052	1Sam.17.52	21	132	138	ἔπεσον	G4098	πίπτω	V-2AAI-3P	0.9441	model	43.29	b	several parses	ἔπεσον	2	G4098|πίπτω|V-2AAI-1S|analyser|1 ; G4098|πίπτω|V-2AAI-3P|analyser|1	G4098|πίπτω|V-2AAI-1S|analyser|1									
 9017052	1Sam.17.52	22	139	149	τραυματίαι	G9470	τραυματίας	N-NPM	0.9735	model	118.8	b	several parses	τραυματίαι	2	G9470|τραυματίας|N-NPM|analyser|1 ; G9470|τραυματίας|N-VPM|analyser|1	G9470|τραυματίας|N-VPM|analyser|1									
@@ -12358,7 +12358,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 9020002	1Sam.20.2	0	0	3	Καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 9020002	1Sam.20.2	1	4	9	εἶπεν	G2036	ἔπω, ἐρῶ, εἶπον	V-2AAI-3S	0.9965	unique	inf	a	one reading	εἶπεν	1	G2036|ἔπω, ἐρῶ, εἶπον|V-2AAI-3S|nt-form|626										
 9020002	1Sam.20.2	2	10	14	αὐτῷ	G846	αὐτός	P-DSM	0.9513	model	36.6	b	several parses	αὐτῷ	2	G846|αὐτός|P-DSM|nt-form|875 ; G846|αὐτός|P-DSN|nt-form|22	G846|αὐτός|P-DSN|nt-form|22									
-9020002	1Sam.20.2	3	15	22	Ἰωνάθαν	H3083	Ἰωνάθαν		0.9895	hebrew-nearby	17.1201	d	name-like: no candidate	ἰωνάθαν	0					9020001#8 H3083H יְהוֹנָתָ֗ן Jonathan	17.12	N-?SM-P	tahot			transliterates
+9020002	1Sam.20.2	3	15	22	Ἰωνάθαν	H3083	Ἰωνάθαν		0.9855	hebrew-nearby	17.1201	d	name-like: no candidate	ἰωνάθαν	0					9020001#8 H3083H יְהוֹנָתָ֗ן Jonathan	17.12	N-?SM-P	tahot			transliterates
 9020002	1Sam.20.2	4	24	31	μηδαμῶς	G3365	μηδαμῶς	PRT-N	0.9965	unique	inf	a	one reading	μηδαμῶσ	1	G3365|μηδαμῶς|PRT-N|nt-form|2										
 9020002	1Sam.20.2	5	32	35	σοι	G4771	σύ	P-2DS	0.9965	unique	inf	a	one reading	σοι	1	G4771|σύ|P-2DS|nt-form|168										
 9020002	1Sam.20.2	6	37	39	οὐ	G3756	οὐ	PRT-N	0.9965	unique	inf	a	one reading	οὐ	1	G3756|οὐ|PRT-N|nt-form|687										
@@ -13340,7 +13340,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 9020041	1Sam.20.41	34	217	224	μεγάλης	G3173	μέγας	A-GSF	0.9965	unique	inf	a	one reading	μεγάλησ	1	G3173|μέγας|A-GSF|nt-form|16										
 9020042	1Sam.20.42	0	0	3	Καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 9020042	1Sam.20.42	1	4	9	εἶπεν	G2036	ἔπω, ἐρῶ, εἶπον	V-2AAI-3S	0.9965	unique	inf	a	one reading	εἶπεν	1	G2036|ἔπω, ἐρῶ, εἶπον|V-2AAI-3S|nt-form|626										
-9020042	1Sam.20.42	2	10	17	Ἰωνάθαν	H3083	Ἰωνάθαν		0.9895	hebrew-nearby	17.1201	d	name-like: no candidate	ἰωνάθαν	0					9020042#2 H3083H יְהוֹנָתָ֛ן Jonathan	17.12	N-?SM-P	tahot			transliterates
+9020042	1Sam.20.42	2	10	17	Ἰωνάθαν	H3083	Ἰωνάθαν		0.9855	hebrew-nearby	17.1201	d	name-like: no candidate	ἰωνάθαν	0					9020042#2 H3083H יְהוֹנָתָ֛ן Jonathan	17.12	N-?SM-P	tahot			transliterates
 9020042	1Sam.20.42	3	18	20	τῷ	G3588	ὁ	T-DSM	0.9637	model	53.94	b	several parses	τῷ	2	G3588|ὁ|T-DSM|nt-form|863 ; G3588|ὁ|T-DSN|nt-form|424	G3588|ὁ|T-DSN|nt-form|424									
 9020042	1Sam.20.42	4	21	26	Δαυὶδ	G1138	Δαυείδ, Δαυίδ, Δαβίδ		0.9965	unique	inf	a	one reading	δαυίδ	1	G1138|Δαυείδ, Δαυίδ, Δαβίδ||nt-form|59										
 9020042	1Sam.20.42	5	28	35	πορεύου	G4198	πορεύω	V-PNM-2S	0.9965	unique	inf	a	one reading	πορεύου	1	G4198|πορεύω|V-PNM-2S|nt-form|16										
@@ -13546,7 +13546,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 9021007	1Sam.21.7	0	0	3	Καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 9021007	1Sam.21.7	1	4	10	ἔδωκεν	G1325	δίδωμι	V-AAI-3S	0.9965	unique	inf	a	one reading	ἔδωκεν	1	G1325|δίδωμι|V-AAI-3S|nt-form|64										
 9021007	1Sam.21.7	2	11	15	αὐτῷ	G846	αὐτός	P-DSM	0.9513	model	34.37	b	several parses	αὐτῷ	2	G846|αὐτός|P-DSM|nt-form|875 ; G846|αὐτός|P-DSN|nt-form|22	G846|αὐτός|P-DSN|nt-form|22									
-9021007	1Sam.21.7	3	16	24	Ἀβιμέλεχ	H288	Ἀβιμέλεχ		0.9895	hebrew-nearby	14.9523	d	name-like: no candidate	ἀβιμέλεχ	0					9021008#3 H0288G אֲחִימֶ֔לֶךְ Ahimelech	14.95	N-?SM-P	tahot			stands-for
+9021007	1Sam.21.7	3	16	24	Ἀβιμέλεχ	H288	Ἀβιμέλεχ		0.9855	hebrew-nearby	14.9523	d	name-like: no candidate	ἀβιμέλεχ	0					9021008#3 H0288G אֲחִימֶ֔לֶךְ Ahimelech	14.95	N-?SM-P	tahot			stands-for
 9021007	1Sam.21.7	4	25	26	ὁ	G3588	ὁ	T-NSM	0.9982	model	174.1	b	several parses	ὁ	2	G3588|ὁ|T-NSM|nt-form|3129 ; G3588|ὁ|T-VSM|nt-form|43	G3588|ὁ|T-VSM|nt-form|43									
 9021007	1Sam.21.7	5	27	33	ἱερεὺς	G2409	ἱερεύς	N-NSM	0.9965	unique	inf	a	one reading	ἱερεύσ	1	G2409|ἱερεύς|N-NSM|nt-form|12										
 9021007	1Sam.21.7	6	34	38	τοὺς	G3588	ὁ	T-APM	0.9965	unique	inf	a	one reading	τούσ	1	G3588|ὁ|T-APM|nt-form|747										
@@ -15793,7 +15793,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 9025001	1Sam.25.1	23	149	152	εἰς	G1519	εἰς	PREP	0.9965	unique	inf	a	one reading	εἰσ	1	G1519|εἰς|PREP|nt-form|1802										
 9025001	1Sam.25.1	24	153	156	τὴν	G3588	ὁ	T-ASF	0.9965	unique	inf	a	one reading	τήν	1	G3588|ὁ|T-ASF|nt-form|1579										
 9025001	1Sam.25.1	25	157	163	ἔρημον	G2048	ἔρημος	A-ASF	0.9780	model	60.7	b	several parses	ἔρημον	2	G2048|ἔρημος|A-ASF|nt-form|8 ; G2048|ἔρημος|A-ASM|nt-form|6	G2048|ἔρημος|A-ASM|nt-form|6									
-9025001	1Sam.25.1	26	164	168	Μαών	H4584	Μαών		0.9395	hebrew-consistency	0	d	name-like: no candidate	μαών	0					9023024#9 H4584G מָעוֹן֙ Maon	9.17	N-???-L	tahot			transliterates
+9025001	1Sam.25.1	26	164	168	Μαών	H4584	Μαών		0.9355	hebrew-consistency	0	d	name-like: no candidate	μαών	0					9023024#9 H4584G מָעוֹן֙ Maon	9.17	N-???-L	tahot			transliterates
 9025002	1Sam.25.2	0	0	3	Καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 9025002	1Sam.25.2	1	4	6	ἦν	G1510	εἰμί	V-IAI-3S	0.9965	unique	inf	a	one reading	ἦν	1	G1510|εἰμί|V-IAI-3S|nt-form|329										
 9025002	1Sam.25.2	2	7	15	ἄνθρωπος	G444	ἄνθρωπος	N-NSM	0.9965	unique	inf	a	one reading	ἄνθρωποσ	1	G444|ἄνθρωπος|N-NSM|nt-form|126										
@@ -15874,7 +15874,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 9025004	1Sam.25.4	7	34	40	κείρει	G2751	κείρω	V-PAI-3S	0.9188	model	48.06	b	several parses	κείρει	3	G2751|κείρω|V-PAI-3S|analyser|1 ; G2751|κείρω|V-PPI-2S|analyser|0.5 ; G2751|κείρω|V-PMI-2S|analyser|0.25	G2751|κείρω|V-PMI-2S|analyser|0.25									
 9025004	1Sam.25.4	8	41	46	Νάβαλ	H5037	Νάβαλ		0.9950	hebrew-verse	14.3515	d	name-like: no candidate	νάβαλ	0					9025004#6 H5037 נָבָ֖ל Nabal	14.35	N-?SM-P	tahot			transliterates
 9025004	1Sam.25.4	9	47	48	ὁ	G3588	ὁ	T-NSM	0.9835	model	75.18	b	several parses	ὁ	2	G3588|ὁ|T-NSM|nt-form|3129 ; G3588|ὁ|T-VSM|nt-form|43	G3588|ὁ|T-VSM|nt-form|43									
-9025004	1Sam.25.4	10	49	58	Καρμήλιος	H3760	Καρμήλιος		0.9895	hebrew-nearby	13.508	d	name-like: no candidate	καρμήλιοσ	0					9025005#9 H3760G כַרְמֶ֙לָ Carmel	13.51	N-NSM-L	tahot			transliterates
+9025004	1Sam.25.4	10	49	58	Καρμήλιος	H3760	Καρμήλιος		0.9855	hebrew-nearby	13.508	d	name-like: no candidate	καρμήλιοσ	0					9025005#9 H3760G כַרְמֶ֙לָ Carmel	13.51	N-NSM-L	tahot			transliterates
 9025004	1Sam.25.4	11	59	61	τὸ	G3588	ὁ	T-ASN	0.9203	model	71.51	b	several parses	τό	3	G3588|ὁ|T-ASN|nt-form|1135 ; G3588|ὁ|T-NSN|nt-form|614 ; G3588|ὁ|T-VSN|nt-form|6	G3588|ὁ|T-NSN|nt-form|614									
 9025004	1Sam.25.4	12	62	70	ποίμνιον	G4168	ποίμνιον	N-ASN	0.9203	model	71.51	b	several parses	ποίμνιον	3	G4168|ποίμνιον|N-ASN|nt-form|1 ; G4168|ποίμνιον|N-VSN|nt-form|1 ; G4168|ποίμνιον|N-NSN|nt-form+paradigm|0	G4168|ποίμνιον|N-NSN|nt-form+paradigm|0									
 9025004	1Sam.25.4	13	71	76	αὐτοῦ	G846	αὐτός	P-GSM	0.9420	model	29.76	c	several words	αὐτοῦ	5	G846|αὐτός|P-GSM|nt-form|1456 ; G846|αὐτός|P-GSN|nt-form|52 ; G847|αὐτοῦ|ADV|nt-form|5 ; G1438|ἑαυτοῦ|F-3GSM|nt-form|1 ; G1438|ἑαυτοῦ|F-3GSN|nt-form+paradigm|0	G846|αὐτός|P-GSN|nt-form|52									
@@ -16337,7 +16337,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 9025022	1Sam.25.22	12	66	72	πάντων	G3956	πᾶς	A-GPN	0.7052	model	9.513	b	several parses	πάντων	2	G3956|πᾶς|A-GPM|nt-form|90 ; G3956|πᾶς|A-GPN|nt-form|48	G3956|πᾶς|A-GPM|nt-form|90									
 9025022	1Sam.25.22	13	73	76	τῶν	G3588	ὁ	T-GPN	0.5960	model	9.513	b	several parses	τῶν	3	G3588|ὁ|T-GPM|nt-form|848 ; G3588|ὁ|T-GPN|nt-form|264 ; G3588|ὁ|T-GPF|nt-form|147	G3588|ὁ|T-GPM|nt-form|848									
 9025022	1Sam.25.22	14	77	80	τοῦ	G3588	ὁ	T-GSM	0.9420	model	33.14	c	several words	τοῦ	4	G3588|ὁ|T-GSM|nt-form|2028 ; G3588|ὁ|T-GSN|nt-form|622 ; G846|αὐτός|P-GSN|nt-form|1 ; G846|αὐτός|P-GSM|nt-form+paradigm|0	G3588|ὁ|T-GSN|nt-form|622									
-9025022	1Sam.25.22	15	81	86	Νάβαλ	H5037	Νάβαλ		0.9895	hebrew-nearby	10.4558	d	name-like: no candidate	νάβαλ	0		H4324			9025003#3 H5037 נָבָ֔ל Nabal	14.35	N-GSM-P	tahot			transliterates
+9025022	1Sam.25.22	15	81	86	Νάβαλ	H5037	Νάβαλ		0.9855	hebrew-nearby	10.4558	d	name-like: no candidate	νάβαλ	0		H4324			9025003#3 H5037 נָבָ֔ל Nabal	14.35	N-GSM-P	tahot			transliterates
 9025022	1Sam.25.22	16	87	90	ἕως	G2193	ἕως	PREP	0.9965	unique	inf	a	one reading	ἕωσ	1	G2193|ἕως|PREP|nt-form|148										
 9025022	1Sam.25.22	17	91	95	πρωΐ	G4404	πρωΐ	ADV	0.9965	unique	inf	a	one reading	πρωί	1	G4404|πρωΐ|ADV|nt-form|12										
 9025022	1Sam.25.22	18	96	104	οὐροῦντα	G8568	οὐρέω	V-PAP-ASM	0.5978	model	3.11	b	several parses	οὐροῦντα	3	G8568|οὐρέω|V-PAP-APN|analyser|1 ; G8568|οὐρέω|V-PAP-ASM|analyser|1 ; G8568|οὐρέω|V-PAP-NPN|analyser|1	G8568|οὐρέω|V-PAP-APN|analyser|1									
@@ -17048,7 +17048,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 9026004	1Sam.26.4	8	51	56	Σαοὺλ	G4549	Σαούλ		0.9965	unique	inf	a	one reading	σαούλ	1	G4549|Σαούλ||nt-form|9										
 9026004	1Sam.26.4	9	57	64	ἕτοιμος	G2092	ἕτοιμος	A-NSM	0.9965	unique	inf	a	one reading	ἕτοιμοσ	1	G2092|ἕτοιμος|A-NSM|nt-form|3										
 9026004	1Sam.26.4	10	65	67	ἐκ	G1537	ἐκ	PREP	0.9965	unique	inf	a	one reading	ἐκ	1	G1537|ἐκ|PREP|nt-form|697										
-9026004	1Sam.26.4	11	68	73	Κεϊλά	H7084	Κειλά		0.9395	hebrew-consistency	0	d	name-like: no candidate	κειλά	0					9023001#7 H7084 קְעִילָ֔ה Keilah	12.99	N-G??-L	tahot			transliterates
+9026004	1Sam.26.4	11	68	73	Κεϊλά	H7084	Κειλά		0.9355	hebrew-consistency	0	d	name-like: no candidate	κειλά	0					9023001#7 H7084 קְעִילָ֔ה Keilah	12.99	N-G??-L	tahot			transliterates
 9026005	1Sam.26.5	0	0	3	Καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 9026005	1Sam.26.5	1	4	10	ἀνέστη	G450	ἀνίστημι	V-2AAI-3S	0.9965	unique	inf	a	one reading	ἀνέστη	1	G450|ἀνίστημι|V-2AAI-3S|nt-form|16										
 9026005	1Sam.26.5	2	11	16	Δαυὶδ	G1138	Δαυείδ, Δαυίδ, Δαβίδ		0.9965	unique	inf	a	one reading	δαυίδ	1	G1138|Δαυείδ, Δαυίδ, Δαβίδ||nt-form|59										
@@ -19745,7 +19745,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 9030028	1Sam.30.28	16	76	79	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 9030028	1Sam.30.28	17	80	84	τοὶς	G3588	ὁ	T-DPM	0.9333	tolerant	16.47	u	tolerant match only	τοίσ	2	G3588|ὁ|T-DPM|nt-tolerant|472 ; G3588|ὁ|T-DPN|nt-tolerant|167	G3588|ὁ|T-DPN|nt-tolerant|167									
 9030028	1Sam.30.28	18	85	87	ἐν	G1722	ἐν	PREP	0.9965	unique	inf	a	one reading	ἐν	1	G1722|ἐν|PREP|nt-form|2829										
-9030028	1Sam.30.28	19	88	91	Γὲθ	H1661	Γέθ		0.9395	hebrew-consistency	0	d	name-like: no candidate	γέθ	0					6011022#9 H1661 גַ֥ת Gath	11.26	N-D??-L	tahot			transliterates
+9030028	1Sam.30.28	19	88	91	Γὲθ	H1661	Γέθ		0.9355	hebrew-consistency	0	d	name-like: no candidate	γέθ	0					6011022#9 H1661 גַ֥ת Gath	11.26	N-D??-L	tahot			transliterates
 9030028	1Sam.30.28	20	93	96	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 9030028	1Sam.30.28	21	97	101	τοῖς	G3588	ὁ	T-DPM	0.7052	model	15.45	b	several parses	τοῖσ	2	G3588|ὁ|T-DPM|nt-form|472 ; G3588|ὁ|T-DPN|nt-form|167	G3588|ὁ|T-DPN|nt-form|167									
 9030028	1Sam.30.28	22	102	104	ἐν	G1722	ἐν	PREP	0.9965	unique	inf	a	one reading	ἐν	1	G1722|ἐν|PREP|nt-form|2829										
@@ -19761,7 +19761,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 9030029	1Sam.30.29	0	0	3	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 9030029	1Sam.30.29	1	4	8	τοῖς	G3588	ὁ	T-DPM	0.7052	model	15.45	b	several parses	τοῖσ	2	G3588|ὁ|T-DPM|nt-form|472 ; G3588|ὁ|T-DPN|nt-form|167	G3588|ὁ|T-DPN|nt-form|167									
 9030029	1Sam.30.29	2	9	11	ἐν	G1722	ἐν	PREP	0.9965	unique	inf	a	one reading	ἐν	1	G1722|ἐν|PREP|nt-form|2829										
-9030029	1Sam.30.29	3	12	19	Καρμήλῳ	H3760	Κάρμηλος		0.9395	hebrew-consistency	0	d	name-like: no candidate	καρμήλῳ	0					6019026#5 H3760G כַרְמֶל֙ Carmel	14.90	N-DSM-L	tahot			transliterates
+9030029	1Sam.30.29	3	12	19	Καρμήλῳ	H3760	Κάρμηλος		0.9355	hebrew-consistency	0	d	name-like: no candidate	καρμήλῳ	0					6019026#5 H3760G כַרְמֶל֙ Carmel	14.90	N-DSM-L	tahot			transliterates
 9030029	1Sam.30.29	4	21	24	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 9030029	1Sam.30.29	5	25	29	τοῖς	G3588	ὁ	T-DPM	0.7052	model	15.45	b	several parses	τοῖσ	2	G3588|ὁ|T-DPM|nt-form|472 ; G3588|ὁ|T-DPN|nt-form|167	G3588|ὁ|T-DPN|nt-form|167									
 9030029	1Sam.30.29	6	30	32	ἐν	G1722	ἐν	PREP	0.9965	unique	inf	a	one reading	ἐν	1	G1722|ἐν|PREP|nt-form|2829										
@@ -20101,7 +20101,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 9031012	1Sam.31.12	15	90	93	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 9031012	1Sam.31.12	16	94	96	τὸ	G3588	ὁ	T-ASN	0.9203	model	66.04	b	several parses	τό	3	G3588|ὁ|T-ASN|nt-form|1135 ; G3588|ὁ|T-NSN|nt-form|614 ; G3588|ὁ|T-VSN|nt-form|6	G3588|ὁ|T-NSN|nt-form|614									
 9031012	1Sam.31.12	17	97	101	σῶμα	G4983	σῶμα	N-ASN	0.9203	model	66.04	b	several parses	σῶμα	3	G4983|σῶμα|N-NSN|nt-form|41 ; G4983|σῶμα|N-ASN|nt-form|31 ; G4983|σῶμα|N-VSN|nt-form+paradigm|0	G4983|σῶμα|N-NSN|nt-form|41									
-9031012	1Sam.31.12	18	102	109	Ἰωνάθαν	H3083	Ἰωνάθαν		0.9895	hebrew-nearby	16.4425	d	name-like: no candidate	ἰωνάθαν	0		H3383			9031002#10 H3083H יְהוֹנָתָ֧ן Jonathan	18.12	N-?SM-P	tahot			transliterates
+9031012	1Sam.31.12	18	102	109	Ἰωνάθαν	H3083	Ἰωνάθαν		0.9855	hebrew-nearby	16.4425	d	name-like: no candidate	ἰωνάθαν	0		H3383			9031002#10 H3083H יְהוֹנָתָ֧ן Jonathan	18.12	N-?SM-P	tahot			transliterates
 9031012	1Sam.31.12	19	110	113	τοῦ	G3588	ὁ	T-GSM	0.9972	model	80.35	c	several words	τοῦ	4	G3588|ὁ|T-GSM|nt-form|2028 ; G3588|ὁ|T-GSN|nt-form|622 ; G846|αὐτός|P-GSN|nt-form|1 ; G846|αὐτός|P-GSM|nt-form+paradigm|0	G3588|ὁ|T-GSN|nt-form|622									
 9031012	1Sam.31.12	20	114	118	υἱοῦ	G5207	υἱός	N-GSM	0.9965	unique	inf	a	one reading	υἱοῦ	1	G5207|υἱός|N-GSM|nt-form|28		G5207|υἱός|N-GSM-T|nt-form|9|lower case: not a title								
 9031012	1Sam.31.12	21	119	124	αὐτοῦ	G846	αὐτός	P-GSM	0.9420	model	29.71	c	several words	αὐτοῦ	5	G846|αὐτός|P-GSM|nt-form|1456 ; G846|αὐτός|P-GSN|nt-form|52 ; G847|αὐτοῦ|ADV|nt-form|5 ; G1438|ἑαυτοῦ|F-3GSM|nt-form|1 ; G1438|ἑαυτοῦ|F-3GSN|nt-form+paradigm|0	G846|αὐτός|P-GSN|nt-form|52									

@@ -317,7 +317,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 7001014	Judg.1.14	6	32	35	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 7001014	Judg.1.14	7	36	45	ἐπέσεισεν	G7443	ἐπισείω	V-AAI-3S	0.9744	unique	inf	a	one reading	ἐπέσεισεν	1	G7443|ἐπισείω|V-AAI-3S|analyser|1										
 7001014	Judg.1.14	8	46	51	αὐτὴν	G846	αὐτός	P-ASF	0.9735	model	57.05	c	several words	αὐτήν	2	G846|αὐτός|P-ASF|nt-form|142 ; G1438|ἑαυτοῦ|F-3ASF|nt-form|1	G1438|ἑαυτοῦ|F-3ASF|nt-form|1									
-7001014	Judg.1.14	9	52	60	Γοθονιὴλ	H6274	Γοθονιήλ		0.9895	hebrew-nearby	18.1936	d	name-like: no candidate	γοθονιήλ	0					7001013#2 H6274 עָתְנִיאֵ֣ל Othniel	18.19	N-?SM-P	tahot			transliterates
+7001014	Judg.1.14	9	52	60	Γοθονιὴλ	H6274	Γοθονιήλ		0.9855	hebrew-nearby	18.1936	d	name-like: no candidate	γοθονιήλ	0					7001013#2 H6274 עָתְנִיאֵ֣ל Othniel	18.19	N-?SM-P	tahot			transliterates
 7001014	Judg.1.14	10	61	64	τοῦ	G3588	ὁ	T-GSN	0.9420	model	28.93	c	several words	τοῦ	4	G3588|ὁ|T-GSM|nt-form|2028 ; G3588|ὁ|T-GSN|nt-form|622 ; G846|αὐτός|P-GSN|nt-form|1 ; G846|αὐτός|P-GSM|nt-form+paradigm|0	G3588|ὁ|T-GSM|nt-form|2028									
 7001014	Judg.1.14	11	65	72	αἰτῆσαι	G154	αἰτέω	V-AAN	0.9965	unique	inf	a	one reading	αἰτῆσαι	1	G154|αἰτέω|V-AAN|nt-form|1										
 7001014	Judg.1.14	12	73	77	παρὰ	G3844	παρά	PREP	0.9965	unique	inf	a	one reading	παρά	1	G3844|παρά|PREP|nt-form|135										
@@ -809,7 +809,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 7001031	Judg.1.31	12	71	74	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 7001031	Judg.1.31	13	75	79	τοὺς	G3588	ὁ	T-APM	0.9965	unique	inf	a	one reading	τούσ	1	G3588|ὁ|T-APM|nt-form|747										
 7001031	Judg.1.31	14	80	92	κατοικοῦντας	G2730	κατοικέω	V-PAP-APM	0.9965	unique	inf	a	one reading	κατοικοῦντασ	1	G2730|κατοικέω|V-PAP-APM|nt-form|9										
-7001031	Judg.1.31	15	93	96	Δὼρ	H1756	Δώρ		0.9395	hebrew-consistency	0	d	name-like: no candidate	δώρ	0					7001027#15 H1756G ד֜וֹר Dor	11.32	N-???-L	tahot			transliterates
+7001031	Judg.1.31	15	93	96	Δὼρ	H1756	Δώρ		0.9355	hebrew-consistency	0	d	name-like: no candidate	δώρ	0					7001027#15 H1756G ד֜וֹר Dor	11.32	N-???-L	tahot			transliterates
 7001031	Judg.1.31	16	98	101	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 7001031	Judg.1.31	17	102	106	τοὺς	G3588	ὁ	T-APM	0.9965	unique	inf	a	one reading	τούσ	1	G3588|ὁ|T-APM|nt-form|747										
 7001031	Judg.1.31	18	107	119	κατοικοῦντας	G2730	κατοικέω	V-PAP-APM	0.9965	unique	inf	a	one reading	κατοικοῦντασ	1	G2730|κατοικέω|V-PAP-APM|nt-form|9										
@@ -961,7 +961,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 7002001	Judg.2.1	8	44	53	κλαυθμῶνα	G8016	κλαυθμών	N-ASM	0.9744	unique	inf	a	one reading	κλαυθμῶνα	1	G8016|κλαυθμών|N-ASM|analyser|1										
 7002001	Judg.2.1	9	54	57	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 7002001	Judg.2.1	10	58	61	ἐπὶ	G1909	ἐπί	PREP	0.9965	unique	inf	a	one reading	ἐπί	1	G1909|ἐπί|PREP|nt-form|675										
-7002001	Judg.2.1	11	62	68	Βαιθὴλ	H1008	Βαιθήλ		0.9895	hebrew-nearby	6.52906	d	name-like: no candidate	βαιθήλ	0		H1179			7001022#6 H1008G בֵּֽית אֵ֑ל Bethel	12.43	N-???-L	tahot			transliterates
+7002001	Judg.2.1	11	62	68	Βαιθὴλ	H1008	Βαιθήλ		0.9855	hebrew-nearby	6.52906	d	name-like: no candidate	βαιθήλ	0		H1179			7001022#6 H1008G בֵּֽית אֵ֑ל Bethel	12.43	N-???-L	tahot			transliterates
 7002001	Judg.2.1	12	69	72	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 7002001	Judg.2.1	13	73	76	ἐπὶ	G1909	ἐπί	PREP	0.9965	unique	inf	a	one reading	ἐπί	1	G1909|ἐπί|PREP|nt-form|675										
 7002001	Judg.2.1	14	77	80	τὸν	G3588	ὁ	T-ASM	0.9940	model	143.9	b	several parses	τόν	2	G3588|ὁ|T-ASM|nt-form|1638 ; G3588|ὁ|T-DSF|nt-form|1	G3588|ὁ|T-DSF|nt-form|1									
@@ -1947,7 +1947,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 7003019	Judg.3.19	18	100	107	βασιλεῦ	G935	βασιλεύς	N-VSM	0.9965	unique	inf	a	one reading	βασιλεῦ	1	G935|βασιλεύς|N-VSM|nt-form|3		G935|βασιλεύς|N-VSM-T|nt-form|6|lower case: not a title								
 7003019	Judg.3.19	19	109	112	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 7003019	Judg.3.19	20	113	118	εἶπεν	G2036	ἔπω, ἐρῶ, εἶπον	V-2AAI-3S	0.9965	unique	inf	a	one reading	εἶπεν	1	G2036|ἔπω, ἐρῶ, εἶπον|V-2AAI-3S|nt-form|626										
-7003019	Judg.3.19	21	119	124	Ἐγλὼμ	H5700	Ἐγλώμ		0.9895	hebrew-nearby	11.1677	d	name-like: no candidate	ἐγλώμ	0					7003017#4 H5700H עֶגְל֖וֹן Eglon	11.17	N-?SM-P	tahot			transliterates
+7003019	Judg.3.19	21	119	124	Ἐγλὼμ	H5700	Ἐγλώμ		0.9855	hebrew-nearby	11.1677	d	name-like: no candidate	ἐγλώμ	0					7003017#4 H5700H עֶגְל֖וֹן Eglon	11.17	N-?SM-P	tahot			transliterates
 7003019	Judg.3.19	22	125	129	πρὸς	G4314	πρός	PREP	0.9965	unique	inf	a	one reading	πρόσ	1	G4314|πρός|PREP|nt-form|734										
 7003019	Judg.3.19	23	130	135	αὐτὸν	G846	αὐτός	P-ASM	0.9965	unique	inf	a	one reading	αὐτόν	1	G846|αὐτός|P-ASM|nt-form|1006										
 7003019	Judg.3.19	24	137	142	σιώπα	G4623	σιωπάω	V-PAM-2S	0.9965	unique	inf	a	one reading	σιώπα	1	G4623|σιωπάω|V-PAM-2S|nt-form|1										
@@ -2392,7 +2392,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 7004005	Judg.4.5	27	142	148	κρίσιν	G2920	κρίσις	N-ASF	0.9965	unique	inf	a	one reading	κρίσιν	1	G2920|κρίσις|N-ASF|nt-form|15										
 7004006	Judg.4.6	0	0	3	Καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 7004006	Judg.4.6	1	4	13	ἀπέστειλε	G649	ἀποστέλλω	V-AAI-3S	0.9965	unique	inf	a	one reading	ἀπέστειλε	1	G649|ἀποστέλλω|V-AAI-3S|nt-form:movable-nu|38										
-7004006	Judg.4.6	2	14	21	Δεββῶρα	H1683	Δεββῶρα		0.9895	hebrew-nearby	15.5547	d	name-like: no candidate	δεββῶρα	0					7004005#5 H1683H דְּבוֹרָ֗ה Deborah	15.55	N-NSF-P	tahot			transliterates
+7004006	Judg.4.6	2	14	21	Δεββῶρα	H1683	Δεββῶρα		0.9855	hebrew-nearby	15.5547	d	name-like: no candidate	δεββῶρα	0					7004005#5 H1683H דְּבוֹרָ֗ה Deborah	15.55	N-NSF-P	tahot			transliterates
 7004006	Judg.4.6	3	22	25	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 7004006	Judg.4.6	4	26	33	ἐκάλεσε	G2564	καλέω	V-AAI-3S	0.9965	unique	inf	a	one reading	ἐκάλεσε	1	G2564|καλέω|V-AAI-3S|nt-form:movable-nu|10										
 7004006	Judg.4.6	5	34	37	τὸν	G3588	ὁ	T-ASM	0.9862	model	111.5	b	several parses	τόν	2	G3588|ὁ|T-ASM|nt-form|1638 ; G3588|ὁ|T-DSF|nt-form|1	G3588|ὁ|T-DSF|nt-form|1									
@@ -2770,7 +2770,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 7004018	Judg.4.18	27	166	175	ἐπιβολαίῳ	G7389	ἐπιβόλαιον	N-DSN	0.9744	unique	inf	a	one reading	ἐπιβολαίῳ	1	G7389|ἐπιβόλαιον|N-DSN|analyser|1										
 7004019	Judg.4.19	0	0	3	Καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 7004019	Judg.4.19	1	4	8	εἶπε	G2036	ἔπω, ἐρῶ, εἶπον	V-2AAM-2S	0.7052	model	9.254	b	several parses	εἶπε	2	G2036|ἔπω, ἐρῶ, εἶπον|V-2AAI-3S|nt-form|2 ; G2036|ἔπω, ἐρῶ, εἶπον|V-2AAM-2S|nt-form|1	G2036|ἔπω, ἐρῶ, εἶπον|V-2AAI-3S|nt-form|2									
-7004019	Judg.4.19	2	9	15	Σισάρα	H5516	Σισάρα		0.9895	hebrew-nearby	12.0075	d	name-like: no candidate	σισάρα	0					7004018#4 H5516G סִֽיסְרָא֒ Sisera	12.01	N-?SM-P	tahot			transliterates
+7004019	Judg.4.19	2	9	15	Σισάρα	H5516	Σισάρα		0.9855	hebrew-nearby	12.0075	d	name-like: no candidate	σισάρα	0					7004018#4 H5516G סִֽיסְרָא֒ Sisera	12.01	N-?SM-P	tahot			transliterates
 7004019	Judg.4.19	3	16	20	πρὸς	G4314	πρός	PREP	0.9965	unique	inf	a	one reading	πρόσ	1	G4314|πρός|PREP|nt-form|734										
 7004019	Judg.4.19	4	21	26	αὐτὴν	G846	αὐτός	P-ASF	0.9894	model	61.08	c	several words	αὐτήν	2	G846|αὐτός|P-ASF|nt-form|142 ; G1438|ἑαυτοῦ|F-3ASF|nt-form|1	G1438|ἑαυτοῦ|F-3ASF|nt-form|1									
 7004019	Judg.4.19	5	28	35	πότισόν	G4222	ποτίζω	V-AAM-2S	0.9744	unique	inf	a	one reading	πότισον	1	G4222|ποτίζω|V-AAM-2S|analyser|1										
@@ -2796,7 +2796,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 7004020	Judg.4.20	1	4	8	εἶπε	G2036	ἔπω, ἐρῶ, εἶπον	V-2AAM-2S	0.7052	model	12.77	b	several parses	εἶπε	2	G2036|ἔπω, ἐρῶ, εἶπον|V-2AAI-3S|nt-form|2 ; G2036|ἔπω, ἐρῶ, εἶπον|V-2AAM-2S|nt-form|1	G2036|ἔπω, ἐρῶ, εἶπον|V-2AAI-3S|nt-form|2									
 7004020	Judg.4.20	2	9	13	πρὸς	G4314	πρός	PREP	0.9965	unique	inf	a	one reading	πρόσ	1	G4314|πρός|PREP|nt-form|734										
 7004020	Judg.4.20	3	14	19	αὐτὴν	G846	αὐτός	P-ASF	0.9894	model	61.95	c	several words	αὐτήν	2	G846|αὐτός|P-ASF|nt-form|142 ; G1438|ἑαυτοῦ|F-3ASF|nt-form|1	G1438|ἑαυτοῦ|F-3ASF|nt-form|1									
-7004020	Judg.4.20	4	20	26	Σισάρα	H5516	Σισάρα		0.9895	hebrew-nearby	11.0075	d	name-like: no candidate	σισάρα	0					7004018#4 H5516G סִֽיסְרָא֒ Sisera	11.01	N-?SM-P	tahot			transliterates
+7004020	Judg.4.20	4	20	26	Σισάρα	H5516	Σισάρα		0.9855	hebrew-nearby	11.0075	d	name-like: no candidate	σισάρα	0					7004018#4 H5516G סִֽיסְרָא֒ Sisera	11.01	N-?SM-P	tahot			transliterates
 7004020	Judg.4.20	5	28	33	στῆθι	G2476	ἵστημι	V-2AAM-2S	0.9965	unique	inf	a	one reading	στῆθι	1	G2476|ἵστημι|V-2AAM-2S|nt-form|3										
 7004020	Judg.4.20	6	34	36	δὴ	G1211	δή	PRT	0.9965	unique	inf	a	one reading	δή	1	G1211|δή|PRT|nt-form|6										
 7004020	Judg.4.20	7	37	40	ἐπὶ	G1909	ἐπί	PREP	0.9965	unique	inf	a	one reading	ἐπί	1	G1909|ἐπί|PREP|nt-form|675										
@@ -5210,9 +5210,9 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 7007023	Judg.7.23	4	23	26	ἕως	G2193	ἕως	PREP	0.9965	unique	inf	a	one reading	ἕωσ	1	G2193|ἕως|PREP|nt-form|148										
 7007023	Judg.7.23	5	27	34	Βηθσεὲδ							d	name-like: no candidate	βηθσεέδ	0									no matching Hebrew name		
 7007023	Judg.7.23	6	35	45	Ταγαραγαθὰ							d	name-like: no candidate	ταγαραγαθά	0									no matching Hebrew name		
-7007023	Judg.7.23	7	46	56	Ἀβελμεουλὰ	H65	Ἀβελμεουλά		0.9895	hebrew-nearby	19.9772	d	name-like: no candidate	ἀβελμεουλά	0					7007022#21 H0065 אָבֵ֥ל מְחוֹלָ֖ה Abel-meholah	19.98	N-???-L	tahot			transliterates
+7007023	Judg.7.23	7	46	56	Ἀβελμεουλὰ	H65	Ἀβελμεουλά		0.9855	hebrew-nearby	19.9772	d	name-like: no candidate	ἀβελμεουλά	0					7007022#21 H0065 אָבֵ֥ל מְחוֹלָ֖ה Abel-meholah	19.98	N-???-L	tahot			transliterates
 7007023	Judg.7.23	8	57	60	ἐπὶ	G1909	ἐπί	PREP	0.9965	unique	inf	a	one reading	ἐπί	1	G1909|ἐπί|PREP|nt-form|675										
-7007023	Judg.7.23	9	61	66	Ταβάθ	H2888	Ταβάθ		0.9895	hebrew-nearby	13.0006	d	name-like: no candidate	ταβάθ	0		H1029			7007022#24 H2888 טַבָּֽת Tabbath	15.65	N-???-L	tahot			transliterates
+7007023	Judg.7.23	9	61	66	Ταβάθ	H2888	Ταβάθ		0.9855	hebrew-nearby	13.0006	d	name-like: no candidate	ταβάθ	0		H1029			7007022#24 H2888 טַבָּֽת Tabbath	15.65	N-???-L	tahot			transliterates
 7007023	Judg.7.23	10	68	71	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 7007023	Judg.7.23	11	72	79	ἐβόησαν	G994	βοάω	V-AAI-3P	0.8171	model	22.25	c	several words	ἐβόησαν	2	G994|βοάω|V-AAI-3P|analyser|1 ; G1006|βόσκω|V-AAI-3P|analyser|0.0882	G1006|βόσκω|V-AAI-3P|analyser|0.0882									
 7007023	Judg.7.23	12	80	84	ἀνὴρ	G435	ἀνήρ	N-NSM	0.9965	unique	inf	a	one reading	ἀνήρ	1	G435|ἀνήρ|N-NSM|nt-form|51										
@@ -7215,7 +7215,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 7009046	Judg.9.46	8	47	52	ἦλθον	G2064	ἔρχομαι	V-2AAI-3P	0.9637	model	45.75	b	several parses	ἦλθον	2	G2064|ἔρχομαι|V-2AAI-3P|nt-form|43 ; G2064|ἔρχομαι|V-2AAI-1S|nt-form|20	G2064|ἔρχομαι|V-2AAI-1S|nt-form|20									
 7009046	Judg.9.46	9	53	56	εἰς	G1519	εἰς	PREP	0.9965	unique	inf	a	one reading	εἰσ	1	G1519|εἰς|PREP|nt-form|1802										
 7009046	Judg.9.46	10	57	67	συνέλευσιν	G21191	συνέλευσις	N-ASF	0.9744	unique	inf	a	one reading	συνέλευσιν	1	G21191|συνέλευσις|N-ASF|analyser|1										
-7009046	Judg.9.46	11	68	79	Βαιθηλβερίθ	H1170	Βαιθηλβερίθ		0.9895	hebrew-nearby	19.5566	d	name-like: no candidate	βαιθηλβερίθ	0					7008033#13 H1170 בַּ֥עַל בְּרִ֖ית Baal-berith	19.56	N-?S?-T	tahot			transliterates
+7009046	Judg.9.46	11	68	79	Βαιθηλβερίθ	H1170	Βαιθηλβερίθ		0.9855	hebrew-nearby	19.5566	d	name-like: no candidate	βαιθηλβερίθ	0					7008033#13 H1170 בַּ֥עַל בְּרִ֖ית Baal-berith	19.56	N-?S?-T	tahot			transliterates
 7009047	Judg.9.47	0	0	3	Καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 7009047	Judg.9.47	1	4	12	ἀνηγγέλη	G312	ἀναγγέλλω	V-2API-3S	0.9965	unique	inf	a	one reading	ἀνηγγέλη	1	G312|ἀναγγέλλω|V-2API-3S|nt-form|2										
 7009047	Judg.9.47	2	13	15	τῷ	G3588	ὁ	T-DSM	0.8944	model	28.28	b	several parses	τῷ	2	G3588|ὁ|T-DSM|nt-form|863 ; G3588|ὁ|T-DSN|nt-form|424	G3588|ὁ|T-DSN|nt-form|424									
@@ -7318,7 +7318,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 7009050	Judg.9.50	1	4	12	ἐπορεύθη	G4198	πορεύω	V-AOI-3S	0.9965	unique	inf	a	one reading	ἐπορεύθη	1	G4198|πορεύω|V-AOI-3S|nt-form|12										
 7009050	Judg.9.50	2	13	21	Ἀβιμέλεχ	H40	Ἀβιμέλεχ		0.9950	hebrew-verse	22.0012	d	name-like: no candidate	ἀβιμέλεχ	0					7009050#2 H0040H אֲבִימֶ֖לֶךְ Abimelech	22.00	N-?SM-P	tahot			transliterates
 7009050	Judg.9.50	3	22	24	ἐκ	G1537	ἐκ	PREP	0.9965	unique	inf	a	one reading	ἐκ	1	G1537|ἐκ|PREP|nt-form|697										
-7009050	Judg.9.50	4	25	36	Βαιθηγβερὶθ	H1170	Βαιθηγβερίθ		0.9895	hebrew-nearby	15.4659	d	name-like: no candidate	βαιθηγβερίθ	0					7008033#13 H1170 בַּ֥עַל בְּרִ֖ית Baal-berith	15.47	N-GS?-T	tahot			transliterates
+7009050	Judg.9.50	4	25	36	Βαιθηγβερὶθ	H1170	Βαιθηγβερίθ		0.9855	hebrew-nearby	15.4659	d	name-like: no candidate	βαιθηγβερίθ	0					7008033#13 H1170 בַּ֥עַל בְּרִ֖ית Baal-berith	15.47	N-GS?-T	tahot			transliterates
 7009050	Judg.9.50	5	38	41	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 7009050	Judg.9.50	6	42	53	παρενέβαλεν	G6070	παρεμβάλλω	V-2AAI-3S	0.9744	unique	inf	a	one reading	παρενέβαλεν	1	G6070|παρεμβάλλω|V-2AAI-3S|analyser|1										
 7009050	Judg.9.50	7	54	56	ἐν	G1722	ἐν	PREP	0.9965	unique	inf	a	one reading	ἐν	1	G1722|ἐν|PREP|nt-form|2829										
@@ -8639,7 +8639,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 7011033	Judg.11.33	5	30	33	ἕως	G2193	ἕως	PREP	0.9965	unique	inf	a	one reading	ἕωσ	1	G2193|ἕως|PREP|nt-form|148										
 7011033	Judg.11.33	6	34	40	ἐλθεῖν	G2064	ἔρχομαι	V-2AAN	0.9965	unique	inf	a	one reading	ἐλθεῖν	1	G2064|ἔρχομαι|V-2AAN|nt-form|41										
 7011033	Judg.11.33	7	41	46	ἄχρις	G891	ἄχρι	PREP	0.9965	unique	inf	a	one reading	ἄχρισ	1	G891|ἄχρι|PREP|nt-form|3										
-7011033	Judg.11.33	8	47	52	Ἀρνὼν	H769	Ἀρνών		0.9395	hebrew-consistency	0	d	name-like: only common readings	ἀρνών	0			G704|ἀρήν|N-GPM|analyser|0.3|capitalised mid-sentence: a name or title		4021013#5 H0769 אַרְנוֹן֙ Arnon	11.34	N-???-L	tahot			transliterates
+7011033	Judg.11.33	8	47	52	Ἀρνὼν	H769	Ἀρνών		0.9355	hebrew-consistency	0	d	name-like: only common readings	ἀρνών	0			G704|ἀρήν|N-GPM|analyser|0.3|capitalised mid-sentence: a name or title		4021013#5 H0769 אַרְנוֹן֙ Arnon	11.34	N-???-L	tahot			transliterates
 7011033	Judg.11.33	9	53	55	ἐν	G1722	ἐν	PREP	0.9965	unique	inf	a	one reading	ἐν	1	G1722|ἐν|PREP|nt-form|2829										
 7011033	Judg.11.33	10	56	62	ἀριθμῷ	G706	ἀριθμός	N-DSM	0.9965	unique	inf	a	one reading	ἀριθμῷ	1	G706|ἀριθμός|N-DSM|nt-form|1										
 7011033	Judg.11.33	11	63	69	εἴκοσι	G1501	εἴκοσι	A-NUI	0.9965	unique	inf	a	one reading	εἴκοσι	1	G1501|εἴκοσι|A-NUI|nt-form|11										
@@ -8831,7 +8831,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 7011039	Judg.11.39	0	0	3	Καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 7011039	Judg.11.39	1	4	11	ἐγένετο	G1096	γίνομαι	V-2ADI-3S	0.9965	unique	inf	a	one reading	ἐγένετο	1	G1096|γίνομαι|V-2ADI-3S|nt-form|206										
 7011039	Judg.11.39	2	12	14	ἐν	G1722	ἐν	PREP	0.9965	unique	inf	a	one reading	ἐν	1	G1722|ἐν|PREP|nt-form|2829										
-7011039	Judg.11.39	3	15	20	τέλει	G5056	τέλος	N-DSN	0.9371	model	61.79	c	several words	τέλει	2	G5056|τέλος|N-DSN|analyser|1 ; G5055|τελέω|V-PAM-2S|analyser|0.5833	G5055|τελέω|V-PAM-2S|analyser|0.5833									
+7011039	Judg.11.39	3	15	20	τέλει	G5056	τέλος	N-DSN	0.9371	model	61.7	c	several words	τέλει	2	G5056|τέλος|N-DSN|analyser|1 ; G5055|τελέω|V-PAM-2S|analyser|0.5833	G5055|τελέω|V-PAM-2S|analyser|0.5833									
 7011039	Judg.11.39	4	21	24	τῶν	G3588	ὁ	T-GPM	0.8462	model	45.71	b	several parses	τῶν	3	G3588|ὁ|T-GPM|nt-form|848 ; G3588|ὁ|T-GPN|nt-form|264 ; G3588|ὁ|T-GPF|nt-form|147	G3588|ὁ|T-GPN|nt-form|264									
 7011039	Judg.11.39	5	25	28	δύο	G1417	δύο	A-NUI	0.9965	unique	inf	a	one reading	δύο	1	G1417|δύο|A-NUI|nt-form|128										
 7011039	Judg.11.39	6	29	34	μηνῶν	G3376	μήν	N-GPM	0.9744	unique	inf	a	one reading	μηνῶν	1	G3376|μήν|N-GPM|analyser|1										
@@ -11306,7 +11306,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 7016014	Judg.16.14	5	28	33	αὐτὸν	G846	αὐτός	P-ASM	0.9965	unique	inf	a	one reading	αὐτόν	1	G846|αὐτός|P-ASM|nt-form|1006										
 7016014	Judg.16.14	6	35	38	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 7016014	Judg.16.14	7	39	44	ἔλαβε	G2983	λαμβάνω	V-2AAI-3S	0.9965	unique	inf	a	one reading	ἔλαβε	1	G2983|λαμβάνω|V-2AAI-3S|nt-form:movable-nu|22										
-7016014	Judg.16.14	8	45	51	Δαλιδὰ	H1807	Δαλιδά		0.9895	hebrew-nearby	10.113	d	name-like: no candidate	δαλιδά	0					7016013#2 H1807 דְּלִילָ֜ה Delilah	10.11	N-?SF-P	tahot			transliterates
+7016014	Judg.16.14	8	45	51	Δαλιδὰ	H1807	Δαλιδά		0.9855	hebrew-nearby	10.113	d	name-like: no candidate	δαλιδά	0					7016013#2 H1807 דְּלִילָ֜ה Delilah	10.11	N-?SF-P	tahot			transliterates
 7016014	Judg.16.14	9	52	55	τὰς	G3588	ὁ	T-APF	0.9965	unique	inf	a	one reading	τάσ	1	G3588|ὁ|T-APF|nt-form|347										
 7016014	Judg.16.14	10	56	60	ἑπτὰ	G2033	ἑπτά	A-NUI	0.9965	unique	inf	a	one reading	ἑπτά	1	G2033|ἑπτά|A-NUI|nt-form|89										
 7016014	Judg.16.14	11	61	67	σειρὰς	G4577	σειρά	N-APF	0.9744	unique	inf	a	one reading	σειράσ	1	G4577|σειρά|N-APF|analyser|1										
@@ -11350,7 +11350,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 7016015	Judg.16.15	1	4	8	εἶπε	G2036	ἔπω, ἐρῶ, εἶπον	V-2AAM-2S	0.7052	model	2.61	b	several parses	εἶπε	2	G2036|ἔπω, ἐρῶ, εἶπον|V-2AAI-3S|nt-form|2 ; G2036|ἔπω, ἐρῶ, εἶπον|V-2AAM-2S|nt-form|1	G2036|ἔπω, ἐρῶ, εἶπον|V-2AAI-3S|nt-form|2									
 7016015	Judg.16.15	2	9	13	πρὸς	G4314	πρός	PREP	0.9965	unique	inf	a	one reading	πρόσ	1	G4314|πρός|PREP|nt-form|734										
 7016015	Judg.16.15	3	14	20	Σαμψὼν	G4546	Σαμψών		0.9965	unique	inf	a	one reading	σαμψών	1	G4546|Σαμψών||nt-form|1										
-7016015	Judg.16.15	4	21	27	Δαλιδὰ	H1807	Δαλιδά		0.9895	hebrew-nearby	9.11304	d	name-like: no candidate	δαλιδά	0					7016013#2 H1807 דְּלִילָ֜ה Delilah	9.11	N-?SF-P	tahot			transliterates
+7016015	Judg.16.15	4	21	27	Δαλιδὰ	H1807	Δαλιδά		0.9855	hebrew-nearby	9.11304	d	name-like: no candidate	δαλιδά	0					7016013#2 H1807 דְּלִילָ֜ה Delilah	9.11	N-?SF-P	tahot			transliterates
 7016015	Judg.16.15	5	29	32	πῶς	G4459	πως	PRT-I	0.9965	unique	inf	a	one reading	πῶσ	1	G4459|πως|PRT-I|nt-form|105										
 7016015	Judg.16.15	6	33	39	λέγεις	G3004	λέγω	V-PAI-2S	0.9965	unique	inf	a	one reading	λέγεισ	1	G3004|λέγω|V-PAI-2S|nt-form|24										
 7016015	Judg.16.15	7	41	48	ἠγάπηκά	G25	ἀγαπάω	V-RAI-1S	0.9744	unique	inf	a	one reading	ἠγάπηκα	1	G25|ἀγαπάω|V-RAI-1S|analyser|1										
@@ -11488,7 +11488,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 7016018	Judg.16.18	45	283	288	αὐτῶν	G846	αὐτός	P-GPM	0.7607	model	21.15	b	several parses	αὐτῶν	3	G846|αὐτός|P-GPM|nt-form|543 ; G846|αὐτός|P-GPN|nt-form|35 ; G846|αὐτός|P-GPF|nt-form|22	G846|αὐτός|P-GPF|nt-form|22									
 7016019	Judg.16.19	0	0	3	Καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 7016019	Judg.16.19	1	4	12	ἐκοίμισε	G8044	κοιμίζω	V-AAI-3S	0.9744	unique	inf	a	one reading	ἐκοίμισε	1	G8044|κοιμίζω|V-AAI-3S|analyser|1										
-7016019	Judg.16.19	2	13	19	Δαλιδὰ	H1807	Δαλιδά		0.9895	hebrew-nearby	10.113	d	name-like: no candidate	δαλιδά	0					7016018#2 H1807 דְלִילָ֗ה Delilah	10.11	N-?SF-P	tahot			transliterates
+7016019	Judg.16.19	2	13	19	Δαλιδὰ	H1807	Δαλιδά		0.9855	hebrew-nearby	10.113	d	name-like: no candidate	δαλιδά	0					7016018#2 H1807 דְלִילָ֗ה Delilah	10.11	N-?SF-P	tahot			transliterates
 7016019	Judg.16.19	3	20	23	τὸν	G3588	ὁ	T-ASM	0.9862	model	97.19	b	several parses	τόν	2	G3588|ὁ|T-ASM|nt-form|1638 ; G3588|ὁ|T-DSF|nt-form|1	G3588|ὁ|T-DSF|nt-form|1									
 7016019	Judg.16.19	4	24	30	Σαμψὼν	G4546	Σαμψών		0.9965	unique	inf	a	one reading	σαμψών	1	G4546|Σαμψών||nt-form|1										
 7016019	Judg.16.19	5	31	34	ἐπὶ	G1909	ἐπί	PREP	0.9965	unique	inf	a	one reading	ἐπί	1	G1909|ἐπί|PREP|nt-form|675										
@@ -11519,7 +11519,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 7016019	Judg.16.19	30	177	182	αὐτοῦ	G846	αὐτός	P-GSM	0.7245	model	19.82	c	several words	αὐτοῦ	5	G846|αὐτός|P-GSM|nt-form|1456 ; G846|αὐτός|P-GSN|nt-form|52 ; G847|αὐτοῦ|ADV|nt-form|5 ; G1438|ἑαυτοῦ|F-3GSM|nt-form|1 ; G1438|ἑαυτοῦ|F-3GSN|nt-form+paradigm|0	G846|αὐτός|P-GSN|nt-form|52									
 7016020	Judg.16.20	0	0	3	Καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 7016020	Judg.16.20	1	4	8	εἶπε	G2036	ἔπω, ἐρῶ, εἶπον	V-2AAI-3S	0.7052	model	5.742	b	several parses	εἶπε	2	G2036|ἔπω, ἐρῶ, εἶπον|V-2AAI-3S|nt-form|2 ; G2036|ἔπω, ἐρῶ, εἶπον|V-2AAM-2S|nt-form|1	G2036|ἔπω, ἐρῶ, εἶπον|V-2AAM-2S|nt-form|1									
-7016020	Judg.16.20	2	9	15	Δαλιδά	H1807	Δαλιδά		0.9895	hebrew-nearby	9.11304	d	name-like: no candidate	δαλιδά	0					7016018#2 H1807 דְלִילָ֗ה Delilah	9.11	N-?SF-P	tahot			transliterates
+7016020	Judg.16.20	2	9	15	Δαλιδά	H1807	Δαλιδά		0.9855	hebrew-nearby	9.11304	d	name-like: no candidate	δαλιδά	0					7016018#2 H1807 דְלִילָ֗ה Delilah	9.11	N-?SF-P	tahot			transliterates
 7016020	Judg.16.20	3	17	26	ἀλλόφυλοι	G246	ἀλλόφυλος	A-NPM	0.8563	model	24.9	b	several parses	ἀλλόφυλοι	4	G246|ἀλλόφυλος|A-NPM|analyser|1 ; G246|ἀλλόφυλος|A-VPM|analyser|1 ; G246|ἀλλόφυλος|A-NPF|analyser|0.09 ; G246|ἀλλόφυλος|A-VPF|analyser|0.09	G246|ἀλλόφυλος|A-VPM|analyser|1									
 7016020	Judg.16.20	4	27	30	ἐπὶ	G1909	ἐπί	PREP	0.9965	unique	inf	a	one reading	ἐπί	1	G1909|ἐπί|PREP|nt-form|675										
 7016020	Judg.16.20	5	31	33	σὲ	G4771	σύ	P-2AS	0.9965	unique	inf	a	one reading	σέ	1	G4771|σύ|P-2AS|nt-form|39										
@@ -14803,7 +14803,7 @@ ref	osis	token	start	end	surface	strongs	lemma	morph	confidence	method	margin	ti
 7020039	Judg.20.39	7	44	46	τὸ	G3588	ὁ	T-NSN	0.5960	model	5.742	b	several parses	τό	3	G3588|ὁ|T-ASN|nt-form|1135 ; G3588|ὁ|T-NSN|nt-form|614 ; G3588|ὁ|T-VSN|nt-form|6	G3588|ὁ|T-ASN|nt-form|1135									
 7020039	Judg.20.39	8	47	54	ἔνεδρον	G1749	ἔνεδρον	N-NSN	0.5978	model	5.742	b	several parses	ἔνεδρον	3	G1749|ἔνεδρον|N-ASN|analyser|1 ; G1749|ἔνεδρον|N-NSN|analyser|1 ; G1749|ἔνεδρον|N-VSN|analyser|1	G1749|ἔνεδρον|N-ASN|analyser|1									
 7020039	Judg.20.39	9	55	58	τὴν	G3588	ὁ	T-ASF	0.9965	unique	inf	a	one reading	τήν	1	G3588|ὁ|T-ASF|nt-form|1579										
-7020039	Judg.20.39	10	59	64	Γαβαὰ	H1390	Γαβαά		0.9895	hebrew-nearby	9.38653	d	name-like: no candidate	γαβαά	0					7020037#5 H1390H גִּבְעָ֑ה Gibeah	9.39	N-NPN-L	tahot			transliterates
+7020039	Judg.20.39	10	59	64	Γαβαὰ	H1390	Γαβαά		0.9855	hebrew-nearby	9.38653	d	name-like: no candidate	γαβαά	0					7020037#5 H1390H גִּבְעָ֑ה Gibeah	9.39	N-NPN-L	tahot			transliterates
 7020039	Judg.20.39	11	66	69	καὶ	G2532	καί	CONJ	0.9965	unique	inf	a	one reading	καί	1	G2532|καί|CONJ|nt-form|9437										
 7020039	Judg.20.39	12	70	77	ἔστησαν	G2476	ἵστημι	V-2AAI-3P	0.9965	unique	inf	a	one reading	ἔστησαν	1	G2476|ἵστημι|V-2AAI-3P|nt-form|9										
 7020039	Judg.20.39	13	78	80	ἐν	G1722	ἐν	PREP	0.9965	unique	inf	a	one reading	ἐν	1	G1722|ἐν|PREP|nt-form|2829										
